@@ -57,3 +57,22 @@ Unmodified source CSV and ZIP, download receipt and attribution are in
 ``checkpoints/06-cumulative-contract-interfaces/data/application/``.
 The forecast study uses univariate appliance consumption from one house.
 Derived forecasts and numerical features are identified separately.
+
+Checkpoint 07 native fragments and Doom environment
+-----------------------------------------------------
+
+Checkpoint 07 reuses the Qwen3-0.6B-derived materialized gate/up fragment bank
+from Checkpoint 05, context151003, under the same pinned source revision,
+upstream Qwen license and attribution. Its nine-dimensional compiled arrays
+are transformed native responses, not a complete language model. Native down
+projections and the source transformer graph are not used by the game controller.
+
+ViZDoom1.3.2 supplies the game environment and Basic scenario. It is installed
+as an external dependency; game executables, WAD files and dependency source
+are not vendored. Gameplay images/video are recorded from that environment.
+ViZDoom and its game resources retain their upstream licensing:
+https://github.com/Farama-Foundation/ViZDoom .
+
+Generic quadratic-interface code is reused from Checkpoint 06. All new canonical
+training/reconstruction entry points and the complete captured runner records
+are included in checkpoints/07-autonomous-capability-construction.

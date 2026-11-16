@@ -10,11 +10,11 @@ authors:
 repository-code: "https://github.com/calysteon/shaping-gap-benchmark"
 preferred-citation:
   type: article
-  title: "Shaping Gap Benchmark VI: A Second Compatible Neural Acquisition Through Program-Contract Interfaces"
+  title: "Shaping Gap Benchmark VII: Autonomous Construction and Reconstruction of Missing Capability"
   authors:
     - family-names: Oh
       given-names: Nathaniel
     - family-names: Attie
       given-names: Paul
   year: 2026
-  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/06-cumulative-contract-interfaces/paper/shaping-gap-benchmark-vi.pdf"
+  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/07-autonomous-capability-construction/paper/shaping-gap-benchmark-vii.pdf"

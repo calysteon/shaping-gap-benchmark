@@ -1,0 +1,301 @@
+{
+  "slot": 2,
+  "configuration": {
+    "active": [
+      12,
+      5,
+      11,
+      17
+    ],
+    "ridge": 0.01
+  },
+  "source_rmse": 0.509047825449535,
+  "episodes": [
+    {
+      "seed": 610000,
+      "return_": 34.0,
+      "kill": true,
+      "shots": 2,
+      "tics": 64
+    },
+    {
+      "seed": 610001,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610002,
+      "return_": 91.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 12
+    },
+    {
+      "seed": 610003,
+      "return_": 87.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 16
+    },
+    {
+      "seed": 610004,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610005,
+      "return_": 87.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 16
+    },
+    {
+      "seed": 610006,
+      "return_": 18.0,
+      "kill": true,
+      "shots": 2,
+      "tics": 80
+    },
+    {
+      "seed": 610007,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610008,
+      "return_": 75.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 28
+    },
+    {
+      "seed": 610009,
+      "return_": -45.0,
+      "kill": true,
+      "shots": 6,
+      "tics": 124
+    },
+    {
+      "seed": 610010,
+      "return_": 91.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 12
+    },
+    {
+      "seed": 610011,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610012,
+      "return_": 63.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 40
+    },
+    {
+      "seed": 610013,
+      "return_": -330.0,
+      "kill": false,
+      "shots": 6,
+      "tics": 300
+    },
+    {
+      "seed": 610014,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610015,
+      "return_": -52.0,
+      "kill": true,
+      "shots": 6,
+      "tics": 128
+    },
+    {
+      "seed": 610016,
+      "return_": 91.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 12
+    },
+    {
+      "seed": 610017,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610018,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610019,
+      "return_": 14.0,
+      "kill": true,
+      "shots": 2,
+      "tics": 84
+    },
+    {
+      "seed": 610020,
+      "return_": 75.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 28
+    },
+    {
+      "seed": 610021,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610022,
+      "return_": -2.0,
+      "kill": true,
+      "shots": 3,
+      "tics": 96
+    },
+    {
+      "seed": 610023,
+      "return_": 75.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 28
+    },
+    {
+      "seed": 610024,
+      "return_": 71.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 32
+    },
+    {
+      "seed": 610025,
+      "return_": 83.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 20
+    },
+    {
+      "seed": 610026,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610027,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610028,
+      "return_": 87.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 16
+    },
+    {
+      "seed": 610029,
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    },
+    {
+      "seed": 610030,
+      "return_": 34.0,
+      "kill": true,
+      "shots": 2,
+      "tics": 64
+    },
+    {
+      "seed": 610031,
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    },
+    {
+      "seed": 610032,
+      "return_": -88.0,
+      "kill": true,
+      "shots": 4,
+      "tics": 176
+    },
+    {
+      "seed": 610033,
+      "return_": 71.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 32
+    },
+    {
+      "seed": 610034,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 610035,
+      "return_": 87.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 16
+    },
+    {
+      "seed": 610036,
+      "return_": 63.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 40
+    },
+    {
+      "seed": 610037,
+      "return_": 75.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 28
+    },
+    {
+      "seed": 610038,
+      "return_": 91.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 12
+    },
+    {
+      "seed": 610039,
+      "return_": 75.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 28
+    }
+  ],
+  "kill_rate": 0.975,
+  "mean_return": 52.5,
+  "mean_tics": 44.8,
+  "mean_shots": 1.6,
+  "frames": 1792,
+  "wall_seconds": 0.13048841711133718
+}

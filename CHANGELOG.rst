@@ -1,3 +1,14 @@
+Checkpoint 07 - November 15, 2026
+================================
+
+Make autonomous construction of missing capability the organizing thesis and
+publish its externally grounded reconstruction case. Three pixels-only Doom
+controllers fall from300/300 to28/300 successes after two of four fragments are
+removed; automatic replacement/interface construction restores298/300. Frozen
+source coefficients and trained consumers, persistent removal, complete repair
+controls, lifecycle costs, causal diagnostics and portable replay accompany
+Paper VII. Historical papers and data remain unchanged.
+
 Checkpoint 04 — November 13, 2026
 ================================
 

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "original_record_files_byte_identical": 209,
+  "original_outcomes_replayed": 1500,
+  "paper_pages": 8,
+  "paper_sha256": "948bac05292d01b463d88190da7356ce6183998fe92e44da4d7cef18b855a87b",
+  "rst_warnings": 0,
+  "local_links_valid": true,
+  "source_compiles": true,
+  "privacy_scan_passed": true,
+  "predecessor": "734af7274a691fdffc3fe4ffe41c2b433d352f52",
+  "replay_receipt": "results/publication-replay.json",
+  "fresh_acquisition_receipt": "results/publication-fresh-acquisition.json",
+  "source_scope": "Original raw arrays and captured runners unchanged; canonical entry points use portable artifact paths."
+}

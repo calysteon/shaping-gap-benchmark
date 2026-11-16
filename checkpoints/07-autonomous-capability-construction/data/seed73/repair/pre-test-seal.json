@@ -1,0 +1,27 @@
+{
+  "disabled": [
+    12,
+    17
+  ],
+  "intact_active": [
+    12,
+    5,
+    11,
+    17
+  ],
+  "frozen_adapter_and_action_readout_sha256": "9954022be0c543286fa78327b40eabd09f3d7eabb4b3a94a3f714561d7670235",
+  "surviving_bank_sha256": "e5472ede7c867201449f3ef872bf1f090315eb9a67b7b540f8b66893c4c985f3",
+  "artifacts": {
+    "interface-only.npz": "1a18a08882e0f82497270beae243e0207a2dfc4aaefb74f586cf2d77a1abb8f8",
+    "surviving-bank.npz": "c2eab61a8a4f78717dadce5305ec6a81a520e28b26a4461b94f8741a741fc5ae",
+    "damaged.npz": "a4dcbbc82ada296858f573ea96a4c79ca034a80e19cf77b248423b5014900885",
+    "random-replacement.npz": "a0a9213990e07a9dd0167e86163fb2343c201f6f44de360c2b6a09d0a28c796c",
+    "guided-replacement.npz": "017cc5d0d414f17ab5d6d2ebf3827296b2155a90be45b88a463ee043c77bfcf3",
+    "pre-lesion-history.npz": "acab651ee421a14eff4b9a270c56293fb9c4b1401c1daf009734e49247c8031f",
+    "acquired-effect-interfaces.npz": "5d8c0849ad6a5fbb725c94ef74322de1ec3c7574a6aff96c97e0b69f3d8030e0",
+    "surviving-source-responses.npz": "44d86cf2ee2c701297618af98dfae99a02248bab1c44b42439d4911441898bb1"
+  },
+  "terminal_seed_start": 900000,
+  "terminal_episodes": 100,
+  "note": "Removed rows physically absent from damaged and repaired banks; pre-lesion cached targets are used."
+}

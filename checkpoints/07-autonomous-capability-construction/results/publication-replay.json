@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "episode_pairs": 1500,
+  "results": [
+    {
+      "controller_seed": 71,
+      "arm": "intact",
+      "kill_rate": 1.0,
+      "mean_return": 80.11,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 71,
+      "arm": "damaged",
+      "kill_rate": 0.23,
+      "mean_return": -238.8,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 71,
+      "arm": "interface-only",
+      "kill_rate": 0.87,
+      "mean_return": -28.96,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 71,
+      "arm": "random-replacement",
+      "kill_rate": 1.0,
+      "mean_return": 77.29,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 71,
+      "arm": "guided-replacement",
+      "kill_rate": 1.0,
+      "mean_return": 74.05,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 72,
+      "arm": "intact",
+      "kill_rate": 1.0,
+      "mean_return": 79.79,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 72,
+      "arm": "damaged",
+      "kill_rate": 0.0,
+      "mean_return": -300.0,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 72,
+      "arm": "interface-only",
+      "kill_rate": 1.0,
+      "mean_return": 78.67,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 72,
+      "arm": "random-replacement",
+      "kill_rate": 1.0,
+      "mean_return": 76.85,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 72,
+      "arm": "guided-replacement",
+      "kill_rate": 1.0,
+      "mean_return": 78.3,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 73,
+      "arm": "intact",
+      "kill_rate": 1.0,
+      "mean_return": 79.59,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 73,
+      "arm": "damaged",
+      "kill_rate": 0.05,
+      "mean_return": -287.14,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 73,
+      "arm": "interface-only",
+      "kill_rate": 0.9,
+      "mean_return": 7.65,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 73,
+      "arm": "random-replacement",
+      "kill_rate": 0.97,
+      "mean_return": 48.71,
+      "exact_episode_match": true
+    },
+    {
+      "controller_seed": 73,
+      "arm": "guided-replacement",
+      "kill_rate": 0.98,
+      "mean_return": 69.5,
+      "exact_episode_match": true
+    }
+  ],
+  "wall_seconds": 10.816427084151655
+}

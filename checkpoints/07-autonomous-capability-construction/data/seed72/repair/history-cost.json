@@ -1,0 +1,8 @@
+{
+  "wall_seconds": 0.6176906670443714,
+  "episodes": 168,
+  "requested_tics": 8192,
+  "observations": 2048,
+  "seed_start": 400000,
+  "seed_end": 400167
+}

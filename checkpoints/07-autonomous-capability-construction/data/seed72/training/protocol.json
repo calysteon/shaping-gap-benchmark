@@ -1,0 +1,32 @@
+{
+  "seed": 72,
+  "active": [
+    12,
+    5,
+    11,
+    17
+  ],
+  "updates": 80,
+  "batch": 1024,
+  "source": "/Users/calysteon/Documents/GitHub/shaping-gap-benchmark/checkpoints/05-component-learning-cycle/data/experiment/contexts/0.6B-151003-integrated/runtime.npz",
+  "source_sha256": "3e62372cd0383d97945b4e9e7f6593bb9be4edf644dd57dbe8547b497082193e",
+  "bank_sha256": "3f3061b463c3cad6484e5ac5b98c9424b8dfe1921c5fbff94e08035f355b3621",
+  "training_seed_start": 200000,
+  "development_seeds": [
+    310000,
+    310039
+  ],
+  "source_history_seed_start": 400000,
+  "repair_feedback_seed_start": 610000,
+  "heldout_seed_start": 900000,
+  "observation": "RGB block means, standardized without labels; no game variables",
+  "optimizer": "NumPy PPO; train visual adapter and actor/value readouts, freeze native fragments",
+  "frame_accounting": "Requested action-repeat tics, an upper bound when a terminal action finishes early",
+  "config": {
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ppo_clip": 0.2,
+    "entropy": 0.01,
+    "lr": 0.001
+  }
+}

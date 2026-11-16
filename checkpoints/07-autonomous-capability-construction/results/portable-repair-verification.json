@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "all_controller_arrays_bit_identical": true,
+  "all_500_episode_outcomes_exact": true,
+  "fresh_repair_run": "work/doom-lesion-recovery/runs/portable-repair-verification"
+}

@@ -1,0 +1,143 @@
+{
+  "selection": "First six terminal test seeds in order; all episodes shown, not selected successes",
+  "episodes": [
+    {
+      "seed": 900000,
+      "controllers": {
+        "intact": {
+          "return_": 95.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 8
+        },
+        "damaged": {
+          "return_": -300.0,
+          "kill": false,
+          "shots": 0,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 95.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 8
+        }
+      }
+    },
+    {
+      "seed": 900001,
+      "controllers": {
+        "intact": {
+          "return_": 87.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 16
+        },
+        "damaged": {
+          "return_": -305.0,
+          "kill": false,
+          "shots": 1,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 87.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 16
+        }
+      }
+    },
+    {
+      "seed": 900002,
+      "controllers": {
+        "intact": {
+          "return_": 91.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 12
+        },
+        "damaged": {
+          "return_": -305.0,
+          "kill": false,
+          "shots": 1,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 91.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 12
+        }
+      }
+    },
+    {
+      "seed": 900003,
+      "controllers": {
+        "intact": {
+          "return_": 87.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 16
+        },
+        "damaged": {
+          "return_": -305.0,
+          "kill": false,
+          "shots": 1,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 87.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 16
+        }
+      }
+    },
+    {
+      "seed": 900004,
+      "controllers": {
+        "intact": {
+          "return_": 79.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 24
+        },
+        "damaged": {
+          "return_": -300.0,
+          "kill": false,
+          "shots": 0,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 83.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 20
+        }
+      }
+    },
+    {
+      "seed": 900005,
+      "controllers": {
+        "intact": {
+          "return_": 91.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 12
+        },
+        "damaged": {
+          "return_": -315.0,
+          "kill": false,
+          "shots": 3,
+          "tics": 300
+        },
+        "guided-replacement": {
+          "return_": 91.0,
+          "kill": true,
+          "shots": 1,
+          "tics": 12
+        }
+      }
+    }
+  ]
+}

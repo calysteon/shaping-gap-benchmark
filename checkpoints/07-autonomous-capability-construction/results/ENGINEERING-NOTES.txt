@@ -1,0 +1,14 @@
+# Engineering log
+
+- ViZDoom 1.3.2 installed in an isolated local environment. Off-screen Basic
+  scenario successfully returns 120x160 RGB pixels and accepts three buttons.
+- Native response partials checked by centered differences: maximum absolute
+  error 1.20e-9. Removing a bank row makes execution by that identifier fail.
+- `runs/intact-001` exposed a cost-instrumentation bug: successful map exit resets
+  ViZDoom's episode clock to zero, making terminal clock subtraction negative.
+  Policy rewards and actions were unaffected. Original run retained. Fixed
+  accounting explicitly counts requested action-repeat ticks (a conservative
+  upper bound at terminal actions). Repeat training under `intact-002`; no
+  scientific criteria or optimization changes.
+
+The recorded runner snapshots are retained under data/seed*/repair/source/. Canonical code uses portable paths. The first training runner was not captured before the clock-accounting fix; its original raw outputs are retained without reconstructing a purported original source snapshot.

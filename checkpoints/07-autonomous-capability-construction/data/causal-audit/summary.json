@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "seed": 71,
+      "arm": "retained",
+      "recruited": [
+        7,
+        20
+      ],
+      "kill_rate": 1.0,
+      "mean_return": 74.05
+    },
+    {
+      "seed": 71,
+      "arm": "recruits-off",
+      "recruited": [
+        7,
+        20
+      ],
+      "kill_rate": 0.51,
+      "mean_return": -149.58
+    },
+    {
+      "seed": 71,
+      "arm": "map-off",
+      "recruited": [
+        7,
+        20
+      ],
+      "kill_rate": 0.49,
+      "mean_return": -186.16
+    },
+    {
+      "seed": 72,
+      "arm": "retained",
+      "recruited": [
+        1,
+        2
+      ],
+      "kill_rate": 1.0,
+      "mean_return": 78.3
+    },
+    {
+      "seed": 72,
+      "arm": "recruits-off",
+      "recruited": [
+        1,
+        2
+      ],
+      "kill_rate": 0.79,
+      "mean_return": -50.77
+    },
+    {
+      "seed": 72,
+      "arm": "map-off",
+      "recruited": [
+        1,
+        2
+      ],
+      "kill_rate": 0.23,
+      "mean_return": -267.57
+    },
+    {
+      "seed": 73,
+      "arm": "retained",
+      "recruited": [
+        18,
+        22
+      ],
+      "kill_rate": 0.98,
+      "mean_return": 69.5
+    },
+    {
+      "seed": 73,
+      "arm": "recruits-off",
+      "recruited": [
+        18,
+        22
+      ],
+      "kill_rate": 0.88,
+      "mean_return": 8.51
+    },
+    {
+      "seed": 73,
+      "arm": "map-off",
+      "recruited": [
+        18,
+        22
+      ],
+      "kill_rate": 1.0,
+      "mean_return": 75.99
+    }
+  ],
+  "wall_seconds": 7.423793917056173,
+  "no_parameter_fits_or_selection": true,
+  "all_adapter_and_readout_hashes_unchanged": true
+}

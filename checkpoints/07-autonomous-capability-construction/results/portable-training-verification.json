@@ -1,0 +1,10 @@
+{
+  "all_arrays_bit_identical": true,
+  "artifacts": {
+    "bank.npz": true,
+    "pixels.npz": true,
+    "intact.npz": true,
+    "last.npz": true
+  },
+  "note": "Training from portable compiled bank reproduces original trained parameters and pixel normalizer exactly."
+}

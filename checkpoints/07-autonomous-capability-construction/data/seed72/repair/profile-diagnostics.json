@@ -1,0 +1,9 @@
+{
+  "wall_seconds": 0.15655558300204575,
+  "fit_points": 1536,
+  "check_points": 512,
+  "value_check_rmse": 0.1782444422061542,
+  "partial_check_rmse": 0.18835507136805957,
+  "profile_array_bytes": 14560,
+  "queried_pool_size": 20
+}

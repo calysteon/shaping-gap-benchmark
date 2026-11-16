@@ -1,0 +1,710 @@
+{
+  "episodes": [
+    {
+      "seed": 900000,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900001,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900002,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900003,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900004,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900005,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900006,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900007,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900008,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900009,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900010,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900011,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900012,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900013,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900014,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900015,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900016,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900017,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900018,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900019,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900020,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900021,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900022,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900023,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900024,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900025,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900026,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900027,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900028,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900029,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900030,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900031,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900032,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900033,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900034,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900035,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900036,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900037,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900038,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900039,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900040,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900041,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900042,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900043,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900044,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900045,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900046,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900047,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900048,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900049,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900050,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900051,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900052,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900053,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900054,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900055,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900056,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900057,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900058,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900059,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900060,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900061,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900062,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900063,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900064,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900065,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900066,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900067,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900068,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900069,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900070,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900071,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900072,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900073,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900074,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900075,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900076,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900077,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900078,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900079,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900080,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900081,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900082,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900083,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900084,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900085,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900086,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900087,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900088,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900089,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900090,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900091,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900092,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900093,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900094,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900095,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900096,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900097,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900098,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "seed": 900099,
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    }
+  ],
+  "kill_rate": 0.0,
+  "mean_return": -300.0,
+  "mean_tics": 300.0,
+  "mean_shots": 0.0,
+  "frames": 30000,
+  "wall_seconds": 2.0976254581473768
+}

@@ -1,0 +1,114 @@
+{
+  "parent": "work/doom-lesion-recovery/runs/intact-seed73",
+  "disabled": [
+    12,
+    17
+  ],
+  "intact_active": [
+    12,
+    5,
+    11,
+    17
+  ],
+  "recovery_fraction": {
+    "interface-only": 0.8947368421052632,
+    "random-replacement": 0.968421052631579,
+    "guided-replacement": 0.9789473684210526
+  },
+  "primary_recovery_met": true,
+  "guided_beats_interface_only": true,
+  "guided_beats_random": true,
+  "results": {
+    "intact": {
+      "kill_rate": 1.0,
+      "mean_return": 79.59,
+      "mean_tics": 23.04,
+      "mean_shots": 1.07,
+      "frames": 2304,
+      "wall_seconds": 0.18065870786085725
+    },
+    "damaged": {
+      "kill_rate": 0.05,
+      "mean_return": -287.14,
+      "mean_tics": 292.24,
+      "mean_shots": 0.06,
+      "frames": 29224,
+      "wall_seconds": 1.869196540908888
+    },
+    "interface-only": {
+      "kill_rate": 0.9,
+      "mean_return": 7.65,
+      "mean_tics": 78.56,
+      "mean_shots": 2.19,
+      "frames": 7856,
+      "wall_seconds": 0.5330052501522005
+    },
+    "random-replacement": {
+      "kill_rate": 0.97,
+      "mean_return": 48.71,
+      "mean_tics": 47.52,
+      "mean_shots": 1.7,
+      "frames": 4752,
+      "wall_seconds": 0.3338514589704573
+    },
+    "guided-replacement": {
+      "kill_rate": 0.98,
+      "mean_return": 69.5,
+      "mean_tics": 31.16,
+      "mean_shots": 1.04,
+      "frames": 3116,
+      "wall_seconds": 0.22643699985928833
+    }
+  },
+  "history_cost": {
+    "wall_seconds": 0.6143559159245342,
+    "episodes": 149,
+    "requested_tics": 8192,
+    "observations": 2048,
+    "seed_start": 400000,
+    "seed_end": 400148
+  },
+  "profile_cost": {
+    "wall_seconds": 0.15899233310483396,
+    "fit_points": 1536,
+    "check_points": 512,
+    "value_check_rmse": 0.1751823071234318,
+    "partial_check_rmse": 0.19275176309761533,
+    "profile_array_bytes": 14560,
+    "queried_pool_size": 20
+  },
+  "repair_arm_costs": {
+    "interface-only": {
+      "wall_seconds": 1.360567457973957,
+      "feedback_episodes": 160,
+      "requested_tics": 14468,
+      "native_responses": 7234,
+      "native_partials": 0
+    },
+    "random-replacement": {
+      "wall_seconds": 0.9637766249943525,
+      "feedback_episodes": 160,
+      "requested_tics": 5412,
+      "native_responses": 5412,
+      "native_partials": 0
+    },
+    "guided-replacement": {
+      "wall_seconds": 0.7271797920111567,
+      "feedback_episodes": 160,
+      "requested_tics": 4316,
+      "native_responses": 4316,
+      "native_partials": 0
+    }
+  },
+  "all_fragment_parameters_unchanged": true,
+  "adapter_and_action_readout_unchanged": true,
+  "removed_fragments_physically_excluded": true,
+  "maximum_active_components": 4,
+  "original_archive_array_bytes": 5336,
+  "surviving_archive_array_bytes": 4952,
+  "source_history_array_bytes": 10240000,
+  "policy_parameter_bytes": 41704,
+  "wall_seconds": 10.859296416863799,
+  "peak_rss": 108134400,
+  "caveat": "Single seed, Basic scenario; no cross-seed generality or necessity of pretraining established. Requested frames bound terminal action truncation."
+}

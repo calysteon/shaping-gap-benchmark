@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "controller_results": [
+    {
+      "controller": "intact",
+      "seed": 900000,
+      "active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "disabled": [],
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    },
+    {
+      "controller": "damaged",
+      "seed": 900000,
+      "active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "disabled": [
+        5,
+        11
+      ],
+      "return_": -300.0,
+      "kill": false,
+      "shots": 0,
+      "tics": 300
+    },
+    {
+      "controller": "guided-replacement",
+      "seed": 900000,
+      "active": [
+        12,
+        7,
+        20,
+        17
+      ],
+      "disabled": [
+        5,
+        11
+      ],
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "extracted_zip_run": true,
+  "rows": [
+    {
+      "controller": "intact",
+      "seed": 901234,
+      "active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "disabled": [],
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    },
+    {
+      "controller": "damaged",
+      "seed": 901234,
+      "active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "disabled": [
+        5,
+        11
+      ],
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    },
+    {
+      "controller": "guided-replacement",
+      "seed": 901234,
+      "active": [
+        12,
+        7,
+        20,
+        17
+      ],
+      "disabled": [
+        5,
+        11
+      ],
+      "return_": 95.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 8
+    }
+  ]
+}

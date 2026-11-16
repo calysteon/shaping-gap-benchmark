@@ -1,0 +1,12 @@
+{
+  "status": "Post-pilot diagnostic; declared before these interventions, after original held-out results",
+  "interventions": [
+    "retained pair",
+    "disable recruited components; keep acquired map",
+    "keep recruited components; replace map with identity"
+  ],
+  "episodes": 100,
+  "seed_start": 900000,
+  "no_fitting": true,
+  "no_candidate_selection": true
+}

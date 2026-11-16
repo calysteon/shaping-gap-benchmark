@@ -1,0 +1,44 @@
+{
+  "source_coordinate_relative_error": 1.592701141275575e-15,
+  "source_coordinate_max_absolute_error": 2.5757174171303632e-14,
+  "removed_rows_absent": true,
+  "adapter_and_readout_hashes_match": true,
+  "pre_test_artifact_hashes_match": true,
+  "episode_replays": {
+    "intact": {
+      "kill_rate": 1.0,
+      "mean_return": 79.59,
+      "exact_episode_reproduction": true,
+      "native_calls": 2304
+    },
+    "damaged": {
+      "kill_rate": 0.05,
+      "mean_return": -287.14,
+      "exact_episode_reproduction": true,
+      "native_calls": 14612
+    },
+    "interface-only": {
+      "kill_rate": 0.9,
+      "mean_return": 7.65,
+      "exact_episode_reproduction": true,
+      "native_calls": 3928
+    },
+    "random-replacement": {
+      "kill_rate": 0.97,
+      "mean_return": 48.71,
+      "exact_episode_reproduction": true,
+      "native_calls": 4752
+    },
+    "guided-replacement": {
+      "kill_rate": 0.98,
+      "mean_return": 69.5,
+      "exact_episode_reproduction": true,
+      "native_calls": 3116
+    }
+  },
+  "blank_observation_kill_rates": {
+    "intact": 0.0,
+    "guided-replacement": 0.0
+  },
+  "wall_seconds": 8.08624191582203
+}

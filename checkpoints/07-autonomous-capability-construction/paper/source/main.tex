@@ -1,0 +1,432 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{ot1lmr.fd}
+\DeclareFontShape{T1}{lmr}{m}{n}{<-> ec-lmr10}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<-> ec-lmri10}{}
+\DeclareFontShape{OT1}{lmr}{m}{n}{<-> rm-lmr10}{}
+\input{omllmm.fd}
+\DeclareFontShape{OML}{lmm}{m}{it}{<-8.5> lmmi8 <8.5-> lmmi10}{}
+\input{omslmsy.fd}
+\DeclareFontShape{OMS}{lmsy}{m}{n}{<-8.5> lmsy8 <8.5-> lmsy10}{}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000\widowpenalty=10000
+\title{Shaping Gap Benchmark VII:\\Autonomous Construction and Reconstruction\\of Missing Capability}
+\author{Nathaniel Oh \and Paul Attie}
+\date{November 15, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We operationalize shaping as the autonomous construction of an executable
+computation that supplies a missing capability from an existing substrate.
+Reconstruction is the case in which a previously demonstrated capability is
+lost. We study this case in a pixels-only game controller built around four
+frozen pretrained neural fragments. Initial reinforcement learning trains a
+visual adapter and action/value readouts; these remain fixed during repair.
+Development-selected removal of two active fragments reduces successful
+ViZDoom Basic episodes from 300/300 to 28/300 across three independently trained
+controllers. An automated procedure acquires replacement bindings and one
+shared compatibility interface using recorded pre-damage responses and
+partials. The retained constructions succeed on 298/300 held-out
+controller/episode pairs while the removed fragments remain physically
+unavailable and the four-component active cap is preserved. Interface-only
+construction succeeds on 277/300 and random replacement with a fitted interface
+on 297/300; the result does not establish a guided-selection advantage.
+All 1,500 original outcomes replay exactly. Native-coordinate, partial,
+immutability, sensory-dependence and portable fresh-acquisition checks accompany
+the artifact. The contribution is an operational construction loop, its
+continuity with earlier effect-interface and compatibility results, and a
+reproducible application-level reconstruction case with rehearsal and lifecycle
+costs included.
+\end{abstract}
+
+\section{Shaping as construction}
+A useful behavior may be absent from the current execution even when available
+components can support a different execution that supplies it. We call the
+autonomous acquisition of that execution \emph{shaping}. The acquired object is
+an executable arrangement together with the interfaces needed to use it. When
+the behavior was previously present and becomes unavailable, the construction
+is a reconstruction.
+
+This definition makes the construction process explicit and measurable. Our
+specific setting uses fixed, materialized pretrained neural components as
+executable parts. The runtime acquires descriptions of available effects,
+constructs bindings, fits compatibility, selects a construction from experience,
+and retains it for fresh execution. A task contract supplies the desired
+behavior; the successful arrangement is an acquisition output.
+
+We make that loop observable in a game-control experiment:
+\[
+\begin{gathered}
+\text{missing requirement}\ \longrightarrow\ \text{acquired descriptions}\\
+\longrightarrow\ \text{executable construction}\ \longrightarrow\ \text{validation and retention}.
+\end{gathered}
+\]
+An initially competent controller is damaged. The removed components stay
+unavailable. An automatic reconstruction procedure receives saved pre-damage
+experience, but no person chooses the replacement bindings or fits a
+case-specific interface. Fresh episodes measure the retained behavior.
+
+\section{Continuity with the earlier checkpoints}
+The earlier studies supply the machinery for this loop; their original scopes
+and evidence remain distinct. Checkpoint I acquires native effect and
+incoming-context interfaces for finite construction contracts. Checkpoint II
+scales component evaluation and constructs fixed programs that implement
+24/24 complete finite Boolean truth tables in both interface arms. All inputs
+are available during those synthesis tasks. Checkpoint III studies shared
+observation transport during augmentation. Checkpoint IV closes experience-based
+selection and fresh reuse of execution/interface pairs. Checkpoint V moves
+the cycle into an extracted-component runtime outside the original transformer
+graph. Checkpoint VI retains an additional compatible acquisition and measures
+an application-transfer boundary~\cite{sg1,sg2,sg3,sg4,sg5,sg6}.
+
+Checkpoint VII adds an externally grounded reconstruction witness. Its new
+controller reuses the published component bank, not the preceding recurrent
+temporal controller unchanged. It uses scalar native gate/up responses and a
+new game-trained visual adapter/readout. The original down projection and
+transformer schedule are not executed. Accordingly, the game result does not
+measure preservation of language ability or demonstrate that the source model
+already played Doom.
+
+\section{Operational claim and evidence permissions}
+Let $W$ denote immutable native coefficients, $S$ the available component
+inventory, $G$ an executable arrangement, $I$ its interfaces, $C$ a task contract,
+$E$ permitted experience, and $B$ a resource vector. A shaping procedure emits
+\begin{equation}
+ \mathcal{A}(S,W,G_0,I_0,C,E,B)=(G_*,I_*,\mathcal{R}),
+\end{equation}
+where $\mathcal{R}$ records construction, selection, validation and costs.
+A capability is operationally missing when the initial arrangement fails $C$
+on the declared task inputs. Autonomous acquisition means that, after the
+substrate, grammar, goal, experience permissions and budget are supplied,
+the recorded algorithm constructs and retains the result without per-case
+human choices. It does not mean that the system invents its own goal or
+acquisition algorithm.
+
+For reconstruction, an intact reference first establishes competence; a
+damaging intervention produces $G_0$; and that intervention remains in force
+when $G_*$ is executed. This study permits a pre-damage rehearsal cache.
+The cache contains intact hidden responses and partials, so this is
+response-supervised reconstruction. Construction driven only by task outcomes
+without intact-response targets is a separate prospective question.
+
+The resource vector distinguishes active native components, deployed arrays,
+archive, rehearsal memory, candidate evaluations, native responses/partials,
+wall time and process RSS. A cap on active components is not a cap on the
+entire training process or all past information.
+
+\section{Pixels-only controller over frozen fragments}
+\subsection{Native components and visual input}
+We use the released Qwen3-0.6B-derived bank from Checkpoint V, context 151003,
+with its recorded source revision and materialization provenance. For a
+nine-dimensional input $s$, inherited affine coordinates define a
+1,024-dimensional native input. Each available fragment supplies a normalized
+SwiGLU gate/up amplitude:
+\begin{equation}
+ a_i(s)=\operatorname{SiLU}(g_i(s))u_i(s),\qquad
+ g_i(s)=\frac{g_{i0}+G_i s}{r_i(s)},\quad
+ u_i(s)=\frac{u_{i0}+U_i s}{r_i(s)},
+\end{equation}
+where $r_i(s)$ is the inherited RMS normalization denominator. Original
+materialized coefficient values remain unchanged. We standardize and apply
+$h_i(s)=\tanh((a_i(s)-c_i)/\sigma_i)$, with calibration constants from fixed
+unlabeled latent probes. Coordinate compilation is checked against the original
+materialized 1,024-wide formula, not asserted bit-identical to the original
+quantized full-model execution.
+
+ViZDoom Basic supplies 160$\times$120 RGB frames~\cite{vizdoom}. Generic
+16$\times$12 block averages yield 576 values. Mean/scale calibration uses
+1,024 unlabeled random-action observations. A learned visual adapter produces
+\begin{equation}
+ s=\tanh(xE+e),\qquad
+ \pi(a\mid x)=\operatorname{softmax}\bigl((h_G(s)A+b)W_\pi+b_\pi\bigr).
+\end{equation}
+The intact controller starts with $A$ equal to identity and $b=0$. Four initial
+fragments are selected for diverse native input-effect directions. PPO trains
+$E,e$ and action/value readouts for 80 batches of 1,024 decisions; fragment
+coefficients stay fixed. This initial training is explicitly part of the cost
+and information model.
+
+Policy inputs contain no enemy coordinates, object labels, map information or
+engine game variables. Kill count and ammunition are used only for outcome
+accounting. HUD, weapon, crosshair, decals and particles are disabled in the
+rendered observation configuration. Actions are left, right and attack, each
+requested for four ticks. The scenario ends on target elimination or timeout.
+It is a single-target control task, not a complete Doom campaign.
+
+\subsection{Experience, damage and fixed consumers}
+Before damage, the controller records 2,048 observations under a mixture of
+its policy and random actions. The retained history contains adapter inputs,
+latent coordinates, intact hidden responses and their native partials. This
+cache is the repair target and is charged separately from deployed state.
+
+On development episodes, the algorithm tests subsets of active fragments and
+selects the smallest cardinality that lowers success by at least 40 percentage
+points and to at most 30\%. The intact development criterion is at least 80\%.
+Two active fragments are removed in each controller. Their rows are physically
+excluded from the reconstruction bank; attempting to execute their identifiers
+fails. The trained visual adapter and action/value readouts are fixed throughout
+all repair procedures.
+
+\section{Autonomous reconstruction procedures}
+\subsection{Acquired effect interfaces and replacement bindings}
+Twenty unused surviving fragments are available for recruitment. Their native
+responses and partials on source coordinates fit quadratic value/partial
+interfaces, reusing the interface construction of Checkpoint VI. The first
+1,536 source observations fit the profiles and the remaining 512 measure local
+prediction diagnostics. These profile diagnostics are separate from held-out
+game evaluation. The compatibility map uses the source-history data.
+
+For each missing feature slot, screening estimates how well an affine
+transformation of a candidate's predicted values and partials matches the
+recorded intact feature. A bounded beam yields four distinct replacement
+configurations. The acquired profile ranks candidates; selected controllers
+execute native fragments rather than their polynomial approximations.
+
+For each construction, a single shared affine map fits hidden-response and
+partial contracts, regularized toward identity. The map has $4\times4+4=20$
+values. It can change the end-to-end policy even though the downstream action
+readout is unchanged; it is a learned repair module, not a claim of learning
+without any trainable parameters.
+
+Every candidate receives 40 feedback episodes on common seeds. The retained
+candidate maximizes success, then mean return, with a deterministic tie break.
+The procedure seals all arrays and selections before final episodes. No human
+selects the bindings, coefficients or retained candidate.
+
+\subsection{Controls are alternative construction procedures}
+\emph{Interface-only construction} keeps the two surviving active fragments and
+fits the shared map without recruiting new fragments. Four regularization values
+define its candidates. \emph{Random replacement plus interface} proposes four
+random distinct replacement configurations, with the same interface-fitting
+objective. \emph{Effect-guided replacement plus interface} uses the acquired
+value/partial profiles to propose configurations.
+
+All three procedures autonomously construct a usable execution. Randomness
+concerns the proposal mechanism, not whether the acquisition is autonomous.
+Each arm has four candidates and 160 feedback episodes. Screening work differs,
+and episode durations differ; equal episode allowances are not claimed to be
+equal total compute. The controls identify mechanisms of recovery rather than
+define only guided selection as shaping.
+
+\section{Protocol and held-out results}
+The initial plan states intact competence, lesion, repair and fresh-evaluation
+criteria before the first run. After observing that run, we repeat the unchanged
+training and repair protocol for two additional initialization/action-sampling
+seeds. These are frozen-protocol replications, not three independently designed
+experiments. All three controllers use the same held-out game-seed set.
+
+Calibration and training use seeds beginning at 110000 and 200000. Training
+selection uses 310000--310039; lesion selection uses 310040--310079; history
+collection begins at 400000; repair feedback uses 610000--610039. All retained
+constructions are sealed before evaluation on 900000--900099. Within a controller,
+repeated episode sets and construction variants are correlated. There are three
+controller seeds and 100 held-out game seeds, not 300 different maps.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{reconstruction.png}
+\caption{Held-out outcomes over three independently trained controllers and
+100 shared game seeds each. All repair procedures use recorded pre-damage
+experience. Guided and random replacement nearly tie.}\label{fig:recovery}
+\end{figure}
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrr}\toprule
+Procedure & Seed 71 & Seed 72 & Seed 73 & Total \\\midrule
+Intact &100&100&100&300/300\\
+Damaged &23&0&5&28/300\\
+Interface construction only &87&100&90&277/300\\
+Random replacement + interface &100&100&97&297/300\\
+Effect-guided replacement + interface &100&100&98&298/300\\\bottomrule
+\end{tabular}
+\caption{Successful episodes. Each cell has 100 episodes. The unchanged damaged
+controller and every acquired repair are retained in the artifact.}\label{tab:success}
+\end{table}
+
+All three effect-guided constructions exceed the prespecified 75\% recovery of
+lost success and improve on the damaged controller. Recovery fractions are
+1.000, 1.000 and 0.979. The seed-71 active bindings change from
+$[12,5,11,17]$ to $[12,7,20,17]$ while fragments 5 and 11 remain unavailable.
+The other two controllers also replace two bindings within the four-fragment cap.
+
+Mean held-out returns are 79.83 intact, $-275.31$ damaged, 19.12 interface-only,
+67.62 random replacement and 73.95 guided replacement. A higher return reflects
+the scenario's success, time and shooting penalties. The one-episode aggregate
+success difference between guided and random replacement does not establish
+a guided-selection advantage. Interface construction alone recovers substantial
+behavior and reaches 100/100 in one controller.
+
+\section{Causal interventions, replay and integrity}
+After the original pilot, we declare no-fit interventions on each sealed guided
+construction. We disable its recruited components while retaining its acquired
+map, or retain the components while replacing that map with identity. No
+refitting or selection follows these diagnostic results.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrr}\toprule
+Intervention & Seed 71 & Seed 72 & Seed 73 & Total \\\midrule
+Retained construction &100&100&98&298/300\\
+Recruited components disabled &51&79&88&218/300\\
+Map replaced with identity &49&23&100&172/300\\\bottomrule
+\end{tabular}
+\caption{Post-pilot causal diagnostics, without fitting. Effects vary by
+controller; removing the map improves seed 73.}\label{tab:causal}
+\end{table}
+
+These interventions expose dependencies of the retained execution. They support
+the contribution of the constructed objects in aggregate but not universal
+necessity of both parts in every controller. In particular, the seed-73
+construction does not need its fitted map to succeed on these episodes.
+
+All 1,500 original episode outcomes independently replay exactly. A separate
+calculation reconstructs the materialized native responses in original
+1,024-dimensional coordinates, with relative error below $1.6\times10^{-15}$.
+Centered finite differences agree with analytic partials within
+$1.2\times10^{-9}$ absolute error. Hashes verify pretrained coefficient and
+trained-consumer immutability; removed rows are absent. Blanking observations
+yields zero successes for intact and guided repaired controllers on every seed
+set, supporting dependence on the visual input rather than a fixed action script.
+
+Portable training from the supplied compiled bank reproduces the original
+arrays exactly. A fresh portable reconstruction reproduces the seed-71 selected
+arrays and all 500 evaluation outcomes exactly. Saved controllers restart in a
+new process without the acquisition history. The gameplay artifact shows the
+first six recorded test seeds in order, rather than selected highlights.
+
+\section{Lifecycle accounting and retained resources}
+The deployed guided controller has 52,624 raw array bytes including visual
+adapter, action/value readouts, observation normalizer, four selected native
+fragments, compatibility map and active identifiers. Its compressed NPZ files
+occupy approximately 53 KB. This is neither full process memory nor all information
+used to construct it. Rehearsal history separately occupies 10,240,000 raw array
+bytes per controller; the surviving compiled archive occupies 4,952 bytes.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrr}\toprule
+Controller seed &71&72&73\\\midrule
+Training wall (s)&27.67&30.13&29.93\\
+Reconstruction study wall (s)&10.39&10.51&10.86\\
+Training peak RSS (MiB)&61.53&63.11&62.02\\
+Reconstruction peak RSS (MiB)&102.42&104.45&103.13\\
+Deployed raw arrays (bytes)&52,624&52,624&52,624\\
+Rehearsal arrays (bytes)&10,240,000&10,240,000&10,240,000\\\bottomrule
+\end{tabular}
+\caption{Whole-study measurements in the recorded Apple Silicon CPU environment.
+Parallel replication processes can affect timings. Acquisition and deployment
+storage categories are separate. Exact values and work vectors are released.}
+\end{table}
+
+Training requests 331,776 action-repeat ticks including calibration, plus
+development assessments. Native response and partial counts, history episodes,
+all lesion trials, candidate feedback and terminal work are recorded separately.
+Requested ticks conservatively bound actual simulated ticks because successful
+map exit can terminate an action early. An initial implementation incorrectly
+subtracted a terminal episode clock that resets to zero; the original outputs
+and invalid tick counter are preserved. A corrected repeat changes accounting,
+not trained arrays or behavioral outcomes. The initial runner was not captured
+before that correction, and no purported original snapshot is reconstructed.
+
+RSS measurements are for the Python runner process; separate game-engine
+process memory is not included or measured here. Original language-model training
+and historical extraction are inherited costs.
+No electrical-energy, customer-cost or data-center saving is measured. The
+active-fragment cap is a demonstrated execution constraint, not a claim of
+unbounded development at a fixed total information budget.
+
+\section{Related work and the specific contribution}
+Autonomous damage recovery has substantial precedent. Intelligent Trial and
+Error adapts robots after damage using a behavior repertoire and subsequent
+experiments~\cite{cully}. Frozen-base neural repair is also established: modular
+self-healing patches can learn from intact activation targets while other
+network weights remain frozen~\cite{shnn}. This is close to our rehearsal
+information regime. Our affine map is itself a learned repair module; freezing
+the source network alone is not the novelty.
+
+Model stitching learns compatible connections between frozen network portions
+to test functional interchangeability~\cite{stitch}. PathNet evolves neural
+pathways and reuses frozen earlier paths during transfer~\cite{pathnet}.
+Fixed-weight subnetwork selection can produce useful computation even in
+random networks~\cite{supermask}. Accordingly, this pilot does not establish
+that pretrained coefficients are necessary, or that changing organization with
+fixed source weights is a new general principle.
+
+DreamCoder and LILO synthesize programs and learn reusable abstractions across
+tasks~\cite{dreamcoder,lilo}. SelfMorph adapts topology inside frozen LLMs, while
+Dead Weights, Live Signals links frozen models through learned latent
+projections~\cite{selfmorph,deadweights}. These provide construction, reuse and
+frozen-computation building blocks.
+
+The contribution here is the concrete component-runtime formulation and
+application-level reconstruction experiment: effect-described surviving native
+pretrained fragments, acquired bindings and shared compatibility, fixed trained
+consumers, persistent component removal, an explicit active count, and fresh
+behavioral validation with complete controls and separated costs. Earlier
+checkpoints develop its construction machinery. We evaluate this joint formulation through the complete acquisition record,
+independent execution checks and controlled behavioral outcomes.
+
+\section{Construction beyond the present reconstruction case}
+The next question is whether acquisition can satisfy a task contract using
+new experience without intact hidden responses, derivatives, policy outputs or
+previously successful constructions as targets. The surviving substrate's own
+new measurements remain permitted. This isolates requirement-driven acquisition
+from rehearsal-assisted reconstruction. A second step can use a contract for
+which no intact controller was supplied, complementing the finite functional
+construction already studied in Checkpoint II.
+
+The retained artifact makes a specific result directly inspectable: a failing
+initial execution, an automatic acquisition interval, a different executable
+construction, fixed coefficients/consumers, persistent damage and fresh outcomes.
+This is a foundation for studying continued capability development over existing
+pretrained computation. Generality, repeated application-level construction,
+economical acquisition and commercial value remain empirical questions for
+that continuing program.
+
+\clearpage
+\begin{thebibliography}{20}\small
+\bibitem{sg1} N. Oh and P. Attie. Shaping Gap Benchmark: Effect Interfaces for
+Compositional Execution of Frozen Neural Computation. Research checkpoint, 2026.
+\bibitem{sg2} N. Oh and P. Attie. Shaping Gap Benchmark II: Scalable Effect-Interface
+Evaluation and Verified Functional Construction. Research checkpoint, 2026.
+\bibitem{sg3} N. Oh and P. Attie. Shaping Gap Benchmark III: Preserved Neural
+Augmentation and Reusable Observation Interfaces. Research checkpoint, 2026.
+\bibitem{sg4} N. Oh and P. Attie. Shaping Gap Benchmark IV: Experience-Acquired
+Execution and Compatibility Reuse. Research checkpoint, 2026.
+\bibitem{sg5} N. Oh and P. Attie. Shaping Gap Benchmark V: Learned Component
+Execution Beyond the Transformer Graph. Research checkpoint, 2026.
+\bibitem{sg6} N. Oh and P. Attie. Shaping Gap Benchmark VI: A Second Compatible
+Neural Acquisition Through Program-Contract Interfaces. Research checkpoint, 2026.
+Prior papers and artifacts: \url{https://github.com/calysteon/shaping-gap-benchmark}.
+\bibitem{vizdoom} M. Kempka et al. ViZDoom: A Doom-based AI Research Platform for
+Visual Reinforcement Learning. 2016. \url{https://arxiv.org/abs/1605.02097}.
+\bibitem{cully} A. Cully, J. Clune, D. Tarapore and J.-B. Mouret. Robots that can
+adapt like animals. \emph{Nature} 521, 503--507, 2015.
+\url{https://arxiv.org/abs/1407.3501}.
+\bibitem{shnn} B. S. Reddy et al. Self-healing neural networks via modular patch layers for diverse
+structural and adversarial damages. \emph{Scientific Reports}, 2026.
+\url{https://doi.org/10.1038/s41598-026-57677-x}.
+\bibitem{stitch} Y. Bansal, P. Nakkiran and B. Barak. Revisiting Model Stitching to
+Compare Neural Representations. \emph{NeurIPS}, 2021.
+\url{https://arxiv.org/abs/2106.07682}.
+\bibitem{pathnet} C. Fernando et al. PathNet: Evolution Channels Gradient Descent
+in Super Neural Networks. 2017. \url{https://arxiv.org/abs/1701.08734}.
+\bibitem{supermask} V. Ramanujan et al. What's Hidden in a Randomly Weighted
+Neural Network? \emph{CVPR}, 2020.
+\url{https://openaccess.thecvf.com/content_CVPR_2020/html/Ramanujan_Whats_Hidden_in_a_Randomly_Weighted_Neural_Network_CVPR_2020_paper.html}.
+\bibitem{dreamcoder} K. Ellis et al. DreamCoder: Growing generalizable,
+interpretable knowledge with wake-sleep Bayesian program learning. 2020/2021.
+\url{https://arxiv.org/abs/2006.08381}.
+\bibitem{lilo} G. Grand et al. LILO: Learning Interpretable Libraries by Compressing
+and Documenting Code. \emph{ICLR}, 2024.
+\url{https://arxiv.org/abs/2310.19791}.
+\bibitem{selfmorph} J. Wu, Y. Guo and S.-T. Xia. Compute Has Shape: Self-Morphing
+the Internal Computation of Frozen LLMs. 2026.
+\url{https://arxiv.org/abs/2610.38382}.
+\bibitem{deadweights} M. Armstrong, N. Ayoobi and A. Mukherjee. Dead Weights, Live
+Signals: Feedforward Graphs of Frozen Language Models. 2026.
+\url{https://arxiv.org/abs/2604.08335}.
+\end{thebibliography}
+\end{document}

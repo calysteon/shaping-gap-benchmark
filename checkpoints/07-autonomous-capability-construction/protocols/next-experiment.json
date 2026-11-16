@@ -1,0 +1,47 @@
+{
+  "id": "checkpoint07-contract-only-construction-v1",
+  "status": "prospective_design_not_executed",
+  "question": "Can an automated runtime construct a successful repair from a failing arrangement using a task contract and fresh experience, without intact-response targets?",
+  "starting_point": "The three sealed damaged Doom controllers; original disabled rows remain absent.",
+  "allowed_information": [
+    "Frozen damaged visual adapter and action readout; inherited prior learning explicitly allowed",
+    "Surviving frozen component bank and acquired measurements of its own available responses/partials",
+    "Task success/reward and newly collected acquisition episodes",
+    "Generic allowed construction grammar and budget supplied by the experimenter"
+  ],
+  "excluded_information": [
+    "Intact hidden responses or partials",
+    "Intact trajectories, actions or policy outputs",
+    "Previously fitted repair maps or retained successful replacement bindings",
+    "Per-case human changes during acquisition"
+  ],
+  "fixed_arrays": [
+    "All original materialized fragment coefficients",
+    "Visual adapter and action readout"
+  ],
+  "acquired_object": [
+    "Component bindings or executable connections",
+    "One shared compatibility interface",
+    "Retained construction artifact and complete acquisition record"
+  ],
+  "active_component_cap": 4,
+  "primary_criterion": ">=80/100 successful fresh episodes per controller after the failing initial arrangement is sealed; report every controller independently.",
+  "selection": "All discovery and feedback use a new seed partition. Seal retained controller before the terminal set. Do not tune using terminal outcomes.",
+  "controls": {
+    "no_acquisition": "Unmodified damaged execution",
+    "interface_construction_only": "Autonomously acquire a map over the current surviving computation",
+    "joint_construction": "Autonomously acquire a component arrangement and its interface"
+  },
+  "interpretation": "Both acquisition arms are forms of shaping; their comparison identifies how reconstruction occurs, not whether randomized proposals count as shaping.",
+  "costs": [
+    "All candidate game interactions",
+    "Source response and partial measurements",
+    "Map/profile fitting",
+    "Failures and rollbacks",
+    "Held-out verification",
+    "Active and retained arrays",
+    "Archive and rehearsal state",
+    "Wall time and process RSS"
+  ],
+  "separate_future_construction": "Use the same algorithm on a contract with no prior successful controller; keep this distinct from reconstruction of a previously learned task."
+}

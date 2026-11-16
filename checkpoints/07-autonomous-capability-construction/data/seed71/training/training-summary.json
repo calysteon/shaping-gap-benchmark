@@ -1,0 +1,15 @@
+{
+  "wall_seconds": 27.674224707996473,
+  "frames": 331776,
+  "native_responses": 2328616,
+  "native_partials": 17694936,
+  "peak_rss": 64520192,
+  "original_bank_unchanged": true,
+  "active_components": [
+    12,
+    5,
+    11,
+    17
+  ],
+  "best_score": 1.0082
+}

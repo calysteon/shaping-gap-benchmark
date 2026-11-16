@@ -1,0 +1,239 @@
+{
+  "controllers": [
+    {
+      "seed": 71,
+      "training_wall_seconds": 27.674224707996473,
+      "training_requested_tics": 331776,
+      "training_native_responses": 2328616,
+      "training_native_partials": 17694936,
+      "training_peak_rss_bytes": 64520192,
+      "repair_wall_seconds": 10.391189250163734,
+      "repair_peak_rss_bytes": 107397120,
+      "source_history_array_bytes": 10240000,
+      "deployed_array_bytes": 52624,
+      "deployed_npz_bytes": 53110,
+      "source_archive_bytes": 5336,
+      "surviving_archive_bytes": 4952,
+      "training_development_requested_tics": 9912,
+      "lesion_selection_episodes": 400,
+      "lesion_selection_requested_tics": 24516,
+      "intact_lesion_reference_requested_tics": 772,
+      "rehearsal_requested_tics": 8192,
+      "repair_feedback_requested_tics": 29672,
+      "terminal_requested_tics": 45072,
+      "cost_definition": "Requested ticks are an upper bound at early terminal actions; includes all lesion trials, candidates and held-out tests. Source profiling is separate."
+    },
+    {
+      "seed": 72,
+      "training_wall_seconds": 30.130605791928247,
+      "training_requested_tics": 331776,
+      "training_native_responses": 2325952,
+      "training_native_partials": 17694936,
+      "training_peak_rss_bytes": 66174976,
+      "repair_wall_seconds": 10.507204999914393,
+      "repair_peak_rss_bytes": 109527040,
+      "source_history_array_bytes": 10240000,
+      "deployed_array_bytes": 52624,
+      "deployed_npz_bytes": 52803,
+      "source_archive_bytes": 5336,
+      "surviving_archive_bytes": 4952,
+      "training_development_requested_tics": 7248,
+      "lesion_selection_episodes": 400,
+      "lesion_selection_requested_tics": 28420,
+      "intact_lesion_reference_requested_tics": 796,
+      "rehearsal_requested_tics": 8192,
+      "repair_feedback_requested_tics": 21972,
+      "terminal_requested_tics": 39684,
+      "cost_definition": "Requested ticks are an upper bound at early terminal actions; includes all lesion trials, candidates and held-out tests. Source profiling is separate."
+    },
+    {
+      "seed": 73,
+      "training_wall_seconds": 29.928267209092155,
+      "training_requested_tics": 331776,
+      "training_native_responses": 2327928,
+      "training_native_partials": 17694936,
+      "training_peak_rss_bytes": 65028096,
+      "repair_wall_seconds": 10.859296416863799,
+      "repair_peak_rss_bytes": 108134400,
+      "source_history_array_bytes": 10240000,
+      "deployed_array_bytes": 52624,
+      "deployed_npz_bytes": 53155,
+      "source_archive_bytes": 5336,
+      "surviving_archive_bytes": 4952,
+      "training_development_requested_tics": 9224,
+      "lesion_selection_episodes": 400,
+      "lesion_selection_requested_tics": 24028,
+      "intact_lesion_reference_requested_tics": 768,
+      "rehearsal_requested_tics": 8192,
+      "repair_feedback_requested_tics": 24196,
+      "terminal_requested_tics": 47252,
+      "cost_definition": "Requested ticks are an upper bound at early terminal actions; includes all lesion trials, candidates and held-out tests. Source profiling is separate."
+    }
+  ],
+  "acquisition_details": [
+    {
+      "history_cost": {
+        "wall_seconds": 0.5499311669263989,
+        "episodes": 161,
+        "requested_tics": 8192,
+        "observations": 2048,
+        "seed_start": 400000,
+        "seed_end": 400160
+      },
+      "profile_cost": {
+        "wall_seconds": 0.15082162502221763,
+        "fit_points": 1536,
+        "check_points": 512,
+        "value_check_rmse": 0.20081866234075296,
+        "partial_check_rmse": 0.18597173854439394,
+        "profile_array_bytes": 14560,
+        "queried_pool_size": 20
+      },
+      "repair_arm_costs": {
+        "interface-only": {
+          "wall_seconds": 1.7129959999583662,
+          "feedback_episodes": 160,
+          "requested_tics": 21468,
+          "native_responses": 10734,
+          "native_partials": 0
+        },
+        "random-replacement": {
+          "wall_seconds": 0.6781436670571566,
+          "feedback_episodes": 160,
+          "requested_tics": 4280,
+          "native_responses": 4280,
+          "native_partials": 0
+        },
+        "guided-replacement": {
+          "wall_seconds": 0.6548728328198195,
+          "feedback_episodes": 160,
+          "requested_tics": 3924,
+          "native_responses": 3924,
+          "native_partials": 0
+        }
+      },
+      "original_archive_array_bytes": 5336,
+      "surviving_archive_array_bytes": 4952,
+      "source_history_array_bytes": 10240000,
+      "policy_parameter_bytes": 41704,
+      "wall_seconds": 10.391189250163734,
+      "peak_rss": 107397120
+    },
+    {
+      "history_cost": {
+        "wall_seconds": 0.6176906670443714,
+        "episodes": 168,
+        "requested_tics": 8192,
+        "observations": 2048,
+        "seed_start": 400000,
+        "seed_end": 400167
+      },
+      "profile_cost": {
+        "wall_seconds": 0.15655558300204575,
+        "fit_points": 1536,
+        "check_points": 512,
+        "value_check_rmse": 0.1782444422061542,
+        "partial_check_rmse": 0.18835507136805957,
+        "profile_array_bytes": 14560,
+        "queried_pool_size": 20
+      },
+      "repair_arm_costs": {
+        "interface-only": {
+          "wall_seconds": 1.3274122499860823,
+          "feedback_episodes": 160,
+          "requested_tics": 13960,
+          "native_responses": 6980,
+          "native_partials": 0
+        },
+        "random-replacement": {
+          "wall_seconds": 0.8651067919563502,
+          "feedback_episodes": 160,
+          "requested_tics": 4192,
+          "native_responses": 4192,
+          "native_partials": 0
+        },
+        "guided-replacement": {
+          "wall_seconds": 0.6917610839009285,
+          "feedback_episodes": 160,
+          "requested_tics": 3820,
+          "native_responses": 3820,
+          "native_partials": 0
+        }
+      },
+      "original_archive_array_bytes": 5336,
+      "surviving_archive_array_bytes": 4952,
+      "source_history_array_bytes": 10240000,
+      "policy_parameter_bytes": 41704,
+      "wall_seconds": 10.507204999914393,
+      "peak_rss": 109527040
+    },
+    {
+      "history_cost": {
+        "wall_seconds": 0.6143559159245342,
+        "episodes": 149,
+        "requested_tics": 8192,
+        "observations": 2048,
+        "seed_start": 400000,
+        "seed_end": 400148
+      },
+      "profile_cost": {
+        "wall_seconds": 0.15899233310483396,
+        "fit_points": 1536,
+        "check_points": 512,
+        "value_check_rmse": 0.1751823071234318,
+        "partial_check_rmse": 0.19275176309761533,
+        "profile_array_bytes": 14560,
+        "queried_pool_size": 20
+      },
+      "repair_arm_costs": {
+        "interface-only": {
+          "wall_seconds": 1.360567457973957,
+          "feedback_episodes": 160,
+          "requested_tics": 14468,
+          "native_responses": 7234,
+          "native_partials": 0
+        },
+        "random-replacement": {
+          "wall_seconds": 0.9637766249943525,
+          "feedback_episodes": 160,
+          "requested_tics": 5412,
+          "native_responses": 5412,
+          "native_partials": 0
+        },
+        "guided-replacement": {
+          "wall_seconds": 0.7271797920111567,
+          "feedback_episodes": 160,
+          "requested_tics": 4316,
+          "native_responses": 4316,
+          "native_partials": 0
+        }
+      },
+      "original_archive_array_bytes": 5336,
+      "surviving_archive_array_bytes": 4952,
+      "source_history_array_bytes": 10240000,
+      "policy_parameter_bytes": 41704,
+      "wall_seconds": 10.859296416863799,
+      "peak_rss": 108134400
+    }
+  ],
+  "engineering_first_run": {
+    "wall_seconds": 27.558388374978676,
+    "frames": -96658,
+    "native_responses": 2328616,
+    "native_partials": 17694936,
+    "peak_rss": 65667072,
+    "original_bank_unchanged": true,
+    "active_components": [
+      12,
+      5,
+      11,
+      17
+    ],
+    "best_score": 1.0082
+  },
+  "engineering_note": "Original intact-001 terminal-clock subtraction produced invalid negative tick counts. Raw records preserved. Wall time and behavioral results remain valid; intact-002 corrects accounting. Requested ticks in corrected runs conservatively bound early terminal actions.",
+  "historical_preparation": "Original Qwen training and Checkpoint05 extraction/preparation are inherited, not free; provenance and timing gaps remain in Checkpoint05.",
+  "scope": "All training, development, history collection, lesion trials, repair candidates, feedback and terminal tests are recorded separately. RSS, retained arrays, rehearsal memory, archive and native calls are different resources. No measured electrical-energy or customer savings.",
+  "rss_scope": "Python runner RUSAGE_SELF peak RSS; separate game-engine process memory is not included or measured.",
+  "deployment_array_audit": "All arrays in deployed-bank.npz, guided-replacement.npz and pixels.npz counted directly. Includes16 bytes for disabled identifiers omitted by the initial derived package tally."
+}

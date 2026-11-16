@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "06-cumulative-contract-interfaces",
+  "latest": "07-autonomous-capability-construction",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -150,6 +150,34 @@
       ],
       "guide": "checkpoints/06-cumulative-contract-interfaces/README.rst",
       "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/06-cumulative-contract-interfaces/checkpoint.json"
+    },
+    {
+      "number": 7,
+      "id": "07-autonomous-capability-construction",
+      "date": "2026-11-15",
+      "title": "Shaping Gap Benchmark VII: Autonomous Construction and Reconstruction of Missing Capability",
+      "authors": [
+        "Nathaniel Oh",
+        "Paul Attie"
+      ],
+      "paper": "checkpoints/07-autonomous-capability-construction/paper/shaping-gap-benchmark-vii.pdf",
+      "predecessor": "06-cumulative-contract-interfaces",
+      "status": "published-in-repository",
+      "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/07-autonomous-capability-construction/checkpoint.json",
+      "observed_advances": [
+        "Three pixels-only Doom Basic controllers: intact300/300, damaged28/300, autonomously acquired replacement/interface298/300 held-out successes.",
+        "Two of four active fragments removed in each controller; removed rows absent; native coefficients, trained visual adapter and action/value readouts fixed during repair; four-component cap retained.",
+        "Interface-only277/300 and random replacement/interface297/300 remain part of the evidence; no guided-selection advantage inferred.",
+        "All1500 original outcomes replay; independent native/partial/hash checks; portable fresh training and repair reproduce exact arrays/outcomes.",
+        "Post-pilot no-fit interventions yield218/300 with recruited components disabled and172/300 with identity maps; effects vary by controller."
+      ],
+      "research_scope": [
+        "Rehearsal-assisted reconstruction uses2048 pre-lesion response/partial observations per controller; task-contract-only acquisition is a prospective protocol.",
+        "Initial PPO trains visual adapters/readouts around frozen pretrained gate/up responses; source transformer graph and down projection are not executed.",
+        "One single-target Doom scenario, three controller seeds and100 shared held-out game seeds; not full-game Doom or general language improvement.",
+        "Deployed arrays52608bytes, separate10.24MB rehearsal arrays; archive, process RSS and all candidate/development costs reported."
+      ],
+      "guide": "checkpoints/07-autonomous-capability-construction/README.rst"
     }
   ]
 }
