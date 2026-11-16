@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 81,
+    "arm": "joint",
+    "initial": 0.27,
+    "retained": 0.99,
+    "strict_primary_met": true
+  },
+  {
+    "seed": 81,
+    "arm": "interface",
+    "initial": 0.27,
+    "retained": 1.0,
+    "strict_primary_met": true
+  },
+  {
+    "seed": 82,
+    "arm": "joint",
+    "initial": 0.33,
+    "retained": 0.97,
+    "strict_primary_met": false
+  },
+  {
+    "seed": 82,
+    "arm": "interface",
+    "initial": 0.33,
+    "retained": 0.95,
+    "strict_primary_met": false
+  },
+  {
+    "seed": 83,
+    "arm": "joint",
+    "initial": 0.26,
+    "retained": 0.99,
+    "strict_primary_met": true
+  },
+  {
+    "seed": 83,
+    "arm": "interface",
+    "initial": 0.26,
+    "retained": 1.0,
+    "strict_primary_met": true
+  }
+]

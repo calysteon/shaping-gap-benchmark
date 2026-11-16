@@ -1,0 +1,11 @@
+{
+  "bank_hash": "3f3061b463c3cad6484e5ac5b98c9424b8dfe1921c5fbff94e08035f355b3621",
+  "fixed_hash": "15791650b412c7feef649d33ba5279b7a8ce5a0cf83cc353581b54a2e32cefcb",
+  "retained_sha256": "164698debed8a62a1a10c247d785388ae69f0fcc0f8d1a635d353f49fb8de500",
+  "initial_sha256": "53c9f7df19ebc69f4c40a77bb82591a41bf1be3cb17b64bdac1fe5fab6afd93b",
+  "terminal_seeds": [
+    980000,
+    980099
+  ],
+  "no_terminal_evaluation_yet": true
+}

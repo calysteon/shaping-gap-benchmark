@@ -1,0 +1,101 @@
+{
+  "all_retained_arrays_exact": true,
+  "arrays": {
+    "bank.npz": true,
+    "pixels.npz": true,
+    "initial.npz": true,
+    "retained.npz": true,
+    "last.npz": true
+  },
+  "selection_rounds": [
+    {
+      "file": "selection-0020.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0040.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0060.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0080.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0100.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0120.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0140.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    },
+    {
+      "file": "selection-0160.json",
+      "accepted": true,
+      "selected": true,
+      "proposals": true,
+      "episodes": true
+    }
+  ],
+  "all_selections_exact": true,
+  "terminal_records_exact": true,
+  "terminal_episode_records": 200,
+  "method": "Fresh complete acquisition from portable code and compiled bank; no successful controller or rehearsal input.",
+  "cost": {
+    "wall_seconds": 57.927744542015716,
+    "calibration": {
+      "steps": 1024,
+      "requested_tics": 4096,
+      "episodes": 26,
+      "observation_count": 1024,
+      "array_bytes": 4718592,
+      "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+    },
+    "acquisition_steps": 163840,
+    "acquisition_requested_tics": 655360,
+    "acquisition_completed_episodes": 6537,
+    "development_requested_tics": 78424,
+    "development_episodes": 820,
+    "proposals": 24,
+    "accepted_rebindings": 3,
+    "native_responses": 4752624,
+    "native_partial_entries": 36163800,
+    "source_array_bytes": 5336,
+    "fixed_interface_bytes": 41736,
+    "acquired_interface_bytes": 880,
+    "training_critic_bytes": 40,
+    "active_bindings_bytes": 32,
+    "process_peak_rss": 69320704,
+    "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+    "best_development_score": 1.006715,
+    "source_and_fixed_hashes_unchanged": true
+  }
+}

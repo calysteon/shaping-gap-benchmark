@@ -1,0 +1,160 @@
+{"update": 1, "loss": 0.06372750111735463, "episodes": 20, "acquisition_tics": 4096, "recent_kill_rate": 0.5, "active": [12, 5, 11, 17], "wall_seconds": 1.1267397499177605}
+{"update": 2, "loss": 0.038507098970146585, "episodes": 37, "acquisition_tics": 8192, "recent_kill_rate": 0.43243243243243246, "active": [12, 5, 11, 17], "wall_seconds": 1.4102655418682843}
+{"update": 3, "loss": 0.05132513531507698, "episodes": 58, "acquisition_tics": 12288, "recent_kill_rate": 0.4482758620689655, "active": [12, 5, 11, 17], "wall_seconds": 1.694110499927774}
+{"update": 4, "loss": 0.10738431370752217, "episodes": 87, "acquisition_tics": 16384, "recent_kill_rate": 0.5172413793103449, "active": [12, 5, 11, 17], "wall_seconds": 1.9812449589371681}
+{"update": 5, "loss": 0.10713901155606087, "episodes": 114, "acquisition_tics": 20480, "recent_kill_rate": 0.54, "active": [12, 5, 11, 17], "wall_seconds": 2.266471999930218}
+{"update": 6, "loss": 0.08474292673893953, "episodes": 138, "acquisition_tics": 24576, "recent_kill_rate": 0.6, "active": [12, 5, 11, 17], "wall_seconds": 2.5515865839552134}
+{"update": 7, "loss": 0.06803259525254989, "episodes": 156, "acquisition_tics": 28672, "recent_kill_rate": 0.57, "active": [12, 5, 11, 17], "wall_seconds": 2.8331210839096457}
+{"update": 8, "loss": 0.1193063019766184, "episodes": 183, "acquisition_tics": 32768, "recent_kill_rate": 0.58, "active": [12, 5, 11, 17], "wall_seconds": 3.118259291863069}
+{"update": 9, "loss": 0.08652525867664825, "episodes": 206, "acquisition_tics": 36864, "recent_kill_rate": 0.57, "active": [12, 5, 11, 17], "wall_seconds": 3.4064289168454707}
+{"update": 10, "loss": 0.12870447614556943, "episodes": 240, "acquisition_tics": 40960, "recent_kill_rate": 0.65, "active": [12, 5, 11, 17], "wall_seconds": 3.732872791821137, "development_kill_rate": 0.5, "development_return": -157.25, "accepted_rebindings": 0, "proposal_count": 0}
+{"update": 11, "loss": 0.07516249750412692, "episodes": 261, "acquisition_tics": 45056, "recent_kill_rate": 0.64, "active": [12, 5, 11, 17], "wall_seconds": 4.367440333822742}
+{"update": 12, "loss": 0.13005283608764048, "episodes": 292, "acquisition_tics": 49152, "recent_kill_rate": 0.67, "active": [12, 5, 11, 17], "wall_seconds": 4.669554374879226}
+{"update": 13, "loss": 0.10135797064790501, "episodes": 318, "acquisition_tics": 53248, "recent_kill_rate": 0.63, "active": [12, 5, 11, 17], "wall_seconds": 5.0627194999251515}
+{"update": 14, "loss": 0.1250958595642154, "episodes": 347, "acquisition_tics": 57344, "recent_kill_rate": 0.66, "active": [12, 5, 11, 17], "wall_seconds": 5.355039624962956}
+{"update": 15, "loss": 0.10225229735638497, "episodes": 373, "acquisition_tics": 61440, "recent_kill_rate": 0.64, "active": [12, 5, 11, 17], "wall_seconds": 5.642473042011261}
+{"update": 16, "loss": 0.11802544717491698, "episodes": 400, "acquisition_tics": 65536, "recent_kill_rate": 0.65, "active": [12, 5, 11, 17], "wall_seconds": 5.928305541863665}
+{"update": 17, "loss": 0.12340608900885441, "episodes": 432, "acquisition_tics": 69632, "recent_kill_rate": 0.69, "active": [12, 5, 11, 17], "wall_seconds": 6.21574466698803}
+{"update": 18, "loss": 0.1200333418738631, "episodes": 466, "acquisition_tics": 73728, "recent_kill_rate": 0.76, "active": [12, 5, 11, 17], "wall_seconds": 6.634287209017202}
+{"update": 19, "loss": 0.11888372126260864, "episodes": 500, "acquisition_tics": 77824, "recent_kill_rate": 0.78, "active": [12, 5, 11, 17], "wall_seconds": 6.923148917034268}
+{"update": 20, "loss": 0.11944265560936977, "episodes": 538, "acquisition_tics": 81920, "recent_kill_rate": 0.81, "active": [12, 5, 11, 17], "wall_seconds": 7.249202667037025, "development_kill_rate": 0.9, "development_return": 13.2, "accepted_rebindings": 1, "proposal_count": 3}
+{"update": 21, "loss": 0.09820227504815436, "episodes": 567, "acquisition_tics": 86016, "recent_kill_rate": 0.76, "active": [12, 5, 3, 17], "wall_seconds": 8.305356916971505}
+{"update": 22, "loss": 0.12594579457264288, "episodes": 614, "acquisition_tics": 90112, "recent_kill_rate": 0.79, "active": [12, 5, 3, 17], "wall_seconds": 8.60072087496519}
+{"update": 23, "loss": 0.12391388288782516, "episodes": 654, "acquisition_tics": 94208, "recent_kill_rate": 0.82, "active": [12, 5, 3, 17], "wall_seconds": 8.891276333946735}
+{"update": 24, "loss": 0.12454254300513905, "episodes": 690, "acquisition_tics": 98304, "recent_kill_rate": 0.81, "active": [12, 5, 3, 17], "wall_seconds": 9.180903624976054}
+{"update": 25, "loss": 0.10611584650862498, "episodes": 722, "acquisition_tics": 102400, "recent_kill_rate": 0.75, "active": [12, 5, 3, 17], "wall_seconds": 9.470236749853939}
+{"update": 26, "loss": 0.11359039259208874, "episodes": 756, "acquisition_tics": 106496, "recent_kill_rate": 0.77, "active": [12, 5, 3, 17], "wall_seconds": 9.769229416968301}
+{"update": 27, "loss": 0.12021753743207715, "episodes": 793, "acquisition_tics": 110592, "recent_kill_rate": 0.77, "active": [12, 5, 3, 17], "wall_seconds": 10.058068834012374}
+{"update": 28, "loss": 0.12094803703815354, "episodes": 832, "acquisition_tics": 114688, "recent_kill_rate": 0.8, "active": [12, 5, 3, 17], "wall_seconds": 10.348362416960299}
+{"update": 29, "loss": 0.12949008245389435, "episodes": 879, "acquisition_tics": 118784, "recent_kill_rate": 0.82, "active": [12, 5, 3, 17], "wall_seconds": 10.640169499907643}
+{"update": 30, "loss": 0.09230514743284134, "episodes": 918, "acquisition_tics": 122880, "recent_kill_rate": 0.84, "active": [12, 5, 3, 17], "wall_seconds": 10.929423291934654, "development_kill_rate": 0.9, "development_return": 9.15, "accepted_rebindings": 1, "proposal_count": 3}
+{"update": 31, "loss": 0.10042371598614468, "episodes": 960, "acquisition_tics": 126976, "recent_kill_rate": 0.84, "active": [12, 5, 3, 17], "wall_seconds": 11.417766166850924}
+{"update": 32, "loss": 0.09199072283221073, "episodes": 1005, "acquisition_tics": 131072, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 11.713742999825627}
+{"update": 33, "loss": 0.08629624591694156, "episodes": 1052, "acquisition_tics": 135168, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 12.006483749952167}
+{"update": 34, "loss": 0.09984203958305542, "episodes": 1111, "acquisition_tics": 139264, "recent_kill_rate": 0.9, "active": [12, 5, 3, 17], "wall_seconds": 12.303218124900013}
+{"update": 35, "loss": 0.0878189464666733, "episodes": 1152, "acquisition_tics": 143360, "recent_kill_rate": 0.88, "active": [12, 5, 3, 17], "wall_seconds": 12.595022124936804}
+{"update": 36, "loss": 0.09075459477742559, "episodes": 1193, "acquisition_tics": 147456, "recent_kill_rate": 0.9, "active": [12, 5, 3, 17], "wall_seconds": 12.900294333929196}
+{"update": 37, "loss": 0.08656740961753862, "episodes": 1234, "acquisition_tics": 151552, "recent_kill_rate": 0.86, "active": [12, 5, 3, 17], "wall_seconds": 13.192581499926746}
+{"update": 38, "loss": 0.10038496928366647, "episodes": 1276, "acquisition_tics": 155648, "recent_kill_rate": 0.87, "active": [12, 5, 3, 17], "wall_seconds": 13.482750833965838}
+{"update": 39, "loss": 0.09691953985190986, "episodes": 1329, "acquisition_tics": 159744, "recent_kill_rate": 0.89, "active": [12, 5, 3, 17], "wall_seconds": 13.785107666859403}
+{"update": 40, "loss": 0.07758267202328106, "episodes": 1371, "acquisition_tics": 163840, "recent_kill_rate": 0.87, "active": [12, 5, 3, 17], "wall_seconds": 14.07858533388935, "development_kill_rate": 1.0, "development_return": 57.8, "accepted_rebindings": 1, "proposal_count": 6}
+{"update": 41, "loss": 0.09690633956277561, "episodes": 1425, "acquisition_tics": 167936, "recent_kill_rate": 0.86, "active": [12, 5, 3, 17], "wall_seconds": 15.070755499880761}
+{"update": 42, "loss": 0.0815623065638914, "episodes": 1474, "acquisition_tics": 172032, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 15.395861709024757}
+{"update": 43, "loss": 0.07657803097345989, "episodes": 1528, "acquisition_tics": 176128, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 15.69066704204306}
+{"update": 44, "loss": 0.08194823577100631, "episodes": 1590, "acquisition_tics": 180224, "recent_kill_rate": 0.93, "active": [12, 5, 3, 17], "wall_seconds": 15.98852458386682}
+{"update": 45, "loss": 0.07051051609025887, "episodes": 1660, "acquisition_tics": 184320, "recent_kill_rate": 0.95, "active": [12, 5, 3, 17], "wall_seconds": 16.29152416693978}
+{"update": 46, "loss": 0.0866055025477867, "episodes": 1706, "acquisition_tics": 188416, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 16.586678041843697}
+{"update": 47, "loss": 0.09958866853045552, "episodes": 1754, "acquisition_tics": 192512, "recent_kill_rate": 0.9, "active": [12, 5, 3, 17], "wall_seconds": 16.997745875036344}
+{"update": 48, "loss": 0.09531987235993906, "episodes": 1805, "acquisition_tics": 196608, "recent_kill_rate": 0.9, "active": [12, 5, 3, 17], "wall_seconds": 17.29175804182887}
+{"update": 49, "loss": 0.08930496469701145, "episodes": 1861, "acquisition_tics": 200704, "recent_kill_rate": 0.9, "active": [12, 5, 3, 17], "wall_seconds": 17.639871791936457}
+{"update": 50, "loss": 0.08586549210523342, "episodes": 1900, "acquisition_tics": 204800, "recent_kill_rate": 0.85, "active": [12, 5, 3, 17], "wall_seconds": 17.93226179201156, "development_kill_rate": 0.9, "development_return": 16.55, "accepted_rebindings": 1, "proposal_count": 6}
+{"update": 51, "loss": 0.12242819567238629, "episodes": 1963, "acquisition_tics": 208896, "recent_kill_rate": 0.86, "active": [12, 5, 3, 17], "wall_seconds": 18.41508020902984}
+{"update": 52, "loss": 0.0942446310999252, "episodes": 2014, "acquisition_tics": 212992, "recent_kill_rate": 0.91, "active": [12, 5, 3, 17], "wall_seconds": 18.709489083848894}
+{"update": 53, "loss": 0.10334381393235585, "episodes": 2086, "acquisition_tics": 217088, "recent_kill_rate": 0.95, "active": [12, 5, 3, 17], "wall_seconds": 19.01149708381854}
+{"update": 54, "loss": 0.06523980620082513, "episodes": 2146, "acquisition_tics": 221184, "recent_kill_rate": 0.96, "active": [12, 5, 3, 17], "wall_seconds": 19.308852083981037}
+{"update": 55, "loss": 0.06328217380559178, "episodes": 2211, "acquisition_tics": 225280, "recent_kill_rate": 0.95, "active": [12, 5, 3, 17], "wall_seconds": 19.607369791949168}
+{"update": 56, "loss": 0.08176676828439684, "episodes": 2267, "acquisition_tics": 229376, "recent_kill_rate": 0.94, "active": [12, 5, 3, 17], "wall_seconds": 19.901023874990642}
+{"update": 57, "loss": 0.07824067210898379, "episodes": 2337, "acquisition_tics": 233472, "recent_kill_rate": 0.95, "active": [12, 5, 3, 17], "wall_seconds": 20.218447333900258}
+{"update": 58, "loss": 0.07794331624969174, "episodes": 2403, "acquisition_tics": 237568, "recent_kill_rate": 0.96, "active": [12, 5, 3, 17], "wall_seconds": 20.528476999839768}
+{"update": 59, "loss": 0.06415994169084645, "episodes": 2468, "acquisition_tics": 241664, "recent_kill_rate": 0.94, "active": [12, 5, 3, 17], "wall_seconds": 20.828179041855037}
+{"update": 60, "loss": 0.0727447568364573, "episodes": 2532, "acquisition_tics": 245760, "recent_kill_rate": 0.94, "active": [12, 5, 3, 17], "wall_seconds": 21.126206874847412, "development_kill_rate": 0.95, "development_return": 46.4, "accepted_rebindings": 2, "proposal_count": 9}
+{"update": 61, "loss": 0.09164920067809383, "episodes": 2606, "acquisition_tics": 249856, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 22.096047000028193}
+{"update": 62, "loss": 0.0817120725179014, "episodes": 2672, "acquisition_tics": 253952, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 22.400659624952823}
+{"update": 63, "loss": 0.07517087146751286, "episodes": 2717, "acquisition_tics": 258048, "recent_kill_rate": 0.88, "active": [21, 5, 3, 17], "wall_seconds": 22.692644374910742}
+{"update": 64, "loss": 0.10302047875676984, "episodes": 2798, "acquisition_tics": 262144, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 22.996037874836475}
+{"update": 65, "loss": 0.061536607447290205, "episodes": 2876, "acquisition_tics": 266240, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 23.29865320888348}
+{"update": 66, "loss": 0.06325488569296216, "episodes": 2937, "acquisition_tics": 270336, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 23.594995999941602}
+{"update": 67, "loss": 0.08283832880982653, "episodes": 2999, "acquisition_tics": 274432, "recent_kill_rate": 0.92, "active": [21, 5, 3, 17], "wall_seconds": 23.897983291884884}
+{"update": 68, "loss": 0.09608221616369983, "episodes": 3067, "acquisition_tics": 278528, "recent_kill_rate": 0.92, "active": [21, 5, 3, 17], "wall_seconds": 24.200523874955252}
+{"update": 69, "loss": 0.09315081415189985, "episodes": 3121, "acquisition_tics": 282624, "recent_kill_rate": 0.93, "active": [21, 5, 3, 17], "wall_seconds": 24.493726374814287}
+{"update": 70, "loss": 0.08626761875822543, "episodes": 3189, "acquisition_tics": 286720, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 24.800556124886498, "development_kill_rate": 0.95, "development_return": 41.05, "accepted_rebindings": 2, "proposal_count": 9}
+{"update": 71, "loss": 0.07754360837037584, "episodes": 3267, "acquisition_tics": 290816, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 25.27462491695769}
+{"update": 72, "loss": 0.04697101141280993, "episodes": 3361, "acquisition_tics": 294912, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 25.633161583915353}
+{"update": 73, "loss": 0.05585300777104383, "episodes": 3427, "acquisition_tics": 299008, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 25.93624887499027}
+{"update": 74, "loss": 0.060117201342692383, "episodes": 3505, "acquisition_tics": 303104, "recent_kill_rate": 0.98, "active": [21, 5, 3, 17], "wall_seconds": 26.240384583827108}
+{"update": 75, "loss": 0.060254485008519494, "episodes": 3580, "acquisition_tics": 307200, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 26.540936833946034}
+{"update": 76, "loss": 0.06951580602534788, "episodes": 3657, "acquisition_tics": 311296, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 26.934271584032103}
+{"update": 77, "loss": 0.0737925870300159, "episodes": 3741, "acquisition_tics": 315392, "recent_kill_rate": 0.96, "active": [21, 5, 3, 17], "wall_seconds": 27.243243874982}
+{"update": 78, "loss": 0.06892021126445201, "episodes": 3819, "acquisition_tics": 319488, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 27.544914916856214}
+{"update": 79, "loss": 0.07201737132011807, "episodes": 3888, "acquisition_tics": 323584, "recent_kill_rate": 0.96, "active": [21, 5, 3, 17], "wall_seconds": 27.88287120894529}
+{"update": 80, "loss": 0.06527160059868693, "episodes": 3968, "acquisition_tics": 327680, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 28.187276999931782, "development_kill_rate": 0.95, "development_return": 53.5, "accepted_rebindings": 2, "proposal_count": 12}
+{"update": 81, "loss": 0.06223564791258216, "episodes": 4053, "acquisition_tics": 331776, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 29.106807000003755}
+{"update": 82, "loss": 0.05841978000599015, "episodes": 4136, "acquisition_tics": 335872, "recent_kill_rate": 0.98, "active": [21, 5, 3, 17], "wall_seconds": 29.412253833841532}
+{"update": 83, "loss": 0.07016581971431014, "episodes": 4202, "acquisition_tics": 339968, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 29.711313375039026}
+{"update": 84, "loss": 0.05272307400975374, "episodes": 4304, "acquisition_tics": 344064, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 30.02225891686976}
+{"update": 85, "loss": 0.048874677047047684, "episodes": 4377, "acquisition_tics": 348160, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 30.32394991698675}
+{"update": 86, "loss": 0.07104186995479464, "episodes": 4445, "acquisition_tics": 352256, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 30.62343837483786}
+{"update": 87, "loss": 0.0706502283921552, "episodes": 4527, "acquisition_tics": 356352, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 30.93338454188779}
+{"update": 88, "loss": 0.05623736128470136, "episodes": 4607, "acquisition_tics": 360448, "recent_kill_rate": 0.96, "active": [21, 5, 3, 17], "wall_seconds": 31.24672641698271}
+{"update": 89, "loss": 0.039749406259439755, "episodes": 4703, "acquisition_tics": 364544, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 31.557722083991393}
+{"update": 90, "loss": 0.04703767588233982, "episodes": 4784, "acquisition_tics": 368640, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 31.86032258393243, "development_kill_rate": 0.95, "development_return": 52.3, "accepted_rebindings": 2, "proposal_count": 12}
+{"update": 91, "loss": 0.04837284364292046, "episodes": 4876, "acquisition_tics": 372736, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 32.32114858389832}
+{"update": 92, "loss": 0.06660671614583132, "episodes": 4959, "acquisition_tics": 376832, "recent_kill_rate": 0.94, "active": [21, 5, 3, 17], "wall_seconds": 32.62524424982257}
+{"update": 93, "loss": 0.06390397486011508, "episodes": 5045, "acquisition_tics": 380928, "recent_kill_rate": 0.96, "active": [21, 5, 3, 17], "wall_seconds": 32.930240917019546}
+{"update": 94, "loss": 0.059539465174137614, "episodes": 5128, "acquisition_tics": 385024, "recent_kill_rate": 0.95, "active": [21, 5, 3, 17], "wall_seconds": 33.23388229194097}
+{"update": 95, "loss": 0.06555567692830343, "episodes": 5224, "acquisition_tics": 389120, "recent_kill_rate": 0.96, "active": [21, 5, 3, 17], "wall_seconds": 33.54160499991849}
+{"update": 96, "loss": 0.04357965794815961, "episodes": 5316, "acquisition_tics": 393216, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 33.84842704189941}
+{"update": 97, "loss": 0.0331118031931437, "episodes": 5408, "acquisition_tics": 397312, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 34.165928166825324}
+{"update": 98, "loss": 0.03762301064444556, "episodes": 5514, "acquisition_tics": 401408, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 34.478701167041436}
+{"update": 99, "loss": 0.042629018913946444, "episodes": 5597, "acquisition_tics": 405504, "recent_kill_rate": 0.97, "active": [21, 5, 3, 17], "wall_seconds": 34.78843712504022}
+{"update": 100, "loss": 0.041476540764340715, "episodes": 5685, "acquisition_tics": 409600, "recent_kill_rate": 0.99, "active": [21, 5, 3, 17], "wall_seconds": 35.09557383391075, "development_kill_rate": 0.95, "development_return": 57.3, "accepted_rebindings": 3, "proposal_count": 15}
+{"update": 101, "loss": 0.0678976473350031, "episodes": 5740, "acquisition_tics": 413696, "recent_kill_rate": 0.92, "active": [21, 5, 3, 10], "wall_seconds": 36.10075837490149}
+{"update": 102, "loss": 0.07418206167833215, "episodes": 5807, "acquisition_tics": 417792, "recent_kill_rate": 0.93, "active": [21, 5, 3, 10], "wall_seconds": 36.39928079186939}
+{"update": 103, "loss": 0.07627376145546573, "episodes": 5879, "acquisition_tics": 421888, "recent_kill_rate": 0.95, "active": [21, 5, 3, 10], "wall_seconds": 36.71120200003497}
+{"update": 104, "loss": 0.06026308052774312, "episodes": 5942, "acquisition_tics": 425984, "recent_kill_rate": 0.94, "active": [21, 5, 3, 10], "wall_seconds": 37.09429854201153}
+{"update": 105, "loss": 0.061843710019013155, "episodes": 6014, "acquisition_tics": 430080, "recent_kill_rate": 0.97, "active": [21, 5, 3, 10], "wall_seconds": 37.416536083910614}
+{"update": 106, "loss": 0.06819735088761825, "episodes": 6100, "acquisition_tics": 434176, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 37.72348258388229}
+{"update": 107, "loss": 0.06764131233048581, "episodes": 6167, "acquisition_tics": 438272, "recent_kill_rate": 0.94, "active": [21, 5, 3, 10], "wall_seconds": 38.052187624853104}
+{"update": 108, "loss": 0.06645514885536642, "episodes": 6246, "acquisition_tics": 442368, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 38.37697770888917}
+{"update": 109, "loss": 0.06446974676898165, "episodes": 6314, "acquisition_tics": 446464, "recent_kill_rate": 0.95, "active": [21, 5, 3, 10], "wall_seconds": 38.67648050002754}
+{"update": 110, "loss": 0.04206557970947075, "episodes": 6403, "acquisition_tics": 450560, "recent_kill_rate": 1.0, "active": [21, 5, 3, 10], "wall_seconds": 38.98061645892449, "development_kill_rate": 0.95, "development_return": 44.65, "accepted_rebindings": 3, "proposal_count": 15}
+{"update": 111, "loss": 0.040757360917731626, "episodes": 6494, "acquisition_tics": 454656, "recent_kill_rate": 0.98, "active": [21, 5, 3, 10], "wall_seconds": 39.45049162488431}
+{"update": 112, "loss": 0.05687769192254418, "episodes": 6570, "acquisition_tics": 458752, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 39.75329958391376}
+{"update": 113, "loss": 0.06051468548204319, "episodes": 6629, "acquisition_tics": 462848, "recent_kill_rate": 0.92, "active": [21, 5, 3, 10], "wall_seconds": 40.04826595890336}
+{"update": 114, "loss": 0.0723333099030341, "episodes": 6703, "acquisition_tics": 466944, "recent_kill_rate": 0.94, "active": [21, 5, 3, 10], "wall_seconds": 40.34933629189618}
+{"update": 115, "loss": 0.07361889109814879, "episodes": 6785, "acquisition_tics": 471040, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 40.651965708937496}
+{"update": 116, "loss": 0.06577036591105638, "episodes": 6873, "acquisition_tics": 475136, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 40.96881941682659}
+{"update": 117, "loss": 0.06720606430257378, "episodes": 6963, "acquisition_tics": 479232, "recent_kill_rate": 0.96, "active": [21, 5, 3, 10], "wall_seconds": 41.27749395882711}
+{"update": 118, "loss": 0.04209314796157446, "episodes": 7063, "acquisition_tics": 483328, "recent_kill_rate": 0.98, "active": [21, 5, 3, 10], "wall_seconds": 41.586401500040665}
+{"update": 119, "loss": 0.045262814723232146, "episodes": 7155, "acquisition_tics": 487424, "recent_kill_rate": 0.99, "active": [21, 5, 3, 10], "wall_seconds": 41.89324670890346}
+{"update": 120, "loss": 0.05222791741523464, "episodes": 7248, "acquisition_tics": 491520, "recent_kill_rate": 0.97, "active": [21, 5, 3, 10], "wall_seconds": 42.20314541691914, "development_kill_rate": 1.0, "development_return": 68.3, "accepted_rebindings": 4, "proposal_count": 18}
+{"update": 121, "loss": 0.06403540403060093, "episodes": 7305, "acquisition_tics": 495616, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 43.1070576668717}
+{"update": 122, "loss": 0.06399547622524754, "episodes": 7377, "acquisition_tics": 499712, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 43.40855774981901}
+{"update": 123, "loss": 0.0743107549815119, "episodes": 7446, "acquisition_tics": 503808, "recent_kill_rate": 0.95, "active": [21, 23, 3, 10], "wall_seconds": 43.70554816699587}
+{"update": 124, "loss": 0.07738907127959871, "episodes": 7507, "acquisition_tics": 507904, "recent_kill_rate": 0.93, "active": [21, 23, 3, 10], "wall_seconds": 44.009196209022775}
+{"update": 125, "loss": 0.07379953085432618, "episodes": 7580, "acquisition_tics": 512000, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 44.31830041692592}
+{"update": 126, "loss": 0.05475397208680569, "episodes": 7673, "acquisition_tics": 516096, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 44.6369794588536}
+{"update": 127, "loss": 0.057293614820980186, "episodes": 7748, "acquisition_tics": 520192, "recent_kill_rate": 0.95, "active": [21, 23, 3, 10], "wall_seconds": 44.93838395900093}
+{"update": 128, "loss": 0.06445317965380205, "episodes": 7815, "acquisition_tics": 524288, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 45.2421173339244}
+{"update": 129, "loss": 0.07355702552026629, "episodes": 7890, "acquisition_tics": 528384, "recent_kill_rate": 0.95, "active": [21, 23, 3, 10], "wall_seconds": 45.544235166860744}
+{"update": 130, "loss": 0.07955001228211196, "episodes": 7978, "acquisition_tics": 532480, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 45.87063916702755, "development_kill_rate": 1.0, "development_return": 68.8, "accepted_rebindings": 4, "proposal_count": 18}
+{"update": 131, "loss": 0.07113254012845162, "episodes": 8060, "acquisition_tics": 536576, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 46.33037233399227}
+{"update": 132, "loss": 0.07102321517066763, "episodes": 8145, "acquisition_tics": 540672, "recent_kill_rate": 0.97, "active": [21, 23, 3, 10], "wall_seconds": 46.63633220898919}
+{"update": 133, "loss": 0.08395411403962501, "episodes": 8210, "acquisition_tics": 544768, "recent_kill_rate": 0.93, "active": [21, 23, 3, 10], "wall_seconds": 46.93351387488656}
+{"update": 134, "loss": 0.06174532123945631, "episodes": 8302, "acquisition_tics": 548864, "recent_kill_rate": 0.97, "active": [21, 23, 3, 10], "wall_seconds": 47.333970124833286}
+{"update": 135, "loss": 0.07082714376052597, "episodes": 8368, "acquisition_tics": 552960, "recent_kill_rate": 0.93, "active": [21, 23, 3, 10], "wall_seconds": 47.635034958831966}
+{"update": 136, "loss": 0.08044533183114398, "episodes": 8454, "acquisition_tics": 557056, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 47.93905783398077}
+{"update": 137, "loss": 0.050575009907614876, "episodes": 8556, "acquisition_tics": 561152, "recent_kill_rate": 1.0, "active": [21, 23, 3, 10], "wall_seconds": 48.26791933388449}
+{"update": 138, "loss": 0.0453037065676404, "episodes": 8644, "acquisition_tics": 565248, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 48.59787541697733}
+{"update": 139, "loss": 0.07287087274423142, "episodes": 8726, "acquisition_tics": 569344, "recent_kill_rate": 0.95, "active": [21, 23, 3, 10], "wall_seconds": 48.90319266682491}
+{"update": 140, "loss": 0.05384092003720372, "episodes": 8819, "acquisition_tics": 573440, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 49.210707125021145, "development_kill_rate": 1.0, "development_return": 70.55, "accepted_rebindings": 4, "proposal_count": 21}
+{"update": 141, "loss": 0.04153652394871379, "episodes": 8929, "acquisition_tics": 577536, "recent_kill_rate": 0.99, "active": [21, 23, 3, 10], "wall_seconds": 50.13703583390452}
+{"update": 142, "loss": 0.05504352468574337, "episodes": 9008, "acquisition_tics": 581632, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 50.43876937497407}
+{"update": 143, "loss": 0.041110576593267036, "episodes": 9092, "acquisition_tics": 585728, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 50.740910541964695}
+{"update": 144, "loss": 0.06149881043083575, "episodes": 9176, "acquisition_tics": 589824, "recent_kill_rate": 0.95, "active": [21, 23, 3, 10], "wall_seconds": 51.04394091689028}
+{"update": 145, "loss": 0.0758308843983387, "episodes": 9260, "acquisition_tics": 593920, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 51.34690691693686}
+{"update": 146, "loss": 0.05497893008671737, "episodes": 9342, "acquisition_tics": 598016, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 51.6496979999356}
+{"update": 147, "loss": 0.06249015119130027, "episodes": 9424, "acquisition_tics": 602112, "recent_kill_rate": 0.94, "active": [21, 23, 3, 10], "wall_seconds": 51.95253324997611}
+{"update": 148, "loss": 0.04784498037915568, "episodes": 9532, "acquisition_tics": 606208, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 52.26249033398926}
+{"update": 149, "loss": 0.05263399597581292, "episodes": 9637, "acquisition_tics": 610304, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 52.57366679189727}
+{"update": 150, "loss": 0.05215896823194183, "episodes": 9723, "acquisition_tics": 614400, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 52.87735320883803, "development_kill_rate": 1.0, "development_return": 73.4, "accepted_rebindings": 4, "proposal_count": 21}
+{"update": 151, "loss": 0.05356031906398106, "episodes": 9806, "acquisition_tics": 618496, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 53.320554833859205}
+{"update": 152, "loss": 0.06614425138021358, "episodes": 9885, "acquisition_tics": 622592, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 53.62493095896207}
+{"update": 153, "loss": 0.023947090677436566, "episodes": 9999, "acquisition_tics": 626688, "recent_kill_rate": 1.0, "active": [21, 23, 3, 10], "wall_seconds": 53.939419667003676}
+{"update": 154, "loss": 0.05520041639253647, "episodes": 10091, "acquisition_tics": 630784, "recent_kill_rate": 0.97, "active": [21, 23, 3, 10], "wall_seconds": 54.385474083945155}
+{"update": 155, "loss": 0.050164314938431466, "episodes": 10190, "acquisition_tics": 634880, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 54.71544066700153}
+{"update": 156, "loss": 0.05943002278199829, "episodes": 10282, "acquisition_tics": 638976, "recent_kill_rate": 0.97, "active": [21, 23, 3, 10], "wall_seconds": 55.02627516700886}
+{"update": 157, "loss": 0.04372367690839699, "episodes": 10391, "acquisition_tics": 643072, "recent_kill_rate": 0.98, "active": [21, 23, 3, 10], "wall_seconds": 55.34254191699438}
+{"update": 158, "loss": 0.05675852420355032, "episodes": 10480, "acquisition_tics": 647168, "recent_kill_rate": 0.97, "active": [21, 23, 3, 10], "wall_seconds": 55.66093329200521}
+{"update": 159, "loss": 0.06965934106612166, "episodes": 10566, "acquisition_tics": 651264, "recent_kill_rate": 0.96, "active": [21, 23, 3, 10], "wall_seconds": 55.96282370900735}
+{"update": 160, "loss": 0.04046819533307885, "episodes": 10677, "acquisition_tics": 655360, "recent_kill_rate": 0.99, "active": [21, 23, 3, 10], "wall_seconds": 56.332620959030464, "development_kill_rate": 1.0, "development_return": 74.95, "accepted_rebindings": 5, "proposal_count": 24}

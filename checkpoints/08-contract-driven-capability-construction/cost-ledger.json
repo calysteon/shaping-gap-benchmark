@@ -1,0 +1,306 @@
+{
+  "runs": [
+    {
+      "seed": 81,
+      "arm": "joint",
+      "original_acquisition": {
+        "wall_seconds": 58.21290441695601,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 26,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6537,
+        "development_requested_tics": 78424,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 3,
+        "native_responses": 4777224,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 67649536,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.006715,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 27544,
+        "wall_seconds": 1.7855492499656975,
+        "native_responses_derived_from_four_per_action": 27544
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 140220,
+        "wall_seconds": 9.477750708116218,
+        "native_responses_derived_from_four_per_action": 115524
+      }
+    },
+    {
+      "seed": 81,
+      "arm": "interface",
+      "original_acquisition": {
+        "wall_seconds": 53.32147879200056,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 26,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6672,
+        "development_requested_tics": 29060,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4641844,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 65142784,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.005665,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 27256,
+        "wall_seconds": 1.7530910829082131,
+        "native_responses_derived_from_four_per_action": 27256
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 120916,
+        "wall_seconds": 7.674818336032331,
+        "native_responses_derived_from_four_per_action": 90916
+      }
+    },
+    {
+      "seed": 82,
+      "arm": "joint",
+      "original_acquisition": {
+        "wall_seconds": 59.294352958211675,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 20,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6054,
+        "development_requested_tics": 79688,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 2,
+        "native_responses": 4778488,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 69828608,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.00349,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 30228,
+        "wall_seconds": 1.96172837424092,
+        "native_responses_derived_from_four_per_action": 30228
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 125896,
+        "wall_seconds": 8.396717956988141,
+        "native_responses_derived_from_four_per_action": 95896
+      }
+    },
+    {
+      "seed": 82,
+      "arm": "interface",
+      "original_acquisition": {
+        "wall_seconds": 51.540987791959196,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 20,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6182,
+        "development_requested_tics": 27708,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4640492,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 65306624,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.004205,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 30328,
+        "wall_seconds": 1.9589106249623,
+        "native_responses_derived_from_four_per_action": 30328
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 123064,
+        "wall_seconds": 8.146096791839227,
+        "native_responses_derived_from_four_per_action": 98368
+      }
+    },
+    {
+      "seed": 83,
+      "arm": "joint",
+      "original_acquisition": {
+        "wall_seconds": 56.98202004190534,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 25,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 10677,
+        "development_requested_tics": 44844,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 5,
+        "native_responses": 4743644,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 70467584,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.007495,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 30148,
+        "wall_seconds": 2.096803375054151,
+        "native_responses_derived_from_four_per_action": 30148
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 159600,
+        "wall_seconds": 10.42150624957867,
+        "native_responses_derived_from_four_per_action": 134904
+      }
+    },
+    {
+      "seed": 83,
+      "arm": "interface",
+      "original_acquisition": {
+        "wall_seconds": 53.329244708875194,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 25,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 11108,
+        "development_requested_tics": 20440,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4633224,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 66879488,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.00774,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "terminal": {
+        "episodes": 200,
+        "requested_tics": 29236,
+        "wall_seconds": 2.065948042087257,
+        "native_responses_derived_from_four_per_action": 29236
+      },
+      "replay_and_interventions": {
+        "episodes": 700,
+        "requested_tics": 116196,
+        "wall_seconds": 7.567634500795975,
+        "native_responses_derived_from_four_per_action": 91500
+      }
+    }
+  ],
+  "fresh_acquisition_verification": {
+    "wall_seconds": 57.927744542015716,
+    "calibration": {
+      "steps": 1024,
+      "requested_tics": 4096,
+      "episodes": 26,
+      "observation_count": 1024,
+      "array_bytes": 4718592,
+      "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+    },
+    "acquisition_steps": 163840,
+    "acquisition_requested_tics": 655360,
+    "acquisition_completed_episodes": 6537,
+    "development_requested_tics": 78424,
+    "development_episodes": 820,
+    "proposals": 24,
+    "accepted_rebindings": 3,
+    "native_responses": 4752624,
+    "native_partial_entries": 36163800,
+    "source_array_bytes": 5336,
+    "fixed_interface_bytes": 41736,
+    "acquired_interface_bytes": 880,
+    "training_critic_bytes": 40,
+    "active_bindings_bytes": 32,
+    "process_peak_rss": 69320704,
+    "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+    "best_development_score": 1.006715,
+    "source_and_fixed_hashes_unchanged": true
+  },
+  "inherited": "Original source pretraining and extraction inherited from Checkpoint05; not measured or assigned zero here.",
+  "scope": "Requested game tics, source response/partial entries, arrays, original wall/RSS, validation wall. No electricity measurement; RSS excludes game process.",
+  "derived_counter_rule": "Four active scalar native responses per normal action step; four requested tics per step. Zero-source intervention executes no source responses."
+}

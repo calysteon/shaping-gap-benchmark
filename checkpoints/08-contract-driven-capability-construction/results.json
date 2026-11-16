@@ -1,0 +1,625 @@
+{
+  "question": "First acquisition from task feedback without a previously successful controller.",
+  "source": "Qwen3-0.6B native RMSNorm/SwiGLU gate/up scalar fragments; Checkpoint05 context151003.",
+  "source_components": 24,
+  "active_cap": 4,
+  "acquired_interface_parameters": 110,
+  "auxiliary_critic_parameters": 5,
+  "primary_original_criterion": "Retained>=80/100 and initial<=30/100 per run; all independent controller seeds reported.",
+  "task_contract": ">=80% success on ViZDoom Basic single-target game distribution.",
+  "seeds": [
+    81,
+    82,
+    83
+  ],
+  "heldout_game_seeds": [
+    980000,
+    980001,
+    980002,
+    980003,
+    980004,
+    980005,
+    980006,
+    980007,
+    980008,
+    980009,
+    980010,
+    980011,
+    980012,
+    980013,
+    980014,
+    980015,
+    980016,
+    980017,
+    980018,
+    980019,
+    980020,
+    980021,
+    980022,
+    980023,
+    980024,
+    980025,
+    980026,
+    980027,
+    980028,
+    980029,
+    980030,
+    980031,
+    980032,
+    980033,
+    980034,
+    980035,
+    980036,
+    980037,
+    980038,
+    980039,
+    980040,
+    980041,
+    980042,
+    980043,
+    980044,
+    980045,
+    980046,
+    980047,
+    980048,
+    980049,
+    980050,
+    980051,
+    980052,
+    980053,
+    980054,
+    980055,
+    980056,
+    980057,
+    980058,
+    980059,
+    980060,
+    980061,
+    980062,
+    980063,
+    980064,
+    980065,
+    980066,
+    980067,
+    980068,
+    980069,
+    980070,
+    980071,
+    980072,
+    980073,
+    980074,
+    980075,
+    980076,
+    980077,
+    980078,
+    980079,
+    980080,
+    980081,
+    980082,
+    980083,
+    980084,
+    980085,
+    980086,
+    980087,
+    980088,
+    980089,
+    980090,
+    980091,
+    980092,
+    980093,
+    980094,
+    980095,
+    980096,
+    980097,
+    980098,
+    980099
+  ],
+  "initial_successes": 86,
+  "joint_successes": 295,
+  "interface_successes": 295,
+  "denominator": 300,
+  "distinct_initial_and_retained_controller_episode_pairs": 900,
+  "all_replay_records_including_duplicated_paired_initials": 1200,
+  "initial_reference_reused": false,
+  "pre_damage_targets_used": false,
+  "source_weights_frozen": true,
+  "random_visual_projection_and_action_decoder_frozen": true,
+  "controller_seed81_is_engineering_pilot": true,
+  "implementation_changed_after_pilot": false,
+  "timing_scope": "Sequential acquisitions on the same computer; short validation inference may overlap acquisition. Not a controlled throughput or energy comparison.",
+  "scope": "Newly learned game controller interfaces over frozen components; not a demonstration of improved language-model answers or pretrained necessity.",
+  "runs": [
+    {
+      "seed": 81,
+      "arm": "joint",
+      "initial_successes": 27,
+      "retained_successes": 99,
+      "initial_return": -281.38,
+      "retained_return": 52.52,
+      "quality_met": true,
+      "strict_initial_failure_met": true,
+      "retained_update": 150,
+      "retained_active": [
+        12,
+        5,
+        13,
+        4
+      ],
+      "cost": {
+        "wall_seconds": 58.21290441695601,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 26,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6537,
+        "development_requested_tics": 78424,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 3,
+        "native_responses": 4777224,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 67649536,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.006715,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          12,
+          5,
+          13,
+          4
+        ],
+        "replay_rates": {
+          "initial": 0.27,
+          "retained": 0.99
+        },
+        "intervention_rates": {
+          "initial_bindings": 0.71,
+          "initial_input_interface": 0.24,
+          "initial_output_interface": 0.36,
+          "zero_source": 0.22,
+          "blank_pixels": 0.0
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    },
+    {
+      "seed": 81,
+      "arm": "interface",
+      "initial_successes": 27,
+      "retained_successes": 100,
+      "initial_return": -281.38,
+      "retained_return": 55.94,
+      "quality_met": true,
+      "strict_initial_failure_met": true,
+      "retained_update": 160,
+      "retained_active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "cost": {
+        "wall_seconds": 53.32147879200056,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 26,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6672,
+        "development_requested_tics": 29060,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4641844,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 65142784,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.005665,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "replay_rates": {
+          "initial": 0.27,
+          "retained": 1.0
+        },
+        "intervention_rates": {
+          "initial_bindings": 1.0,
+          "initial_input_interface": 0.19,
+          "initial_output_interface": 0.97,
+          "zero_source": 0.0,
+          "blank_pixels": 0.0
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    },
+    {
+      "seed": 82,
+      "arm": "joint",
+      "initial_successes": 33,
+      "retained_successes": 97,
+      "initial_return": -227.05,
+      "retained_return": 12.09,
+      "quality_met": true,
+      "strict_initial_failure_met": false,
+      "retained_update": 120,
+      "retained_active": [
+        12,
+        5,
+        10,
+        17
+      ],
+      "cost": {
+        "wall_seconds": 59.294352958211675,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 20,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6054,
+        "development_requested_tics": 79688,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 2,
+        "native_responses": 4778488,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 69828608,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.00349,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          12,
+          5,
+          10,
+          17
+        ],
+        "replay_rates": {
+          "initial": 0.33,
+          "retained": 0.97
+        },
+        "intervention_rates": {
+          "initial_bindings": 0.97,
+          "initial_input_interface": 0.4,
+          "initial_output_interface": 0.82,
+          "zero_source": 0.0,
+          "blank_pixels": 0.22
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    },
+    {
+      "seed": 82,
+      "arm": "interface",
+      "initial_successes": 33,
+      "retained_successes": 95,
+      "initial_return": -227.05,
+      "retained_return": 0.94,
+      "quality_met": true,
+      "strict_initial_failure_met": false,
+      "retained_update": 160,
+      "retained_active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "cost": {
+        "wall_seconds": 51.540987791959196,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 20,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 6182,
+        "development_requested_tics": 27708,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4640492,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 65306624,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.004205,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "replay_rates": {
+          "initial": 0.33,
+          "retained": 0.95
+        },
+        "intervention_rates": {
+          "initial_bindings": 0.95,
+          "initial_input_interface": 0.34,
+          "initial_output_interface": 0.66,
+          "zero_source": 0.22,
+          "blank_pixels": 0.22
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    },
+    {
+      "seed": 83,
+      "arm": "joint",
+      "initial_successes": 26,
+      "retained_successes": 99,
+      "initial_return": -306.79,
+      "retained_return": 56.02,
+      "quality_met": true,
+      "strict_initial_failure_met": true,
+      "retained_update": 160,
+      "retained_active": [
+        21,
+        23,
+        3,
+        2
+      ],
+      "cost": {
+        "wall_seconds": 56.98202004190534,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 25,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 10677,
+        "development_requested_tics": 44844,
+        "development_episodes": 820,
+        "proposals": 24,
+        "accepted_rebindings": 5,
+        "native_responses": 4743644,
+        "native_partial_entries": 36163800,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 70467584,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.007495,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          21,
+          23,
+          3,
+          2
+        ],
+        "replay_rates": {
+          "initial": 0.26,
+          "retained": 0.99
+        },
+        "intervention_rates": {
+          "initial_bindings": 0.24,
+          "initial_input_interface": 0.17,
+          "initial_output_interface": 0.07,
+          "zero_source": 0.22,
+          "blank_pixels": 0.22
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    },
+    {
+      "seed": 83,
+      "arm": "interface",
+      "initial_successes": 26,
+      "retained_successes": 100,
+      "initial_return": -306.79,
+      "retained_return": 70.62,
+      "quality_met": true,
+      "strict_initial_failure_met": true,
+      "retained_update": 120,
+      "retained_active": [
+        12,
+        5,
+        11,
+        17
+      ],
+      "cost": {
+        "wall_seconds": 53.329244708875194,
+        "calibration": {
+          "steps": 1024,
+          "requested_tics": 4096,
+          "episodes": 25,
+          "observation_count": 1024,
+          "array_bytes": 4718592,
+          "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+        },
+        "acquisition_steps": 163840,
+        "acquisition_requested_tics": 655360,
+        "acquisition_completed_episodes": 11108,
+        "development_requested_tics": 20440,
+        "development_episodes": 340,
+        "proposals": 0,
+        "accepted_rebindings": 0,
+        "native_responses": 4633224,
+        "native_partial_entries": 35389656,
+        "source_array_bytes": 5336,
+        "fixed_interface_bytes": 41736,
+        "acquired_interface_bytes": 880,
+        "training_critic_bytes": 40,
+        "active_bindings_bytes": 32,
+        "process_peak_rss": 66879488,
+        "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+        "best_development_score": 1.00774,
+        "source_and_fixed_hashes_unchanged": true
+      },
+      "deployed_raw_array_bytes": 57240,
+      "verification": {
+        "exact_replayed_episode_records": 200,
+        "source_unchanged": true,
+        "fixed_interfaces_unchanged": true,
+        "initial_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "retained_active": [
+          12,
+          5,
+          11,
+          17
+        ],
+        "replay_rates": {
+          "initial": 0.26,
+          "retained": 1.0
+        },
+        "intervention_rates": {
+          "initial_bindings": 1.0,
+          "initial_input_interface": 0.24,
+          "initial_output_interface": 0.95,
+          "zero_source": 0.22,
+          "blank_pixels": 0.0
+        },
+        "intervention_episodes": 500,
+        "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+        "environment": {
+          "python": "3.14.3",
+          "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+          "numpy": "2.4.2"
+        }
+      }
+    }
+  ]
+}

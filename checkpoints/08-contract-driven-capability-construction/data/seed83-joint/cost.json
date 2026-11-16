@@ -1,0 +1,29 @@
+{
+  "wall_seconds": 56.98202004190534,
+  "calibration": {
+    "steps": 1024,
+    "requested_tics": 4096,
+    "episodes": 25,
+    "observation_count": 1024,
+    "array_bytes": 4718592,
+    "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+  },
+  "acquisition_steps": 163840,
+  "acquisition_requested_tics": 655360,
+  "acquisition_completed_episodes": 10677,
+  "development_requested_tics": 44844,
+  "development_episodes": 820,
+  "proposals": 24,
+  "accepted_rebindings": 5,
+  "native_responses": 4743644,
+  "native_partial_entries": 36163800,
+  "source_array_bytes": 5336,
+  "fixed_interface_bytes": 41736,
+  "acquired_interface_bytes": 880,
+  "training_critic_bytes": 40,
+  "active_bindings_bytes": 32,
+  "process_peak_rss": 70467584,
+  "rss_scope": "Python process RUSAGE_SELF; separate game engine excluded; platform units recorded in environment.",
+  "best_development_score": 1.007495,
+  "source_and_fixed_hashes_unchanged": true
+}

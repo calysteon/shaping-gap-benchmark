@@ -1,0 +1,150 @@
+{
+  "episodes": [
+    {
+      "seed": 830000,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 830001,
+      "return_": -355.0,
+      "kill": false,
+      "shots": 11,
+      "tics": 300
+    },
+    {
+      "seed": 830002,
+      "return_": 63.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 40
+    },
+    {
+      "seed": 830003,
+      "return_": -340.0,
+      "kill": false,
+      "shots": 8,
+      "tics": 300
+    },
+    {
+      "seed": 830004,
+      "return_": -215.0,
+      "kill": true,
+      "shots": 11,
+      "tics": 268
+    },
+    {
+      "seed": 830005,
+      "return_": -350.0,
+      "kill": false,
+      "shots": 10,
+      "tics": 300
+    },
+    {
+      "seed": 830006,
+      "return_": -340.0,
+      "kill": false,
+      "shots": 8,
+      "tics": 300
+    },
+    {
+      "seed": 830007,
+      "return_": -355.0,
+      "kill": false,
+      "shots": 11,
+      "tics": 300
+    },
+    {
+      "seed": 830008,
+      "return_": -370.0,
+      "kill": false,
+      "shots": 14,
+      "tics": 300
+    },
+    {
+      "seed": 830009,
+      "return_": -355.0,
+      "kill": false,
+      "shots": 11,
+      "tics": 300
+    },
+    {
+      "seed": 830010,
+      "return_": -365.0,
+      "kill": false,
+      "shots": 13,
+      "tics": 300
+    },
+    {
+      "seed": 830011,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 830012,
+      "return_": -91.0,
+      "kill": true,
+      "shots": 7,
+      "tics": 164
+    },
+    {
+      "seed": 830013,
+      "return_": 21.0,
+      "kill": true,
+      "shots": 3,
+      "tics": 72
+    },
+    {
+      "seed": 830014,
+      "return_": -335.0,
+      "kill": false,
+      "shots": 7,
+      "tics": 300
+    },
+    {
+      "seed": 830015,
+      "return_": -355.0,
+      "kill": false,
+      "shots": 11,
+      "tics": 300
+    },
+    {
+      "seed": 830016,
+      "return_": -340.0,
+      "kill": false,
+      "shots": 8,
+      "tics": 300
+    },
+    {
+      "seed": 830017,
+      "return_": 79.0,
+      "kill": true,
+      "shots": 1,
+      "tics": 24
+    },
+    {
+      "seed": 830018,
+      "return_": -365.0,
+      "kill": false,
+      "shots": 13,
+      "tics": 300
+    },
+    {
+      "seed": 830019,
+      "return_": -355.0,
+      "kill": false,
+      "shots": 11,
+      "tics": 300
+    }
+  ],
+  "kill_rate": 0.35,
+  "mean_return": -228.25,
+  "mean_tics": 225.8,
+  "mean_shots": 8.05,
+  "frames": 4516,
+  "wall_seconds": 0.2892067499924451
+}

@@ -1,0 +1,35 @@
+{
+  "exact_replayed_episode_records": 200,
+  "source_unchanged": true,
+  "fixed_interfaces_unchanged": true,
+  "initial_active": [
+    12,
+    5,
+    11,
+    17
+  ],
+  "retained_active": [
+    12,
+    5,
+    10,
+    17
+  ],
+  "replay_rates": {
+    "initial": 0.33,
+    "retained": 0.97
+  },
+  "intervention_rates": {
+    "initial_bindings": 0.97,
+    "initial_input_interface": 0.4,
+    "initial_output_interface": 0.82,
+    "zero_source": 0.0,
+    "blank_pixels": 0.22
+  },
+  "intervention_episodes": 500,
+  "interpretation": "Post-acquisition interventions without fitting; all outcomes reported, no universal necessity assumed.",
+  "environment": {
+    "python": "3.14.3",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.4.2"
+  }
+}

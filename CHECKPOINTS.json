@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "07-autonomous-capability-construction",
+  "latest": "08-contract-driven-capability-construction",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -175,9 +175,35 @@
         "Rehearsal-assisted reconstruction uses2048 pre-lesion response/partial observations per controller; task-contract-only acquisition is a prospective protocol.",
         "Initial PPO trains visual adapters/readouts around frozen pretrained gate/up responses; source transformer graph and down projection are not executed.",
         "One single-target Doom scenario, three controller seeds and100 shared held-out game seeds; not full-game Doom or general language improvement.",
-        "Deployed arrays52608bytes, separate10.24MB rehearsal arrays; archive, process RSS and all candidate/development costs reported."
+        "Deployed arrays52624bytes, separate10.24MB rehearsal arrays; archive, process RSS and all candidate/development costs reported."
       ],
       "guide": "checkpoints/07-autonomous-capability-construction/README.rst"
+    },
+    {
+      "number": 8,
+      "id": "08-contract-driven-capability-construction",
+      "date": "2026-11-15",
+      "title": "Shaping Gap Benchmark VIII: First Acquisition of Missing Capability Without a Successful Reference",
+      "authors": [
+        "Nathaniel Oh",
+        "Paul Attie"
+      ],
+      "paper": "checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf",
+      "guide": "checkpoints/08-contract-driven-capability-construction/README.md",
+      "predecessor": "07-autonomous-capability-construction",
+      "status": "published-in-repository",
+      "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/08-contract-driven-capability-construction/checkpoint.json",
+      "observed_advances": [
+        "No prior competent controller, demonstrations or intact-response targets; initial86/300 and retained295/300 held-out successes.",
+        "Four active frozen native components; random visual projection/action decoder fixed;110 acquired interface values plus five critic values.",
+        "Joint and fixed-binding interface acquisition both295/300; no aggregate binding advantage.",
+        "All1200 original episode records replay exactly; portable fresh acquisition reproduces arrays, eight selection decisions and200 terminal records."
+      ],
+      "research_scope": [
+        "Single-target ViZDoom Basic; three initialization seeds and100 shared terminal game seeds; source coefficients fixed but interfaces trained with PPO.",
+        "All acquired controllers meet80/100 reliability; strict initial<=30 condition misses seed82 at33/100.",
+        "No necessity of pretraining, general language gains or measured commercial/energy savings established; full acquisition and verification work included."
+      ]
     }
   ]
 }

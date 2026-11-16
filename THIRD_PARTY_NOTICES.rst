@@ -76,3 +76,15 @@ https://github.com/Farama-Foundation/ViZDoom .
 Generic quadratic-interface code is reused from Checkpoint 06. All new canonical
 training/reconstruction entry points and the complete captured runner records
 are included in checkpoints/07-autonomous-capability-construction.
+
+Checkpoint 08 first-acquisition runtime
+---------------------------------------
+
+Checkpoint08 reuses the same Qwen3-0.6B-derived compiled gate/up component bank
+as Checkpoint07, with unchanged source coefficients and inherited upstream
+attribution/license. Random visual/action arrays are newly generated; learned
+interfaces and acquired bindings are experiment outputs. ViZDoom remains an
+external dependency; no game executable or scenario WAD is bundled. PPO is an
+independently implemented standard optimizer, credited to Schulman et al. (2017).
+Source code, coefficients, complete captured runner records and provenance are
+included in checkpoints/08-contract-driven-capability-construction.

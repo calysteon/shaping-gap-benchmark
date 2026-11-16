@@ -1,0 +1,55 @@
+{
+  "seed": 83,
+  "arm": "joint",
+  "updates": 160,
+  "batch": 1024,
+  "lr": 0.003,
+  "assess": 10,
+  "topology_every": 20,
+  "bank_sha256": "3f3061b463c3cad6484e5ac5b98c9424b8dfe1921c5fbff94e08035f355b3621",
+  "source_file_sha256": "3e62372cd0383d97945b4e9e7f6593bb9be4edf644dd57dbe8547b497082193e",
+  "allowed_external_inputs": [
+    "/Users/calysteon/Documents/GitHub/shaping-gap-benchmark/checkpoints/05-component-learning-cycle/data/experiment/contexts/0.6B-151003-integrated/runtime.npz",
+    "ViZDoom Basic config and game feedback"
+  ],
+  "no_intact_controller": true,
+  "no_teacher_targets": true,
+  "initial_controller_never_task_trained": true,
+  "fixed_hash": "15791650b412c7feef649d33ba5279b7a8ce5a0cf83cc353581b54a2e32cefcb",
+  "active_cap": 4,
+  "acquired_interface_parameters": 110,
+  "critic_parameters": 5,
+  "calibration": {
+    "steps": 1024,
+    "requested_tics": 4096,
+    "episodes": 25,
+    "observation_count": 1024,
+    "array_bytes": 4718592,
+    "note": "Unlabeled random-action calibration; no competent controller or demonstrations."
+  },
+  "acquisition_seed_start": 820000,
+  "development_seeds": [
+    830000,
+    830019
+  ],
+  "terminal_seeds": [
+    980000,
+    980099
+  ],
+  "success_criterion": ">=80/100 terminal successes; report every seed/arm",
+  "fixed_arrays": [
+    "E",
+    "zmean",
+    "zscale",
+    "W",
+    "b"
+  ],
+  "acquired_arrays": [
+    "R",
+    "r",
+    "A",
+    "o",
+    "c",
+    "d"
+  ]
+}

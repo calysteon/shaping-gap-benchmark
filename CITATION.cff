@@ -10,11 +10,11 @@ authors:
 repository-code: "https://github.com/calysteon/shaping-gap-benchmark"
 preferred-citation:
   type: article
-  title: "Shaping Gap Benchmark VII: Autonomous Construction and Reconstruction of Missing Capability"
+  title: "Shaping Gap Benchmark VIII: First Acquisition of Missing Capability Without a Successful Reference"
   authors:
     - family-names: Oh
       given-names: Nathaniel
     - family-names: Attie
       given-names: Paul
   year: 2026
-  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/07-autonomous-capability-construction/paper/shaping-gap-benchmark-vii.pdf"
+  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf"

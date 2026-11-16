@@ -1,0 +1,254 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{ot1lmr.fd}
+\DeclareFontShape{T1}{lmr}{m}{n}{<-> ec-lmr10}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<-> ec-lmri10}{}
+\DeclareFontShape{OT1}{lmr}{m}{n}{<-> rm-lmr10}{}
+\input{omllmm.fd}
+\DeclareFontShape{OML}{lmm}{m}{it}{<-8.5> lmmi8 <8.5-> lmmi10}{}
+\input{omslmsy.fd}
+\DeclareFontShape{OMS}{lmsy}{m}{n}{<-8.5> lmsy8 <8.5-> lmsy10}{}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000\widowpenalty=10000
+\input{numbers.tex}
+\title{Shaping Gap Benchmark VIII:\\First Acquisition of Missing Capability\\Without a Successful Reference}
+\author{Nathaniel Oh \and Paul Attie}
+\date{November 15, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study autonomous acquisition of reliable control from a computational
+arrangement that has never been trained on the task. A runtime receives frozen
+pretrained scalar neural components, fixed random visual and action interfaces,
+a construction grammar, and observable game feedback. It receives no competent
+controller, demonstrations, intact-response targets or teacher actions. Standard
+policy optimization acquires 110 input/output interface values; acquired
+response/partial descriptions additionally propose and evaluate discrete
+component bindings. In ViZDoom Basic, the three initial arrangements succeed on
+\InitialTotal/300 held-out controller/episode pairs. Retained joint constructions
+succeed on \JointTotal/300; interface acquisition with unchanged bindings succeeds
+on \InterfaceTotal/300. Original neural coefficients, random visual projections
+and action decoders remain fixed, with four active source fragments throughout.
+The artifact reports all acquisitions, proposal rejections, selection work,
+terminal outcomes and post-acquisition interventions. It extends the previous
+rehearsal-assisted reconstruction experiment to first task acquisition without a
+successful reference. The empirical claim concerns learned control interfaces
+over a frozen substrate, with reinforcement learning and its costs explicit.
+\end{abstract}
+
+\section{The missing-capability question}
+A runtime may lack reliable behavior under its current execution while its
+available components support a different, learnable execution. Here the
+question is whether task feedback can autonomously produce that execution
+without a previously successful implementation to imitate.
+
+Checkpoint VII established reconstruction: a competent game controller was
+damaged, and saved pre-damage responses guided an alternative computation
+\cite{sg7}. That information boundary matters. A successful intact response is
+already evidence of how to implement the behavior. Checkpoint VIII removes
+that reference. No controller is first trained and damaged. Each initial runtime
+is generated from an immutable component bank and random, subsequently fixed
+visual and action interfaces. The desired behavior is supplied by the game
+contract; all successful control interfaces are acquisition outputs.
+
+We call capability \emph{reliable execution of the stated task contract}, rather
+than the occurrence of any successful action. Untrained arrangements can
+occasionally succeed. The operational contract here is at least 80 successful
+episodes among 100 held-out trials in the Basic scenario. This is a finite
+behavioral measurement, not an impossibility result about all fixed programs.
+
+\section{Runtime and acquired object}
+The source inventory contains 24 materialized RMSNorm/SwiGLU gate/up scalar
+responses from the Qwen3-0.6B-derived Checkpoint V bank, context 151003
+\cite{sg5}. Four are active in each execution. The original attention graph,
+transformer scheduling and language head are absent. The experiment uses these
+fragments as frozen numerical components, rather than asking the source
+language model to play through textual prompts.
+
+An observation is a $160\times120$ RGB frame. Generic $16\times12$ block means
+produce $x\in\mathbb{R}^{576}$; unlabeled random-action observations determine
+standardization. A random fixed projection $E\in\mathbb{R}^{576\times9}$ and
+its calibration produce $z$. Execution is
+\begin{align}
+ s &= \tanh(zR+r), & h &= h_{G}(s),\\
+ f &= hA+o, & \pi(a\mid x)&=\operatorname{softmax}(fW+b)_a.
+\end{align}
+$W\in\mathbb{R}^{4\times3}$ and $b$ are fixed action-decoder arrays. $G$ lists
+four active source identifiers. The source parameters defining $h_G$ never
+change. Acquired arrays are $R\in\mathbb{R}^{9\times9}$, $r\in\mathbb{R}^9$,
+$A\in\mathbb{R}^{4\times4}$ and $o\in\mathbb{R}^4$: 110 values. A four-value
+critic and scalar bias are auxiliary acquisition state. Initially $R=0.15I$,
+$r=o=0$ and $A=I$. Generic diversity of native partials at zero selects the
+initial bindings without game-performance selection.
+
+\subsection{Continuous construction from task feedback}
+NumPy proximal policy optimization (PPO) supplies the conventional continuous
+optimizer \cite{ppo}. Acquisition uses game reward, generalized advantage
+estimates and a value loss. No target action or target hidden response is
+provided. Exact partials of the frozen native formula connect the acquired
+interfaces to task gradients. For example, the action-logit sensitivity includes
+\begin{equation}
+ \frac{\partial \ell_a}{\partial R_{ub}}=
+ z_u(1-s_b^2)\sum_{j,k}
+ \frac{\partial h_{G_j}}{\partial s_b} A_{jk}W_{ka}.
+\end{equation}
+Thus learning changes the stimulus and the interface through which existing
+native responses affect actions. Interface learning is training; freezing the
+source coefficients does not mean the overall controller has no learned values.
+
+\subsection{Acquired descriptions and discrete construction}
+Every 20 updates, the joint arm measures all available component responses and
+partials at 384 current states. A local quadratic description
+$\widehat h_j(q)=c_j+L_jq+\tfrac12q^TH_jq$ is fitted on 256 states using values
+and partials; 128 states check its approximation. These are measurements of
+available computation in the runtime's own experience, not intact targets.
+
+For each slot and unused source component, a scalar affine transport fits the
+slot's current values and partials. The procedure ranks transported response
+changes by alignment with the task-loss gradient plus local softmax curvature.
+It evaluates the top three rebindings on development episodes, accepts a
+strictly better success/return pair, and otherwise rolls back. The accepted
+change resets optimizer moments. New proposals are computed from measured
+responses, rather than supplied as hand-designed successful configurations.
+
+Transport may preserve behavior the runtime has already acquired during this
+run. No external successful program, archived intact controller or demonstration
+enters the loop. The persistent output is the selected binding list together
+with learned interfaces. The component coefficients and fixed consumers remain
+byte-identical.
+
+\section{Protocol and evidence permissions}
+The environment is ViZDoom Basic: one target at a randomized horizontal
+location, with move-left, move-right and shoot actions \cite{vizdoom}. Pixels
+are the only policy observations. Game variables are used to record outcomes,
+not as inputs. Target coordinates, object labels, English instructions to a
+language model and scripted control rules are excluded.
+
+Each acquisition performs 160 updates of 1,024 sampled action steps, six PPO
+epochs per update, minibatches of 128, learning rate 0.003, discount 0.99,
+GAE parameter 0.95 and policy clip 0.2. Four active components remain the cap.
+The interface-only arm has identical initialization and continuous acquisition,
+but fixed bindings. Both are autonomous acquisition procedures. The no-acquisition
+reference is the exact initial runtime.
+
+Calibration seeds begin at 810000; acquisition seeds begin at 820000. Twenty
+development seeds, 830000--830019, select retained arrays and evaluate binding
+proposals. Before any terminal evaluation, an acquisition seal hashes the
+selected arrays and invariants. A separate process uses seeds 980000--980099.
+The three initialization/action-sampling seeds are 81, 82 and 83. The same
+terminal game seeds are used across controllers, so totals are controller/episode
+pairs rather than 300 distinct maps. Seed 81 joint is the engineering pilot;
+its implementation was frozen after development and before terminal evaluation.
+No algorithm change followed its terminal results.
+
+The prospective strict criterion combines retained success $\geq80/100$ and
+initial success $\leq30/100$ for each run. We retain that criterion and report
+its outcome separately from crossing the 80\% capability contract. Every
+candidate, failure and rollback is included in the acquisition record.
+
+\section{Fresh outcomes}
+\begin{table}[ht]
+\centering
+\input{outcomes-table.tex}
+\caption{Successful held-out episodes. Each cell uses 100 game seeds. Paired
+arms share the same initial controller; its outcomes are counted once.}
+\end{table}
+
+\ResultsInterpretation
+
+\begin{figure}[ht]
+\centering\includegraphics[width=.94\linewidth]{acquisition.pdf}
+\caption{Development trajectories for each initialization, with both acquisition
+arms. The horizontal line is the 80\% contract. These curves include training
+and development selection; final claims use the sealed terminal evaluations.}
+\end{figure}
+
+The initial runtime already has the generic operations needed to execute source
+fragments and emit actions. What it lacks is a reliable task implementation.
+The retained construction is the first task-trained implementation in each
+run. Success therefore measures first acquisition under the stated information
+permissions, extending the previous reconstruction result without reinterpreting
+its rehearsal data.
+
+\section{Interventions and reproducibility}
+\input{interventions-table.tex}
+
+Post-pilot intervention declarations precede these diagnostics. They revert
+bindings, input interfaces or output interfaces without fitting; additional
+conditions zero native outputs or standardized visual observations. Every
+outcome is reported. A changed binding list need not be individually necessary
+in every controller, and some interventions can improve a particular result.
+The complete table distinguishes those cases rather than assuming a common
+internal solution.
+
+All 1,200 original episode records replay exactly in fresh processes; 300 of
+these are duplicated initial-controller records from the paired arms. Thus the
+main table represents 900 distinct initial/acquired-controller episode pairs.
+The source bank and fixed interfaces pass before/after hash checks. Centered
+finite differences check the acquired-interface gradients with maximum absolute
+error below $2.6\times10^{-10}$. The portable artifact includes the compiled
+source bank, retained and initial arrays, code, protocols and every proposal.
+\FreshVerification
+
+\section{Resource ledger}
+\input{costs-table.tex}
+
+Each run uses 655,360 requested acquisition game ticks and 4,096 calibration
+ticks, in addition to development and terminal evaluation. Requested action-repeat
+ticks bound actual elapsed game ticks when a terminal action ends early. The
+joint arm evaluates 24 binding candidates across eight proposal rounds; the
+interface-only arm has none. Failed candidates and acquisition after the retained
+snapshot are still charged. Matched continuous update counts are not matched
+total interaction costs: joint construction receives extra development feedback.
+
+The retained raw arrays total 57,240 bytes including source bank, fixed pixel
+standardization, fixed projection/decoder, acquired interfaces, bindings and
+critic. This is deployment array storage, not whole-process memory or a complete
+language model. Random-action calibration temporarily holds 4,718,592 bytes of
+observation arrays, separately from retained artifacts. Python process RSS
+excludes the separate game engine. Recorded elapsed time describes this computer
+and execution; it is not an energy measurement or controlled throughput comparison.
+Source pretraining and original extraction remain inherited costs.
+
+\section{Relation to prior methods and next question}
+Reinforcement learning supplies task-driven acquisition, and PPO is used directly
+\cite{ppo}. PathNet combines pathway selection and gradient learning for neural
+reuse \cite{pathnet}. Learning interfaces over frozen features and optimizing
+modular arrangements are established ingredients. The purpose of this checkpoint
+is to make the reference-free construction boundary concrete in the component
+runtime, with exact acquired arrays, fixed consumers, finite active budget,
+fresh behavioral evidence and a complete cost ledger.
+
+The scope is a simple visual control scenario. Neither a comparative necessity
+of pretraining nor superiority to conventional game agents is tested. The study
+also does not compare Sonnet and Opus or measure natural-language improvement.
+The next question is reuse: can interfaces and construction knowledge acquired
+here reduce the cost of acquiring a second, distinct behavior while retaining
+the first under a bounded lifecycle budget? That would test the bridge from
+first acquisition to continuing capability development.
+
+\begin{thebibliography}{9}
+\bibitem{sg5} N. Oh and P. Attie.
+Shaping Gap Benchmark V: Learned Component Execution Beyond the Transformer Graph. Public research artifact.
+\url{https://github.com/calysteon/shaping-gap-benchmark/tree/main/checkpoints/05-component-learning-cycle}.
+\bibitem{sg7} N. Oh and P. Attie.
+Shaping Gap Benchmark VII: Autonomous Construction and Reconstruction of Missing
+Capability. 2026. Public research artifact.
+\url{https://github.com/calysteon/shaping-gap-benchmark/tree/main/checkpoints/07-autonomous-capability-construction}.
+\bibitem{ppo} J. Schulman, F. Wolski, P. Dhariwal, A. Radford and O. Klimov.
+Proximal Policy Optimization Algorithms. 2017.
+\url{https://arxiv.org/abs/1707.06347}.
+\bibitem{pathnet} C. Fernando, D. Banarse, C. Blundell, Y. Zwols, D. Ha,
+A. A. Rusu, A. Pritzel and D. Wierstra.
+PathNet: Evolution Channels Gradient Descent in Super Neural Networks. 2017.
+\url{https://arxiv.org/abs/1701.08734}.
+\bibitem{vizdoom} M. Kempka, M. Wydmuch, G. Runc, J. Toczek and W. Jaskowski.
+ViZDoom: A Doom-based AI Research Platform for Visual Reinforcement Learning.
+IEEE CIG, 2016. \url{https://arxiv.org/abs/1605.02097}.
+\end{thebibliography}
+\end{document}

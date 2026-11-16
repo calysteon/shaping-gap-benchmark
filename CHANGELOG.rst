@@ -1,3 +1,16 @@
+Checkpoint 08 - November 15, 2026
+================================
+
+Publish first task acquisition without a successful reference controller.
+Initial runtimes succeed on86/300 held-out episodes; joint construction and
+fixed-binding interface acquisition each reach295/300. Frozen source, random
+visual projection and action decoder;110 learned interface values; four active
+fragments. PaperVIII includes the strict seed82 initial-bound miss, all controls,
+costs and causal diagnostics. All1200 original outcomes replay; portable fresh
+acquisition reproduces retained arrays and selections. Earlier checkpoint files
+are unchanged. Correct the Checkpoint07 root-index array tally to52,624bytes to
+match its already published ledger.
+
 Checkpoint 07 - November 15, 2026
 ================================
 

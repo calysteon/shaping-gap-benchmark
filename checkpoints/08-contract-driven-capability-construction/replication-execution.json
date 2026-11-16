@@ -1,0 +1,37 @@
+[
+  {
+    "seed": 81,
+    "arm": "interface",
+    "returncode": 0,
+    "start_unix": 1794801801.426038,
+    "end_unix": 1794801854.838433
+  },
+  {
+    "seed": 82,
+    "arm": "joint",
+    "returncode": 0,
+    "start_unix": 1794801854.838766,
+    "end_unix": 1794801914.2345989
+  },
+  {
+    "seed": 82,
+    "arm": "interface",
+    "returncode": 0,
+    "start_unix": 1794801914.2348979,
+    "end_unix": 1794801965.8826292
+  },
+  {
+    "seed": 83,
+    "arm": "joint",
+    "returncode": 0,
+    "start_unix": 1794801965.882884,
+    "end_unix": 1794802022.971518
+  },
+  {
+    "seed": 83,
+    "arm": "interface",
+    "returncode": 0,
+    "start_unix": 1794802022.971818,
+    "end_unix": 1794802076.411677
+  }
+]

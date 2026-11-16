@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-16T04:03:09.686029+00:00",
+  "status": "Frozen after seed81 development, before any terminal evaluation",
+  "implementation_sha256": {
+    "effects.py": "45f4c4723c50bebd6ea34df90e6b6314412ad0d244f74301a32e74769deb9f35",
+    "substrate.py": "8989ebb7e61dd3697cae8f83234fc26c0459419297745a40d33bac2f8c68083c",
+    "environment.py": "2984e47d50bc8c6781a9a557eefa23bb3e3a1c67661fc88a91ae7206d86b7306",
+    "construct.py": "789b3e1bf68d39ca5fb9b7819823f168d0571ccfd14864f512452fa162c3093d"
+  },
+  "algorithm_changes_after_pilot": false,
+  "seeds": [
+    81,
+    82,
+    83
+  ],
+  "arms": [
+    "joint",
+    "interface"
+  ],
+  "reuse_of_pilot": "Seed81 joint uses the already completed pilot; it is not an independent replication of engineering.",
+  "primary_original_criterion": ">=80/100 retained and <=30/100 initial; retain this test unchanged even if it fails.",
+  "contract_interpretation": "Separately report crossing the >=80% capability contract from an initial arrangement below it. Do not describe partial initial success as zero capability.",
+  "initial_seed81_development_rate": 0.4,
+  "terminal_seed_partition": [
+    980000,
+    980099
+  ],
+  "wall_time_design": "Run acquisitions sequentially; no simultaneous training jobs."
+}

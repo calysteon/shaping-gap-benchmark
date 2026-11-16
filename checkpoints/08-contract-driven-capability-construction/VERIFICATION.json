@@ -1,0 +1,16 @@
+{
+  "original_terminal_records_replayed": 1200,
+  "distinct_initial_retained_pairs": 900,
+  "post_acquisition_intervention_records": 3000,
+  "fresh_acquisition_arrays_and_all_selections_exact": true,
+  "fresh_acquisition_terminal_records_exact": 200,
+  "gradient_max_absolute_error": 2.5489854671434387e-10,
+  "source_and_fixed_interface_hashes_unchanged": true,
+  "paired_initial_arrays_identical": true,
+  "paper_pages": 6,
+  "paper_sha256": "3a9409be6dc8e995688e333ea9724c3c6b466d5bd3fed1c6df6b3f621bad99cf",
+  "protocol_strict_initial_bound_missed_seed82": true,
+  "all_acquired_controllers_meet_80_percent_quality": true,
+  "aggregate_binding_advantage_observed": false,
+  "privacy_scope": "Public source-model-derived bank and new control experiment only."
+}

@@ -1,0 +1,32 @@
+{
+  "number": 8,
+  "id": "08-contract-driven-capability-construction",
+  "date": "2026-11-15",
+  "title": "Shaping Gap Benchmark VIII: First Acquisition of Missing Capability Without a Successful Reference",
+  "authors": [
+    "Nathaniel Oh",
+    "Paul Attie"
+  ],
+  "predecessor": "07-autonomous-capability-construction",
+  "paper": "paper/shaping-gap-benchmark-viii.pdf",
+  "guide": "README.md",
+  "contribution": "Task-feedback-driven first acquisition of executable interfaces/bindings over frozen pretrained components, without a successful reference controller.",
+  "results": {
+    "initial": 86,
+    "joint": 295,
+    "interface": 295,
+    "denominator": 300
+  },
+  "strict_initial_failure_condition_passed_seeds": [
+    81,
+    83
+  ],
+  "strict_initial_failure_condition_missed_seed82": true,
+  "source_weights_unchanged": true,
+  "fixed_random_visual_and_action_interfaces": true,
+  "acquired_interface_values": 110,
+  "auxiliary_critic_values": 5,
+  "active_cap": 4,
+  "deployed_raw_array_bytes": 57240,
+  "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/08-contract-driven-capability-construction/checkpoint.json"
+}

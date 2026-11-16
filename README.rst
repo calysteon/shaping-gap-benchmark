@@ -4,65 +4,81 @@ Shaping Gap Benchmark
 Autonomous construction of missing capability
 ---------------------------------------------
 
-**Shaping constructs an executable computation that supplies a missing
-capability from an existing substrate. Checkpoint 7 demonstrates its
-reconstruction form: damaged Doom controllers automatically acquire a different
-computation that restores play while the removed components remain unavailable.**
+**Shaping acquires executable computation that supplies a missing capability
+from an existing substrate. Checkpoint 8 demonstrates first task acquisition:
+an untrained component runtime learns reliable Doom control without a successful
+reference controller.**
 
-The runtime acquires arrangements and interfaces over frozen pretrained neural
-components. Its original source coefficients remain fixed. Earlier checkpoints
-establish effect descriptions, functional construction, compatibility,
-experience-based selection and further retained acquisition.
+The runtime acquires interfaces and arrangements over frozen pretrained neural
+components. In this study, its random visual projection and action decoder also
+stay fixed. Game feedback drives acquisition; no intact responses, teacher
+actions or demonstrations are supplied.
 
-**Latest: Checkpoint 07 - Autonomous capability reconstruction.**
-`Read Paper VII <checkpoints/07-autonomous-capability-construction/paper/shaping-gap-benchmark-vii.pdf>`_
-· `Run the code <checkpoints/07-autonomous-capability-construction/README.rst>`_
-· `Watch gameplay <checkpoints/07-autonomous-capability-construction/media/doom-lesion-recovery.mp4>`_
-· `Download the player <checkpoints/07-autonomous-capability-construction/downloads/doom-player.zip>`_
+**Latest: Checkpoint 08 - First acquisition without a successful reference.**
+`Read Paper VIII <checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf>`_
+· `Run the code <checkpoints/08-contract-driven-capability-construction/README.md>`_
+· `Complete results <checkpoints/08-contract-driven-capability-construction/results.json>`_
 
-.. image:: checkpoints/07-autonomous-capability-construction/results/reconstruction.png
-   :alt: Intact, damaged and autonomously reconstructed Doom control, with all repair controls
+.. image:: checkpoints/08-contract-driven-capability-construction/acquisition.png
+   :alt: Three initializations acquire reliable control from task feedback; joint and fixed-binding interface acquisition trajectories
    :width: 100%
 
 What the experiment shows
 --------------------------
 
-Three independently trained, pixels-only controllers each play 100 held-out
-episodes of ViZDoom Basic: move, align and shoot one target. Removing two of
-four active pretrained fragments reduces success from **300/300 to 28/300**.
-Automatically acquired replacement bindings and a shared interface restore
-**298/300**, with the removed rows still absent and the four-component cap retained.
+Three initial arrangements have never been trained on the task. They succeed
+on **86/300** held-out controller/episode pairs in ViZDoom Basic, a single-target
+move-and-shoot scenario. Autonomous acquisition produces retained constructions
+that succeed on **295/300**. All three acquired controllers exceed the 80/100
+reliability contract on fresh episodes.
 
 .. list-table:: Held-out controller/episode successes
    :header-rows: 1
 
-   * - Procedure
-     - Successes
-   * - Intact
-     - 300/300
-   * - Damaged
-     - 28/300
-   * - Interface construction only
-     - 277/300
-   * - Random replacement + acquired interface
-     - 297/300
-   * - Effect-guided replacement + acquired interface
-     - 298/300
+   * - Runtime
+     - Seed 81
+     - Seed 82
+     - Seed 83
+     - Total
+   * - Initial untrained arrangement
+     - 27/100
+     - 33/100
+     - 26/100
+     - 86/300
+   * - Acquired interfaces, fixed bindings
+     - 100/100
+     - 95/100
+     - 100/100
+     - 295/300
+   * - Acquired interfaces and bindings
+     - 99/100
+     - 97/100
+     - 99/100
+     - 295/300
 
-All three repair procedures are autonomous constructions. Their comparison
-explains how recovery occurs; guided and random replacement nearly tie.
+Both acquisition arms reach the same aggregate success. Discrete rebinding has
+different effects by controller; it is not needed for every successful
+construction. The stricter prospective condition that the initial arrangement
+succeed at most 30/100 times is missed by seed 82, whose initial score is 33/100.
+That condition remains in the record.
 
-Before damage, PPO trains a visual adapter and action/value readouts around
-the frozen fragments. These trained arrays remain unchanged during repair.
-Acquisition uses 2,048 saved pre-damage observations with hidden-response and
-partial targets. It constructs candidates, fits compatibility, selects from
-feedback and seals the result before fresh episodes, without human selection
-of a case-specific repair.
+What changes during acquisition
+--------------------------------
 
-Post-pilot interventions, fixed-parameter hashes, absent-row checks and exact
-replay make the retained construction inspectable. All **1,500** original
-controller/episode outcomes replay exactly. The artifact includes fresh
-acquisition, recorded controls and the complete resource ledger.
+Pixels pass through a fixed random projection, an acquired input interface,
+four frozen native scalar responses, an acquired shared interface and a fixed
+action decoder. Standard PPO learns **110 interface values**, with five
+auxiliary critic values. The joint arm also acquires response/partial profiles,
+ranks component rebindings from task gradients, transports the interface and
+accepts or rolls back using development feedback. The source coefficients never
+change; interface learning is training and its costs are included.
+
+All choices are sealed before the terminal episodes. Separate-process replay
+reproduces all **1,200** recorded initial/retained outcomes, including duplicated
+paired initial-controller records. A complete fresh acquisition from the
+portable bank reproduces every retained array, all eight binding-selection
+decisions and all 200 seed-81 initial/retained outcomes exactly. No-fit
+interventions and fixed-array hashes accompany the results.
 
 Run it locally
 ---------------
@@ -70,31 +86,29 @@ Run it locally
 From the repository root::
 
     python3 -m venv .venv
-    .venv/bin/python -m pip install -r checkpoints/07-autonomous-capability-construction/requirements.txt
-    .venv/bin/python checkpoints/07-autonomous-capability-construction/code/play.py --controller guided-replacement --seed 900000
+    .venv/bin/python -m pip install -r checkpoints/08-contract-driven-capability-construction/requirements.txt
+    .venv/bin/python checkpoints/08-contract-driven-capability-construction/code/play.py --arm joint --controller-seed 81 --game-seed 980000
 
-Use ``--controller intact`` or ``--controller damaged`` to inspect the same
-game seed before and after damage. Choose your own seed; add ``--headless``
-for no window. The supplied compact bank runs on CPU without a hosted service
-or a full language-model download. The `checkpoint guide <checkpoints/07-autonomous-capability-construction/README.rst>`_
-also provides full replay, fresh reconstruction and initial training commands.
+Add ``--initial`` to run the exact starting arrangement, or choose another
+game seed. Add ``--headless`` for no window. The
+`checkpoint guide <checkpoints/08-contract-driven-capability-construction/README.md>`_ includes fresh acquisition and replay commands.
+The compact numerical bank runs on CPU without a hosted service or full-model
+download. This is a newly acquired game controller over source fragments.
 
 Costs and scope
 ----------------
 
-Deployed controller arrays occupy **52,624 bytes**, approximately 53 KB as NPZ
-files. This includes the visual adapter, readouts, normalizer, selected native
-responses and shared map. Rehearsal history separately occupies **10.24 MB**
-of raw arrays per controller. Archive, discovery, candidate trials, validation,
-wall time and process RSS are reported separately in the
-`cost ledger <checkpoints/07-autonomous-capability-construction/results/cost-ledger.json>`_.
+The retained raw arrays occupy **57,240 bytes**, including the source bank,
+pixel standardization, fixed visual/action arrays, acquired interfaces, bindings
+and critic. This is array storage, not whole-process memory. Each acquisition
+uses 655,360 requested game ticks plus 4,096 calibration ticks; development,
+rejected candidates, terminal validation and verification are separate entries
+in the `cost ledger <checkpoints/08-contract-driven-capability-construction/cost-ledger.json>`_.
 
-This is rehearsal-assisted reconstruction in one single-target scenario.
-The original transformer graph and down projection are not executed by this
-new game controller. The experiment measures neither full-game Doom skill nor
-general language improvement. The next single question is construction from
-the task contract and new experience without intact-response targets; its
-`prospective protocol <checkpoints/07-autonomous-capability-construction/protocols/next-experiment.json>`_ is included.
+The scenario is ViZDoom Basic, not the full game. Three initializations use the
+same 100 held-out game seeds. The result measures first acquisition of reliable
+control under this contract. Pretraining necessity, general language improvement
+and commercial or energy savings are further questions.
 
 How the checkpoints connect
 ----------------------------
@@ -102,14 +116,16 @@ How the checkpoints connect
 The first two checkpoints acquire effect descriptions and construct native
 programs satisfying functional contracts. The next two establish compatibility
 and experience-selected reuse. Checkpoint 5 brings that cycle into a component
-runtime; Checkpoint 6 adds a further compatible acquisition. Checkpoint 7 unites
-these ideas in an externally observable loop:
+runtime; Checkpoint 6 adds a further compatible acquisition. Checkpoint 7
+demonstrates reconstruction after damage using recorded intact responses.
+Checkpoint 8 removes that reference and acquires reliable control from task
+feedback:
 
 **missing capability -> autonomous construction -> fresh validation -> retained execution.**
 
-Checkpoint 6's temporal-processing and real-data forecasting studies remain
-at their original paths, with all gains, regressions and costs. Each earlier
-paper remains the source for its own claims.
+The next question is whether this acquired knowledge makes a second, distinct
+capability cheaper to acquire while preserving the first. Earlier papers and
+evidence remain at their original paths, with each paper defining its own scope.
 
 Research checkpoints
 --------------------
@@ -127,7 +143,13 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Advance
      - Paper and evidence
      - Publication record
-   * - **07 · Central result**
+   * - **08 · Central result**
+     - First task acquisition without a successful reference; fixed source
+       coefficients and visual/action arrays, acquired interfaces and bindings.
+     - `Paper VIII <checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf>`_
+       · `Code, data and reproduction <checkpoints/08-contract-driven-capability-construction/README.md>`_
+     - November 15, 2026 · `Checkpoint commits <https://github.com/calysteon/shaping-gap-benchmark/commits/main/checkpoints/08-contract-driven-capability-construction>`_
+   * - **07 · Reconstruction**
      - Autonomous reconstruction after component removal, with fixed trained
        consumers, four active fragments, fresh behavior and full controls.
      - `Paper VII <checkpoints/07-autonomous-capability-construction/paper/shaping-gap-benchmark-vii.pdf>`_
