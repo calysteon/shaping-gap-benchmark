@@ -1,6 +1,11 @@
 Shaping Gap Benchmark
 =====================
 
+**Paper:** `Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components <https://arxiv.org/abs/2611.20573>`_
+
+Nathaniel Oh · `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_
+· `PDF <https://arxiv.org/pdf/2611.20573>`_
+
 Autonomous construction of missing capability
 ---------------------------------------------
 
@@ -195,8 +200,8 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 Authors and citation
 --------------------
 
-Nathaniel Oh and Paul Attie. Cite the paper associated with the checkpoint used.
-`CITATION.cff <CITATION.cff>`_ points to the current paper. Papers are publicly
-available here; arXiv identifiers will be added when assigned. Model provenance
-and licensing are in `THIRD_PARTY_NOTICES.rst <THIRD_PARTY_NOTICES.rst>`_.
-Weights are downloaded separately.
+The Dynamic Shaping arXiv paper is authored by Nathaniel Oh. Earlier checkpoint
+papers are authored by Nathaniel Oh and Paul Attie. Cite the paper associated
+with the work you use. `CITATION.cff <CITATION.cff>`_ points to the arXiv paper.
+Model provenance and licensing are in
+`THIRD_PARTY_NOTICES.rst <THIRD_PARTY_NOTICES.rst>`_. Weights are downloaded separately.

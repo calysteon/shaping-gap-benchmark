@@ -10,11 +10,13 @@ authors:
 repository-code: "https://github.com/calysteon/shaping-gap-benchmark"
 preferred-citation:
   type: article
-  title: "Shaping Gap Benchmark VIII: First Acquisition of Missing Capability Without a Successful Reference"
+  title: "Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components"
   authors:
     - family-names: Oh
       given-names: Nathaniel
-    - family-names: Attie
-      given-names: Paul
   year: 2026
-  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf"
+  journal: "arXiv"
+  url: "https://arxiv.org/abs/2611.20573"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.20573"
