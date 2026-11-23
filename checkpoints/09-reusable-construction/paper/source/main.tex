@@ -1,0 +1,347 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newcommand{\I}{I}
+\newcommand{\F}{\mathrm{F}}
+\title{Shaping Gap Benchmark IX:\\Reusable Construction over Frozen Computation}
+\author{Nathaniel Oh}
+\date{November 22, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can knowledge of how to construct an operation transfer across executable
+organizations of a fixed computational substrate? We study a small, fully
+inspectable instance. A constrained expression synthesizer acquires two
+operator constructors from four-dimensional conditional maps of frozen
+pretrained neural components and algebraic requirements. Rational expression
+graphs receive exact applicability certificates and are sealed before transfer.
+The same library constructs operators for a two-party magic-square validation
+and then for twelve three-party Mermin-GHZ programs with two-dimensional ports
+and source banks withheld from acquisition. The retained arm uses the learned
+constructor 36 times with zero rediscovery; all four promised inputs satisfy the
+known quantum contract, with 480,000/480,000 simulated sampled wins. Removing
+the required rule or resetting the library per program causes twelve
+rediscoveries, while removing an unused rule causes none. An empty-start
+continual learner discovers once and catches up. Thus the evidence identifies
+reusable construction knowledge and its attributable rediscovery savings,
+without asserting a net advantage over every adaptive alternative. Known
+projection identities, task specifications, protocol topology and generic
+spectral primitives are explicit building blocks. Source coefficients remain
+unchanged; compilation is classical and quantum execution is ideal simulation.
+\end{abstract}
+
+\section{Question and contribution}
+The Shaping Gap Benchmark investigates construction of executable behavior over
+existing computation \cite{oh}. Here the growing object is a \emph{constructor}:
+a reusable program for producing an operator satisfying an interface relation.
+The scientific question is whether such a program, acquired from one set of
+source interactions and requirements, remains usable when source bindings,
+port dimension and execution topology change.
+
+This checkpoint provides an acquisition--certificate--seal--transfer experiment.
+It separates the source, mathematical language, acquired expression and task
+adapter, and releases their dependency traces. Its contribution is the measured
+transfer of certified, source-constrained construction programs across two known
+quantum task organizations, with rule-removal and continual-learning controls.
+The projection formulas and the quantum games themselves are established
+mathematics. The scope is a restricted constructor family, not autonomous
+discovery of quantum algorithms or a general improvement in language ability.
+
+The interpretation matters for future systems: retained knowledge may describe
+\emph{how to build} an operation, rather than only a task-specific matrix or
+response. Such knowledge can be instantiated against new computation without
+changing that computation's coefficients. This experiment makes that distinction
+concrete and tests the causal role of retention.
+
+\section{Source maps and information boundaries}
+Six compact banks contain 24 selected read/gate/write fragments each from
+pinned Qwen3 0.6B and 1.7B quantized checkpoints \cite{qwen06,qwen17}.
+Each size contributes three banks. Their full-width float32 arrays are included;
+calculations interpret those arrays in float64. Normalization weights are folded
+into gate and up rows. For stimulus $x$, define
+\begin{align}
+ \rho_j(x)&=\sqrt{\operatorname{mean}(x^2)+\epsilon_j},\\
+ A_x&=\sum_{j=1}^{24}
+ \frac{\operatorname{SiLU}(g_j^T x/\rho_j(x))}{\rho_j(x)}d_j u_j^T,\\
+ H_x&=\tfrac12\left(Q^T A_x Q+(Q^T A_x Q)^T\right).
+\end{align}
+$Q$ is a QR-orthonormalized port from the first $n$ source down columns.
+This conditional linear map fixes the gate and normalization at $x$; it is
+neither the complete nonlinear model nor its full Jacobian. The study executes
+source-derived maps and new operator programs, without the original transformer
+graph. It does not preserve or test the source model's language function.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{p{.22\linewidth}p{.7\linewidth}}
+\toprule
+Object & Information available or acquired\\\midrule
+Frozen source & Selected gate/up rows, down columns, normalization constants;
+immutable during acquisition and transfer.\\
+Supplied language & Real linear words in $H,Z$, one $H$, raw length at most three;
+$H^\dagger=H$, $Z^\dagger=Z$, $Z^2=\I$.\\
+Supplied objectives & $ZF=sFZ$, $s\in\{-1,+1\}$; Hermiticity; minimal Frobenius
+change from $H$.\\
+Acquired artifact & Rational expression coefficients, expression graph,
+content identifier and exact applicability certificate for each sign.\\
+Supplied adapters & Source-map choices, balanced spectral reflection, spectral
+sign, algebraic role requirements, reference task wiring and quantum primitives.\\
+\bottomrule
+\end{tabular}
+\caption{The experiment's supplied/acquired boundary. Completed projection
+expressions are absent from the acquisition primitives.}
+\label{tab:boundary}
+\end{table}
+
+Source provenance includes checkpoint revisions, source coordinates, array
+hashes and extraction fidelity checks. Original mixed-precision native checks
+have relative errors below 0.02 for the recorded probes. Subsequent exactness
+claims concern the released materialized arrays. Banks withheld from acquisition
+are new instantiations; two still share the acquisition model checkpoint, while
+three come from the other model size. This is an algebraic transfer split,
+not an unseen semantic-task evaluation of a whole language model.
+
+\section{Acquiring and certifying constructors}
+Word enumeration and reduction by $Z^2=\I$ yield
+$\{H,HZ,ZH,ZHZ\}$. For each sign, constrained least squares fits a real
+linear combination that minimizes source Frobenius distortion while enforcing
+the relation and Hermiticity on the acquisition examples. Coefficients are
+rationalized with denominator cap 64. An exact symbolic checker rejects any
+expression that lacks the required properties; numerical fit alone is insufficient.
+Acquisition recovers the known projectors
+\begin{equation}
+ P_s(H,Z)=\frac{H+sZHZ}{2},\qquad s\in\{-1,+1\}.
+ \label{eq:projector}
+\end{equation}
+The retained object is this parameterized program, not one fitted output matrix.
+
+\begin{proposition}[Applicability of the retained expression]
+For any finite-dimensional Hermitian involution $Z$, $P_s$ is the Frobenius
+orthogonal projection of Hermitian matrices onto
+$\mathcal{S}_s=\{F=F^\dagger:ZF=sFZ\}$.
+\end{proposition}
+\begin{proof}
+Conjugation $C_Z(H)=ZHZ$ preserves Hermiticity, is self-adjoint under the real
+Frobenius inner product, and satisfies $C_Z^2=\I$. Hence
+$(\I+sC_Z)/2$ is self-adjoint and idempotent. Its range consists of the
+$s$-eigenvectors of $C_Z$, equivalently $ZF=sFZ$, and it is the identity on
+that subspace. Therefore it is its orthogonal projector, giving the unique
+minimum-distance result. These identities use no dimension-specific facts.
+\end{proof}
+
+The checker verifies the relation, reversal symmetry for Hermitian preservation,
+idempotence, and identity on every satisfying input by exact rational word
+reduction. Real combinations of left/right powers of Hermitian $Z$ are
+Frobenius-self-adjoint. Independent numerical superoperator tests use complex
+involutions of dimensions 3, 4 and 7. The proposition explains why a rule fit
+using real four-dimensional sources can apply beyond its fitting examples;
+the generalization is algebraically certified rather than inferred from sample
+success alone.
+
+\section{Experimental protocol}
+\subsection{Acquisition and initial validation}
+One 0.6B bank, three stimulus seeds and nine $(H,Z)$ examples produce both rules.
+The acquisition proposes eight basis words total, performs two coefficient fits,
+and evaluates 288 native scalar gates. The retained JSON occupies 4,906 bytes,
+including expressions, certificates and acquisition metadata. A basis-word
+proposal counts an enumerated expression feature, not a complete search trial
+or a FLOP equivalent.
+
+The library, examples and acquisition source are hashed before transfer. The
+entry point imports no transfer task, reference strategy or task compiler. The
+experiment plan names the later task in advance; the synthesis routine receives
+only source example pairs and a relation sign. This is a computational access
+boundary, not a claim of researcher blindness.
+
+For the supplied two-party magic-square requirements, generic goal compilation
+builds two commuting anticommuting pairs in each four-dimensional port.
+The two acquired rules are invoked twelve times without rediscovery. A supplied
+linear-algebra interface solver acquires a 16-value orthogonal intertwiner
+$A_k T=TB_k$ to align the two source encodings. The shared state is
+$(\I\otimes T^T)|\Phi_4\rangle$. A portable controlled-observable circuit and
+an independent projector calculation agree on success for all nine input pairs.
+This validation uses the acquired expressions, not a complete source-generator
+recipe supplied as a callable primitive.
+
+\subsection{New executable setting}
+The transfer task is the established three-party Mermin-GHZ game \cite{mermin}.
+Inputs are uniformly drawn from $000,011,101,110$; each party receives only its
+own bit. Outputs must satisfy
+\begin{equation}
+ a_0\oplus a_1\oplus a_2=(x_0+x_1+x_2)/2\pmod 2.
+\end{equation}
+The known GHZ strategy succeeds perfectly using a shared entangled state and
+local $X/Y$ measurements. We reproduce it with ideal statevectors before
+source transfer: 40,000/40,000 sampled wins. Exhaustive enumeration of all 64
+deterministic local classical strategies recovers the $3/4$ bound. Shared
+randomness cannot exceed the largest deterministic score. This separation
+depends on the promise and no-communication constraint; a centralized classical
+computer can simulate the circuits, as it does here.
+
+Twelve transfer programs use three two-dimensional ports each, from five banks
+withheld from acquisition and fixed new stimulus seeds. For each port, the
+supplied balanced spectral reflection gives $Z$ from the first source map;
+spectral sign of the acquired anticommuting projection of the second gives $X$.
+Compilation checks Hermiticity, involution and the required relation. Program
+expressions record the source dependency and the retained rule identifier.
+
+The task adapter supplies GHZ preparation and local-readout topology. A positive
+$Z$ eigenstate and its $X$ image define the source encoding. Operators
+$(X+Z)/\sqrt{2}$ and source-controlled $X$ prepare the shared state before
+input delivery. Local controlled-$X$, controlled-$Z$ and ancilla phase gates
+implement $X$ or $Y=iXZ$ measurement after input delivery. No post-input gate
+crosses a party boundary; no outcome is postselected. Quantum operations are
+simulated on six qubits, three source data ports and three readout ancillas.
+The new dimensions and three-party topology differ from the two-party
+four-dimensional validation, while the learned projection program is unchanged.
+
+\subsection{Controls and accounting}
+All variants share source maps, requirements, grammar and a cap of 64 proposed
+basis words per program. The retained library is compared with: removal of its
+required anticommuting rule before each program; removal of the unused commuting
+rule; reset to an empty library before each program; and an empty-start learner
+that may retain discoveries across programs. Removal never disables synthesis.
+Every program evaluates all four inputs with 10,000 samples each. Source choices,
+seeds and stopping rules are fixed in the released protocol; failed programs
+would remain in the record. There are none in this run.
+
+\section{Results and independent audit}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Transfer variant & Wins/rounds & Discoveries & Proposals & Reuses\\\midrule
+Retained library & 480,000/480,000 & 0 & 0 & 36\\
+Required rule removed & 480,000/480,000 & 12 & 48 & 24\\
+Unused rule removed & 480,000/480,000 & 0 & 0 & 36\\
+Reset per program & 480,000/480,000 & 12 & 48 & 24\\
+Empty-start continual & 480,000/480,000 & 1 & 4 & 35\\\bottomrule
+\end{tabular}
+\caption{Twelve programs per variant. The eight upfront acquisition proposals
+are separate and must be included when comparing total acquisition work.}
+\label{tab:results}
+\end{table}
+
+The retained library produces 36 rule invocations with zero rediscovery.
+Its minimum exact success probability over all input cases is
+$0.9999999999999899$, consistent with one up to numerical rounding.
+Magic-square validation has minimum probability $0.9999999999999978$ in the
+portable reproduction. Sampled wins accompany exact probabilities rather than
+serving as the sole test of a perfect strategy. Samples are draws from 48 fixed
+primary circuit/input distributions, not 480,000 independent task instances.
+
+Removing the needed rule causes one rediscovery per program; removing the unused
+rule causes none. Thus the library's effect on rediscovery is attributable to
+the used constructor. All controls can recover and reach the same task quality.
+The empty-start continual learner pays four proposals once, then retains the
+rule. It catches up after the first program. Upfront acquisition paid eight
+proposals for two rules, including one not required by GHZ, so transfer savings
+do not establish lower total acquisition cost than this adaptive alternative.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{../../constructor-transfer.pdf}
+\caption{Retention changes discovery work while all five variants meet the
+same supplied quantum contract. The empty-start learner makes the distinction
+between repeated rediscovery and one-time learning visible.}
+\end{figure}
+
+The audit verifies file seals and exact certificates, rejects a corrupted rule,
+reconstructs 72 source contexts by literal fragment accumulation, and replays
+60 program variants and 240 input cases using independent dense gate embedding.
+It checks 4,320 gate instances and 720 local-input dependencies, with zero
+post-input cross-party gates. Maximum probability replay error is
+$1.67\times10^{-16}$; source-map reconstruction error is
+$1.43\times10^{-14}$; independent superoperator certificate error is
+$4.45\times10^{-16}$. These are absolute residual bounds for the recorded run.
+
+Acquisition, validation and transfer execute 288, 192 and 1,728 native scalar
+gates respectively. The 192 validation evaluations include recomputation of
+four acquisition contexts. Transfer source materialization is shared across
+variants and reported once. Each variant also pays its own classical expression,
+spectral and simulation work. A fresh complete portable run records roughly
+0.57 seconds of stage wall time on the recorded macOS arm64/Python 3.14.3/NumPy
+2.4.2 environment, including audit; this is descriptive, not a timing benchmark.
+Full-model extraction is an upstream preparation step with separate provenance;
+model download/loading time and peak process memory are not measured here.
+The 4,906-byte library is retained artifact storage, not whole-process memory.
+
+\section{Relation to prior work}
+DreamCoder learns reusable program libraries and search policies across tasks
+\cite{dreamcoder}. Stitch learns abstractions by corpus-guided synthesis
+\cite{stitch}. They establish library acquisition and later reuse as important
+building blocks. Our restricted experiment studies algebraic relation
+constructors over frozen source maps: exact applicability, expression-level
+provenance, a change in source-port dimension and quantum protocol topology,
+and explicit required-rule, unused-rule and empty-start retention controls.
+These studies do not constitute a performance comparison with DreamCoder or
+Stitch. Their broader library-learning results also make simple reuse an
+insufficient novelty claim on its own.
+
+The quantum contract and its classical local bound come from the
+pseudo-telepathy literature \cite{mermin,pseudotelepathy}; they are reference
+tests, not newly discovered separations. Equation~\eqref{eq:projector} is the
+standard eigenspace decomposition of an involutive conjugation. The contribution
+is the inspectable synthesis, certification and transfer experiment around these
+building blocks, including controls that reveal the one-time-learning alternative.
+
+\section{Implications and next questions}
+The demonstrated generalization is an executable construction program that
+survives a change of source binding, dimension and supplied task organization.
+It provides a small foundation for studying capability development as software
+construction over fixed computation. A richer system could acquire relations
+that become reusable interfaces for later construction, rather than rediscover
+every local operation independently.
+
+The next experiments should grow the acquired object beyond one projector
+family: learn new relation requirements or multi-step constructions, test
+multiple acquisition cycles, preserve earlier programs, and compare cumulative
+quality and lifecycle work against learners that also retain discoveries.
+Topology synthesis, applicability under approximate/noisy relations and physical
+quantum execution are separate open questions. Pretraining-specific utility
+requires matched generic-source controls and tasks whose structure is not
+already supplied by universal spectral primitives.
+
+This checkpoint establishes a bounded, reproducible constructor-transfer result.
+It does not establish sustained compounding, general language-model improvement,
+quantum speedup, reduced energy use or replacement of datacenter expansion.
+Those ambitions require their own application and resource evidence.
+
+\section*{Reproducibility}
+The checkpoint includes all six source banks, protocol, learned library,
+per-program expression traces, gate matrices, counts, independent verifier,
+fresh-run entry point and this manuscript's source. No hosted model service,
+full-model download or quantum hardware is required. NumPy is the only numerical
+dependency; plotting is optional. The included evidence was generated afresh
+from the portable implementation.\par
+\href{https://github.com/calysteon/shaping-gap-benchmark/tree/main/checkpoints/09-reusable-construction}{Shaping Gap Benchmark: Checkpoint 09 code and evidence.}
+
+\begin{thebibliography}{9}
+\bibitem{oh} Nathaniel Oh. \emph{Dynamic Shaping: Acquiring Interfaces and
+Constructing Execution over Frozen Pretrained Components}. arXiv:2611.20573, 2026.
+\url{https://arxiv.org/abs/2611.20573}.
+\bibitem{dreamcoder} Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias
+Sabl\'e-Meyer, Lucas Morales, Luke Hewitt, Luc Cary, Armando Solar-Lezama, and
+Joshua B. Tenenbaum. \emph{DreamCoder: Bootstrapping Inductive Program Synthesis
+with Wake-Sleep Library Learning}. PLDI, pp. 835--850, 2021.
+\url{https://doi.org/10.1145/3453483.3454080}.
+\bibitem{stitch} Matt Bowers, Theo X. Olausson, Lionel Wong, Gabriel Grand,
+Joshua B. Tenenbaum, Kevin Ellis, and Armando Solar-Lezama.
+\emph{Top-Down Synthesis for Library Learning}. POPL, 2023.
+\url{https://github.com/mlb2251/stitch-artifact}.
+\bibitem{mermin} Gilles Brassard, Anne Broadbent, and Alain Tapp.
+\emph{Recasting Mermin's Multi-Player Game into the Framework of
+Pseudo-Telepathy}. Quantum Information and Computation 5(7), pp. 538--550, 2005.
+\url{https://arxiv.org/abs/quant-ph/0408052}.
+\bibitem{pseudotelepathy} Gilles Brassard, Anne Broadbent, and Alain Tapp.
+\emph{Quantum Pseudo-Telepathy}. Foundations of Physics 35, pp. 1877--1907, 2005.
+\url{https://arxiv.org/abs/quant-ph/0407221}.
+\bibitem{qwen06} Qwen. \emph{Qwen3-0.6B-MLX-4bit}.
+Revision \texttt{173234aa840d113125e9f2271100ddbaf16c9620}.
+\url{https://huggingface.co/Qwen/Qwen3-0.6B-MLX-4bit}.
+\bibitem{qwen17} Qwen. \emph{Qwen3-1.7B-MLX-4bit}.
+Revision \texttt{21457c6f51ed54a7c16e988c0844db973815c137}.
+\url{https://huggingface.co/Qwen/Qwen3-1.7B-MLX-4bit}.
+\end{thebibliography}
+\end{document}

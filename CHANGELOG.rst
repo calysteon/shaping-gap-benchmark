@@ -1,3 +1,14 @@
+Checkpoint 09 - November 22, 2026
+================================
+
+Publish reusable construction over frozen computation. Acquire and certify two
+scoped operator constructors, validate in a two-party setting and reuse one in
+twelve three-party programs with new source bindings and dimensions. Retention
+avoids rediscovery; all controls recover, and empty-start continual learns once
+and catches up. Include the paper, portable NumPy code, source banks, complete
+sealed evidence, independent replay and explicit cost ledger. Prior checkpoints
+and the published Dynamic Shaping arXiv citation remain at their existing paths.
+
 Checkpoint 08 - November 15, 2026
 ================================
 

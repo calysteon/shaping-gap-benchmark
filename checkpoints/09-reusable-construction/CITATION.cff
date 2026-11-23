@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this checkpoint paper when using the constructor-transfer experiment."
+title: "Shaping Gap Benchmark IX: Reusable Construction over Frozen Computation"
+type: software
+authors:
+  - family-names: Oh
+    given-names: Nathaniel
+date-released: 2026-11-22
+url: "https://github.com/calysteon/shaping-gap-benchmark/tree/main/checkpoints/09-reusable-construction"
+repository-code: "https://github.com/calysteon/shaping-gap-benchmark"
+preferred-citation:
+  type: article
+  title: "Shaping Gap Benchmark IX: Reusable Construction over Frozen Computation"
+  authors:
+    - family-names: Oh
+      given-names: Nathaniel
+  year: 2026
+  url: "https://github.com/calysteon/shaping-gap-benchmark/blob/main/checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf"

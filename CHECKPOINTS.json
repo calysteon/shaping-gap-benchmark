@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "08-contract-driven-capability-construction",
+  "latest": "09-reusable-construction",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -203,6 +203,32 @@
         "Single-target ViZDoom Basic; three initialization seeds and100 shared terminal game seeds; source coefficients fixed but interfaces trained with PPO.",
         "All acquired controllers meet80/100 reliability; strict initial<=30 condition misses seed82 at33/100.",
         "No necessity of pretraining, general language gains or measured commercial/energy savings established; full acquisition and verification work included."
+      ]
+    },
+    {
+      "number": 9,
+      "id": "09-reusable-construction",
+      "date": "2026-11-22",
+      "title": "Shaping Gap Benchmark IX: Reusable Construction over Frozen Computation",
+      "authors": [
+        "Nathaniel Oh"
+      ],
+      "predecessor": "08-contract-driven-capability-construction",
+      "paper": "checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf",
+      "guide": "checkpoints/09-reusable-construction/README.md",
+      "status": "published-in-repository",
+      "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/09-reusable-construction/checkpoint.json",
+      "observed_advances": [
+        "Two certified operator-construction expressions acquired from frozen-source maps in a restricted language, sealed before transfer.",
+        "Twelve new three-party two-dimensional programs reuse a constructor acquired from four-dimensional requirements: 36 reuses, zero discoveries, 480000/480000 ideal simulated wins.",
+        "Required-rule removal/reset each force twelve rediscoveries; unused-rule removal forces none; empty-start continual learns once and catches up.",
+        "Portable fresh acquisition and independent source/circuit/certificate replay included."
+      ],
+      "research_scope": [
+        "Known algebraic projectors and supplied quantum task topologies; restricted constructor synthesis, not autonomous algorithm invention.",
+        "Source-derived selected components; pretraining-specific semantic necessity untested.",
+        "Classical compiler and ideal quantum simulation; no physical quantum or speedup claim.",
+        "Upfront acquisition and empty-start learner reported; sustained compounding and net lifecycle superiority remain future questions."
       ]
     }
   ]

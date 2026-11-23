@@ -88,3 +88,14 @@ external dependency; no game executable or scenario WAD is bundled. PPO is an
 independently implemented standard optimizer, credited to Schulman et al. (2017).
 Source code, coefficients, complete captured runner records and provenance are
 included in checkpoints/08-contract-driven-capability-construction.
+
+Checkpoint 09 source-derived quantum programs
+----------------------------------------------
+
+Checkpoint 09 includes six full-width transformed component banks derived from
+the same pinned Qwen3 0.6B/1.7B checkpoints. Source coordinates, revisions,
+parameter and file digests, and original numerical fidelity checks are in
+checkpoints/09-reusable-construction/assets/manifest.json. Upstream model
+terms and attribution remain in third-party/QWEN-LICENSE. These are selected
+materialized rows/columns, not complete source models. Quantum reference games
+and program-library research are attributed in the checkpoint paper.

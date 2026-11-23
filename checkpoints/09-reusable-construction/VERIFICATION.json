@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "sealed_library_verified": true,
+  "acquisition_task_imports": [
+    "pathlib",
+    "construction",
+    "source_inputs"
+  ],
+  "acquisition_imports_transfer_task": false,
+  "exact_certificates_verified": 2,
+  "independent_superoperator_dimensions": [
+    3,
+    4,
+    7
+  ],
+  "maximum_superoperator_certificate_error": 4.440892098500626e-16,
+  "invalid_rule_certificate_rejected": true,
+  "source_port_contexts_reconstructed": 72,
+  "maximum_literal_source_map_error": 1.4210854715202004e-14,
+  "programs_replayed": 60,
+  "quantum_input_cases_replayed": 240,
+  "gate_instances_replayed": 4320,
+  "maximum_probability_replay_error": 1.6653345369377348e-16,
+  "local_input_checks": 720,
+  "post_input_cross_party_gates": 0,
+  "retained_source_programs_reference_sealed_rule": true
+}

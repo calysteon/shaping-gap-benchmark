@@ -1,0 +1,71 @@
+{
+  "acquisition_word_basis_proposals": 8,
+  "retained_library_bytes": 4906,
+  "magic_validation_minimum_exact_success": 0.9999999999999978,
+  "all_controls": {
+    "retained": {
+      "programs": 12,
+      "wins": 480000,
+      "samples": 480000,
+      "minimum_exact_success": 0.9999999999999899,
+      "discovery_events": 0,
+      "discovery_word_proposals": 0,
+      "reused_rule_invocations": 36
+    },
+    "remove_anticommuting": {
+      "programs": 12,
+      "wins": 480000,
+      "samples": 480000,
+      "minimum_exact_success": 0.9999999999999899,
+      "discovery_events": 12,
+      "discovery_word_proposals": 48,
+      "reused_rule_invocations": 24
+    },
+    "remove_commuting": {
+      "programs": 12,
+      "wins": 480000,
+      "samples": 480000,
+      "minimum_exact_success": 0.9999999999999899,
+      "discovery_events": 0,
+      "discovery_word_proposals": 0,
+      "reused_rule_invocations": 36
+    },
+    "reset_per_program": {
+      "programs": 12,
+      "wins": 480000,
+      "samples": 480000,
+      "minimum_exact_success": 0.9999999999999899,
+      "discovery_events": 12,
+      "discovery_word_proposals": 48,
+      "reused_rule_invocations": 24
+    },
+    "empty_start_continual": {
+      "programs": 12,
+      "wins": 480000,
+      "samples": 480000,
+      "minimum_exact_success": 0.9999999999999899,
+      "discovery_events": 1,
+      "discovery_word_proposals": 4,
+      "reused_rule_invocations": 35
+    }
+  },
+  "audit_passed": true,
+  "source_arrays_unchanged": true,
+  "ghz_reference": {
+    "classical_strategies": 64,
+    "classical_maximum": [
+      3,
+      4
+    ],
+    "classical_score_histogram": [
+      0,
+      32,
+      0,
+      32,
+      0
+    ],
+    "quantum_wins": 40000,
+    "quantum_samples": 40000,
+    "interpretation": "Known three-party Mermin-GHZ contract; ideal reference reproduced independently of source construction."
+  }
+}

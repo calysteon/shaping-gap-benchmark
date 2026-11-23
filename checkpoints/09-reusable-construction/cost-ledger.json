@@ -1,0 +1,97 @@
+{
+  "initial_acquisition": {
+    "basis_word_proposals": 8,
+    "coefficient_fits": 2,
+    "source_examples": 9,
+    "native_scalar_gate_evaluations": 288,
+    "retained_library_json_bytes": 4906
+  },
+  "magic_validation": {
+    "source_contexts_executed": 8,
+    "native_scalar_gate_evaluations": 192,
+    "rule_reuses": 12,
+    "new_discoveries": 0,
+    "shared_interface_real_values": 16
+  },
+  "transfer": {
+    "programs_per_variant": 12,
+    "unique_source_contexts": 72,
+    "native_scalar_gate_evaluations_shared_across_variants": 1728,
+    "variants": {
+      "retained": {
+        "programs": 12,
+        "wins": 480000,
+        "samples": 480000,
+        "minimum_exact_success": 0.9999999999999899,
+        "discovery_events": 0,
+        "discovery_word_proposals": 0,
+        "reused_rule_invocations": 36
+      },
+      "remove_anticommuting": {
+        "programs": 12,
+        "wins": 480000,
+        "samples": 480000,
+        "minimum_exact_success": 0.9999999999999899,
+        "discovery_events": 12,
+        "discovery_word_proposals": 48,
+        "reused_rule_invocations": 24
+      },
+      "remove_commuting": {
+        "programs": 12,
+        "wins": 480000,
+        "samples": 480000,
+        "minimum_exact_success": 0.9999999999999899,
+        "discovery_events": 0,
+        "discovery_word_proposals": 0,
+        "reused_rule_invocations": 36
+      },
+      "reset_per_program": {
+        "programs": 12,
+        "wins": 480000,
+        "samples": 480000,
+        "minimum_exact_success": 0.9999999999999899,
+        "discovery_events": 12,
+        "discovery_word_proposals": 48,
+        "reused_rule_invocations": 24
+      },
+      "empty_start_continual": {
+        "programs": 12,
+        "wins": 480000,
+        "samples": 480000,
+        "minimum_exact_success": 0.9999999999999899,
+        "discovery_events": 1,
+        "discovery_word_proposals": 4,
+        "reused_rule_invocations": 35
+      }
+    }
+  },
+  "source_execution_total": {
+    "native_scalar_gate_evaluations": 2208,
+    "note": "288 acquisition + 192 validation + 1728 transfer. Validation recomputes four acquisition contexts; transfer source maps are shared across variants."
+  },
+  "retained_state_scope": "4906 bytes is library JSON including certificates and acquisition metadata, not process RSS, source arrays, temporary matrices, installed dependencies or archived evidence.",
+  "execution_measurement": {
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "stage_wall_seconds": {
+      "acquisition": 0.06788137508556247,
+      "magic-validation": 0.010513166896998882,
+      "transfer": 0.31624316703528166,
+      "audit": 0.15827866597101092
+    },
+    "total_wall_seconds": 0.5704706669785082,
+    "scope": "Includes fresh synthesis, source materialization, all five variants and audit; excludes original full-model extraction, packaging and PDF generation. Peak RSS is not measured."
+  },
+  "preparation": {
+    "source_extraction_manifest": "assets/manifest.json",
+    "recorded_bank_extraction_seconds": 1.2167858330067247,
+    "scope": "Historical extraction-stage timing from already prepared source models; full model download/load time is not recorded. Original mixed-precision fidelity checks accompany every bank."
+  },
+  "accounting_gaps": [
+    "Full source-model download/load time",
+    "Peak process memory",
+    "Physical hardware energy and quantum execution costs"
+  ],
+  "interpretation": "Transfer savings versus repeated rediscovery are attributable. Empty-start continual discovers once (4 proposals), so upstream two-rule acquisition (8 proposals) is not a net win against that learner on this transfer stream."
+}

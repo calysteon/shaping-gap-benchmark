@@ -1,136 +1,88 @@
 Shaping Gap Benchmark
 =====================
 
-**Paper:** `Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components <https://arxiv.org/abs/2611.20573>`_
+Reusable construction over frozen computation
+-----------------------------------------------
 
-Nathaniel Oh · `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_
-· `PDF <https://arxiv.org/pdf/2611.20573>`_
+**Learn how to construct an operation, then reuse that knowledge in a different
+executable setting without changing the source weights.**
 
-Autonomous construction of missing capability
----------------------------------------------
+Checkpoint 09 acquires and certifies operator-construction programs from frozen
+pretrained components. A retained expression transfers from four-dimensional
+source requirements and two-party validation into twelve three-party programs
+with two-dimensional ports and new source bindings.
 
-**Shaping acquires executable computation that supplies a missing capability
-from an existing substrate. Checkpoint 8 demonstrates first task acquisition:
-an untrained component runtime learns reliable Doom control without a successful
-reference controller.**
+`Read the paper <checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf>`_
+· `Run the code <checkpoints/09-reusable-construction/README.md>`_
+· `See the results <checkpoints/09-reusable-construction/results.json>`_
 
-The runtime acquires interfaces and arrangements over frozen pretrained neural
-components. In this study, its random visual projection and action decoder also
-stay fixed. Game feedback drives acquisition; no intact responses, teacher
-actions or demonstrations are supplied.
+Nathaniel Oh · Checkpoint 09
 
-**Latest: Checkpoint 08 - First acquisition without a successful reference.**
-`Read Paper VIII <checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf>`_
-· `Run the code <checkpoints/08-contract-driven-capability-construction/README.md>`_
-· `Complete results <checkpoints/08-contract-driven-capability-construction/results.json>`_
-
-.. image:: checkpoints/08-contract-driven-capability-construction/acquisition.png
-   :alt: Three initializations acquire reliable control from task feedback; joint and fixed-binding interface acquisition trajectories
+.. image:: checkpoints/09-reusable-construction/constructor-transfer.png
+   :alt: All five variants meet the same quantum contract; retaining the required construction rule avoids rediscovery
    :width: 100%
 
 What the experiment shows
 --------------------------
 
-Three initial arrangements have never been trained on the task. They succeed
-on **86/300** held-out controller/episode pairs in ViZDoom Basic, a single-target
-move-and-shoot scenario. Autonomous acquisition produces retained constructions
-that succeed on **295/300**. All three acquired controllers exceed the 80/100
-reliability contract on fresh episodes.
+The engine synthesizes two small expressions from source interactions and
+algebraic requirements, certifies their applicability and seals the library.
+The expressions first construct operators for a known two-party magic-square
+protocol. One then supplies source operators for a different known three-party
+Mermin-GHZ protocol: **36 retained-rule invocations, zero rediscoveries and
+480,000/480,000 simulated sampled wins** across twelve source programs.
+Exact probabilities and independent circuit replay accompany the samples.
 
-.. list-table:: Held-out controller/episode successes
-   :header-rows: 1
+Removing the required rule causes twelve rediscoveries; removing an unused rule
+causes none. An empty-start continual learner discovers once and catches up.
+All five variants reach the same task quality. The result identifies reusable
+construction knowledge and the rediscovery work it avoids; the controls and
+upfront acquisition cost remain part of the result.
 
-   * - Runtime
-     - Seed 81
-     - Seed 82
-     - Seed 83
-     - Total
-   * - Initial untrained arrangement
-     - 27/100
-     - 33/100
-     - 26/100
-     - 86/300
-   * - Acquired interfaces, fixed bindings
-     - 100/100
-     - 95/100
-     - 100/100
-     - 295/300
-   * - Acquired interfaces and bindings
-     - 99/100
-     - 97/100
-     - 99/100
-     - 295/300
+The acquired expressions are known algebraic projectors, synthesized within a
+declared small language. Task specifications, protocol topology and generic
+spectral primitives are supplied. Source coefficients stay fixed. Compilation
+is classical and quantum execution is ideal software simulation. The measured
+generalization is across executable constructions, source bindings and local
+dimension. Broader language performance, sustained compounding and physical
+quantum/resource benefits are further research questions.
 
-Both acquisition arms reach the same aggregate success. Discrete rebinding has
-different effects by controller; it is not needed for every successful
-construction. The stricter prospective condition that the initial arrangement
-succeed at most 30/100 times is missed by seed 82, whose initial score is 33/100.
-That condition remains in the record.
-
-What changes during acquisition
---------------------------------
-
-Pixels pass through a fixed random projection, an acquired input interface,
-four frozen native scalar responses, an acquired shared interface and a fixed
-action decoder. Standard PPO learns **110 interface values**, with five
-auxiliary critic values. The joint arm also acquires response/partial profiles,
-ranks component rebindings from task gradients, transports the interface and
-accepts or rolls back using development feedback. The source coefficients never
-change; interface learning is training and its costs are included.
-
-All choices are sealed before the terminal episodes. Separate-process replay
-reproduces all **1,200** recorded initial/retained outcomes, including duplicated
-paired initial-controller records. A complete fresh acquisition from the
-portable bank reproduces every retained array, all eight binding-selection
-decisions and all 200 seed-81 initial/retained outcomes exactly. No-fit
-interventions and fixed-array hashes accompany the results.
-
-Run it locally
----------------
+Reproduce the checkpoint
+-------------------------
 
 From the repository root::
 
     python3 -m venv .venv
-    .venv/bin/python -m pip install -r checkpoints/08-contract-driven-capability-construction/requirements.txt
-    .venv/bin/python checkpoints/08-contract-driven-capability-construction/code/play.py --arm joint --controller-seed 81 --game-seed 980000
+    .venv/bin/python -m pip install -r checkpoints/09-reusable-construction/requirements.txt
+    .venv/bin/python checkpoints/09-reusable-construction/code/verify.py
+    .venv/bin/python checkpoints/09-reusable-construction/code/reproduce.py --out /tmp/shaping-gap-09-fresh
 
-Add ``--initial`` to run the exact starting arrangement, or choose another
-game seed. Add ``--headless`` for no window. The
-`checkpoint guide <checkpoints/08-contract-driven-capability-construction/README.md>`_ includes fresh acquisition and replay commands.
-The compact numerical bank runs on CPU without a hosted service or full-model
-download. This is a newly acquired game controller over source fragments.
+The complete numerical experiment needs NumPy and the included compact source
+banks. It uses no hosted model service, full-model download or quantum hardware.
+The `checkpoint guide <checkpoints/09-reusable-construction/README.md>`_ explains
+the learned objects, supplied building blocks, all controls and full evidence.
+The `cost ledger <checkpoints/09-reusable-construction/cost-ledger.json>`_ records
+acquisition, storage, rediscovery and measured execution, with preparation and
+memory gaps explicit.
 
-Costs and scope
-----------------
+How the work connects
+-----------------------
 
-The retained raw arrays occupy **57,240 bytes**, including the source bank,
-pixel standardization, fixed visual/action arrays, acquired interfaces, bindings
-and critic. This is array storage, not whole-process memory. Each acquisition
-uses 655,360 requested game ticks plus 4,096 calibration ticks; development,
-rejected candidates, terminal validation and verification are separate entries
-in the `cost ledger <checkpoints/08-contract-driven-capability-construction/cost-ledger.json>`_.
+Earlier checkpoints develop effect interfaces, compatible execution updates,
+component learning and missing-capability construction. Checkpoint 08 acquires
+reliable control from task feedback without a successful reference controller.
+Checkpoint 09 asks what can transfer beyond an acquired task program: a reusable,
+certified way to construct an operation over new source computation.
 
-The scenario is ViZDoom Basic, not the full game. Three initializations use the
-same 100 held-out game seeds. The result measures first acquisition of reliable
-control under this contract. Pretraining necessity, general language improvement
-and commercial or energy savings are further questions.
+The broader research direction is capability development through software
+construction over computation already available. Next questions include richer
+constructors, repeated compatible acquisition and cumulative lifecycle benefit
+against learners that also retain discoveries.
 
-How the checkpoints connect
-----------------------------
-
-The first two checkpoints acquire effect descriptions and construct native
-programs satisfying functional contracts. The next two establish compatibility
-and experience-selected reuse. Checkpoint 5 brings that cycle into a component
-runtime; Checkpoint 6 adds a further compatible acquisition. Checkpoint 7
-demonstrates reconstruction after damage using recorded intact responses.
-Checkpoint 8 removes that reference and acquires reliable control from task
-feedback:
-
-**missing capability -> autonomous construction -> fresh validation -> retained execution.**
-
-The next question is whether this acquired knowledge makes a second, distinct
-capability cheaper to acquire while preserving the first. Earlier papers and
-evidence remain at their original paths, with each paper defining its own scope.
+**Published foundation:**
+`Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components <https://arxiv.org/abs/2611.20573>`_
+by Nathaniel Oh. Checkpoint 09 is a separate repository paper; historical papers,
+code and results remain at their original paths.
 
 Research checkpoints
 --------------------
@@ -148,7 +100,13 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Advance
      - Paper and evidence
      - Publication record
-   * - **08 · Central result**
+   * - **09 · Latest**
+     - Certified construction programs transfer across source bindings, port
+       dimensions and supplied quantum task topologies; attributable reuse.
+     - `Paper IX <checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf>`_
+       · `Code, data and reproduction <checkpoints/09-reusable-construction/README.md>`_
+     - November 22, 2026 · `Checkpoint commits <https://github.com/calysteon/shaping-gap-benchmark/commits/main/checkpoints/09-reusable-construction>`_
+   * - **08 · First acquisition**
      - First task acquisition without a successful reference; fixed source
        coefficients and visual/action arrays, acquired interfaces and bindings.
      - `Paper VIII <checkpoints/08-contract-driven-capability-construction/paper/shaping-gap-benchmark-viii.pdf>`_
@@ -200,8 +158,10 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 Authors and citation
 --------------------
 
-The Dynamic Shaping arXiv paper is authored by Nathaniel Oh. Earlier checkpoint
-papers are authored by Nathaniel Oh and Paul Attie. Cite the paper associated
-with the work you use. `CITATION.cff <CITATION.cff>`_ points to the arXiv paper.
+Checkpoint 09: Nathaniel Oh. Earlier checkpoint papers retain their original
+author lists. Cite the paper associated with the checkpoint used; Checkpoint 09
+has its own `citation file <checkpoints/09-reusable-construction/CITATION.cff>`_.
+The published Dynamic Shaping paper is `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_.
+`CITATION.cff <CITATION.cff>`_ retains that paper's preferred citation.
 Model provenance and licensing are in
-`THIRD_PARTY_NOTICES.rst <THIRD_PARTY_NOTICES.rst>`_. Weights are downloaded separately.
+`THIRD_PARTY_NOTICES.rst <THIRD_PARTY_NOTICES.rst>`_.
