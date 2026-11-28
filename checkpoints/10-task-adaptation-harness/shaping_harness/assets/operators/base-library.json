@@ -1,0 +1,210 @@
+{
+  "rules": {
+    "-1": {
+      "relation_sign": -1,
+      "terms": [
+        {
+          "word": [
+            "H"
+          ],
+          "coefficient": [
+            1,
+            2
+          ]
+        },
+        {
+          "word": [
+            "Z",
+            "H",
+            "Z"
+          ],
+          "coefficient": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "origin": "source-constrained expression synthesis",
+      "candidate_basis_words": [
+        [
+          "H"
+        ],
+        [
+          "H",
+          "Z"
+        ],
+        [
+          "Z",
+          "H"
+        ],
+        [
+          "Z",
+          "H",
+          "Z"
+        ]
+      ],
+      "certificate": {
+        "assumptions": [
+          "H dagger=H",
+          "Z dagger=Z",
+          "Z^2=I",
+          "relation sign=-1"
+        ],
+        "checks": {
+          "required_relation_exact": true,
+          "hermitian_preservation_exact": true,
+          "idempotence_exact": true,
+          "identity_on_all_satisfying_inputs_exact": true,
+          "frobenius_self_adjoint": true
+        },
+        "dimension": "arbitrary finite dimension",
+        "interpretation": "A real combination of left/right Hermitian Z products is Frobenius self-adjoint. Together with exact identity/range and idempotence this certifies the orthogonal projection onto the required relation subspace."
+      },
+      "id": "8392bea7e282f152abf88b543d783aea396713e8aff088b9a37a838f12d7f22b",
+      "acquisition": {
+        "examples": 9,
+        "word_proposals": 4,
+        "numeric_coefficients": [
+          0.5000000000000103,
+          -1.0002220262732224e-16,
+          -1.394472473905299e-16,
+          -0.5000000000000105
+        ],
+        "rational_coefficients": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "maximum_numerical_relation_error": 1.681554201438118e-14,
+        "constraint_singular_values": [
+          62.31887724509953,
+          31.401231248625518,
+          5.245837523331391,
+          3.487443129154213e-14
+        ]
+      }
+    },
+    "1": {
+      "relation_sign": 1,
+      "terms": [
+        {
+          "word": [
+            "H"
+          ],
+          "coefficient": [
+            1,
+            2
+          ]
+        },
+        {
+          "word": [
+            "Z",
+            "H",
+            "Z"
+          ],
+          "coefficient": [
+            1,
+            2
+          ]
+        }
+      ],
+      "origin": "source-constrained expression synthesis",
+      "candidate_basis_words": [
+        [
+          "H"
+        ],
+        [
+          "H",
+          "Z"
+        ],
+        [
+          "Z",
+          "H"
+        ],
+        [
+          "Z",
+          "H",
+          "Z"
+        ]
+      ],
+      "certificate": {
+        "assumptions": [
+          "H dagger=H",
+          "Z dagger=Z",
+          "Z^2=I",
+          "relation sign=1"
+        ],
+        "checks": {
+          "required_relation_exact": true,
+          "hermitian_preservation_exact": true,
+          "idempotence_exact": true,
+          "identity_on_all_satisfying_inputs_exact": true,
+          "frobenius_self_adjoint": true
+        },
+        "dimension": "arbitrary finite dimension",
+        "interpretation": "A real combination of left/right Hermitian Z products is Frobenius self-adjoint. Together with exact identity/range and idempotence this certifies the orthogonal projection onto the required relation subspace."
+      },
+      "id": "3f770d7ecbc6dcb5e0475697008297bb40fe9f6e3a1a538488f7d5140c05c8aa",
+      "acquisition": {
+        "examples": 9,
+        "word_proposals": 4,
+        "numeric_coefficients": [
+          0.5000000000000003,
+          2.942352648775195e-16,
+          3.734463541323281e-16,
+          0.5000000000000001
+        ],
+        "rational_coefficients": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "maximum_numerical_relation_error": 1.9984014443252818e-15,
+        "constraint_singular_values": [
+          7.418734571500936,
+          5.24583752333139,
+          6.931816203772229e-15,
+          4.139955408067021e-15
+        ]
+      }
+    }
+  },
+  "supplied_primitives": [
+    "real linear word grammar",
+    "matrix composition",
+    "adjoint/Hermitian constraints",
+    "involution identity Z^2=I",
+    "linear algebra optimizer",
+    "rational reconstruction",
+    "generic balanced spectral reflection",
+    "generic spectral sign"
+  ],
+  "learned_objects": "Two scoped expression graphs, coefficients and exact applicability certificates",
+  "transfer_task_access": false
+}

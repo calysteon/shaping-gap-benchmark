@@ -99,3 +99,12 @@ checkpoints/09-reusable-construction/assets/manifest.json. Upstream model
 terms and attribution remain in third-party/QWEN-LICENSE. These are selected
 materialized rows/columns, not complete source models. Quantum reference games
 and program-library research are attributed in the checkpoint paper.
+
+Checkpoint 10 task adaptation harness
+--------------------------------------
+
+The harness includes the same transformed Qwen3 component arrays and pinned
+revisions documented in Checkpoints05/08/09. Its assets retain the upstream
+Qwen license and attribution. The optional ViZDoom engine/scenario is installed
+separately. Kernel provenance, source file hashes and established numerical/PPO
+building blocks are documented in the checkpoint guide and package notices.

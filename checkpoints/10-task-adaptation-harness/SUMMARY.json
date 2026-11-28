@@ -1,0 +1,421 @@
+{
+  "checkpoint": 10,
+  "title": "Task Adaptation Harness",
+  "operator_curve": [
+    {
+      "update": 0,
+      "work_jobs": 0,
+      "successes": 0,
+      "test_jobs": 60
+    },
+    {
+      "update": 1,
+      "work_jobs": 12,
+      "successes": 26,
+      "test_jobs": 60
+    },
+    {
+      "update": 2,
+      "work_jobs": 24,
+      "successes": 60,
+      "test_jobs": 60
+    },
+    {
+      "update": 3,
+      "work_jobs": 36,
+      "successes": 60,
+      "test_jobs": 60
+    },
+    {
+      "update": 4,
+      "work_jobs": 48,
+      "successes": 60,
+      "test_jobs": 60
+    }
+  ],
+  "operator_additional_new_panel": [
+    {
+      "update": 0,
+      "work_jobs": 0,
+      "successes": 0,
+      "test_jobs": 60
+    },
+    {
+      "update": 1,
+      "work_jobs": 12,
+      "successes": 32,
+      "test_jobs": 60
+    },
+    {
+      "update": 2,
+      "work_jobs": 24,
+      "successes": 60,
+      "test_jobs": 60
+    },
+    {
+      "update": 3,
+      "work_jobs": 36,
+      "successes": 60,
+      "test_jobs": 60
+    },
+    {
+      "update": 4,
+      "work_jobs": 48,
+      "successes": 60,
+      "test_jobs": 60
+    }
+  ],
+  "operator_continuation": {
+    "initial_successes": 60,
+    "final_successes": 60,
+    "test_jobs": 60
+  },
+  "doom": {
+    "joint": {
+      "initial_successes": 108,
+      "final_successes": 276,
+      "episode_pairs": 300,
+      "all_primary_criteria_met": true,
+      "retained_updates": 11,
+      "attempted_rebindings": 36,
+      "accepted_rebindings": 5,
+      "adaptation_ticks": 2187532,
+      "work_ticks": 2010352
+    },
+    "interface": {
+      "initial_successes": 108,
+      "final_successes": 269,
+      "episode_pairs": 300,
+      "all_primary_criteria_met": true,
+      "retained_updates": 12,
+      "attempted_rebindings": 0,
+      "accepted_rebindings": 0,
+      "adaptation_ticks": 2099240,
+      "work_ticks": 2008536
+    }
+  },
+  "doom_curves": [
+    {
+      "arm": "joint",
+      "seed": 111,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 45
+        },
+        {
+          "update": 20,
+          "work_steps": 21143,
+          "successes": 56
+        },
+        {
+          "update": 40,
+          "work_steps": 42253,
+          "successes": 56
+        },
+        {
+          "update": 60,
+          "work_steps": 63347,
+          "successes": 58
+        },
+        {
+          "update": 80,
+          "work_steps": 84467,
+          "successes": 58
+        },
+        {
+          "update": 100,
+          "work_steps": 105704,
+          "successes": 79
+        },
+        {
+          "update": 120,
+          "work_steps": 126924,
+          "successes": 79
+        },
+        {
+          "update": 140,
+          "work_steps": 147922,
+          "successes": 79
+        },
+        {
+          "update": 160,
+          "work_steps": 169205,
+          "successes": 87
+        }
+      ]
+    },
+    {
+      "arm": "joint",
+      "seed": 112,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 31
+        },
+        {
+          "update": 20,
+          "work_steps": 20975,
+          "successes": 31
+        },
+        {
+          "update": 40,
+          "work_steps": 41911,
+          "successes": 83
+        },
+        {
+          "update": 60,
+          "work_steps": 62751,
+          "successes": 89
+        },
+        {
+          "update": 80,
+          "work_steps": 83635,
+          "successes": 89
+        },
+        {
+          "update": 100,
+          "work_steps": 104420,
+          "successes": 89
+        },
+        {
+          "update": 120,
+          "work_steps": 125534,
+          "successes": 89
+        },
+        {
+          "update": 140,
+          "work_steps": 146399,
+          "successes": 89
+        },
+        {
+          "update": 160,
+          "work_steps": 167339,
+          "successes": 89
+        }
+      ]
+    },
+    {
+      "arm": "joint",
+      "seed": 113,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 32
+        },
+        {
+          "update": 20,
+          "work_steps": 20938,
+          "successes": 98
+        },
+        {
+          "update": 40,
+          "work_steps": 41705,
+          "successes": 100
+        },
+        {
+          "update": 60,
+          "work_steps": 62453,
+          "successes": 100
+        },
+        {
+          "update": 80,
+          "work_steps": 83182,
+          "successes": 100
+        },
+        {
+          "update": 100,
+          "work_steps": 103907,
+          "successes": 100
+        },
+        {
+          "update": 120,
+          "work_steps": 124715,
+          "successes": 100
+        },
+        {
+          "update": 140,
+          "work_steps": 145379,
+          "successes": 100
+        },
+        {
+          "update": 160,
+          "work_steps": 166044,
+          "successes": 100
+        }
+      ]
+    },
+    {
+      "arm": "interface",
+      "seed": 111,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 45
+        },
+        {
+          "update": 20,
+          "work_steps": 21143,
+          "successes": 56
+        },
+        {
+          "update": 40,
+          "work_steps": 42253,
+          "successes": 56
+        },
+        {
+          "update": 60,
+          "work_steps": 63319,
+          "successes": 72
+        },
+        {
+          "update": 80,
+          "work_steps": 84292,
+          "successes": 74
+        },
+        {
+          "update": 100,
+          "work_steps": 105444,
+          "successes": 74
+        },
+        {
+          "update": 120,
+          "work_steps": 126708,
+          "successes": 74
+        },
+        {
+          "update": 140,
+          "work_steps": 147761,
+          "successes": 82
+        },
+        {
+          "update": 160,
+          "work_steps": 168875,
+          "successes": 82
+        }
+      ]
+    },
+    {
+      "arm": "interface",
+      "seed": 112,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 31
+        },
+        {
+          "update": 20,
+          "work_steps": 20975,
+          "successes": 31
+        },
+        {
+          "update": 40,
+          "work_steps": 41911,
+          "successes": 83
+        },
+        {
+          "update": 60,
+          "work_steps": 62751,
+          "successes": 89
+        },
+        {
+          "update": 80,
+          "work_steps": 83635,
+          "successes": 89
+        },
+        {
+          "update": 100,
+          "work_steps": 104420,
+          "successes": 89
+        },
+        {
+          "update": 120,
+          "work_steps": 125534,
+          "successes": 89
+        },
+        {
+          "update": 140,
+          "work_steps": 146399,
+          "successes": 89
+        },
+        {
+          "update": 160,
+          "work_steps": 167339,
+          "successes": 89
+        }
+      ]
+    },
+    {
+      "arm": "interface",
+      "seed": 113,
+      "snapshots": [
+        {
+          "update": 0,
+          "work_steps": 0,
+          "successes": 32
+        },
+        {
+          "update": 20,
+          "work_steps": 20938,
+          "successes": 98
+        },
+        {
+          "update": 40,
+          "work_steps": 41705,
+          "successes": 100
+        },
+        {
+          "update": 60,
+          "work_steps": 62416,
+          "successes": 100
+        },
+        {
+          "update": 80,
+          "work_steps": 83068,
+          "successes": 100
+        },
+        {
+          "update": 100,
+          "work_steps": 103832,
+          "successes": 100
+        },
+        {
+          "update": 120,
+          "work_steps": 124531,
+          "successes": 99
+        },
+        {
+          "update": 140,
+          "work_steps": 145186,
+          "successes": 97
+        },
+        {
+          "update": 160,
+          "work_steps": 165920,
+          "successes": 98
+        }
+      ]
+    }
+  ],
+  "selftests": {
+    "passed": true,
+    "checks": {
+      "numeric_control_update_boundary_resume_bit_exact": true,
+      "terminal_refused_before_adaptation_seal": true,
+      "constructor_update_boundary_resume_bit_exact": true,
+      "readonly_evaluation_does_not_adapt": true,
+      "constructor_experience_buffer_cap_enforced": true,
+      "corrupted_state_rejected": true,
+      "mismatched_task_rejected": true,
+      "selection_overfit_rejected_and_deployment_preserved": true
+    }
+  },
+  "all_six_doom_adaptation_runs_sealed_before_testing": true,
+  "all_six_final_doom_panels_replayed": true,
+  "public_repository_changed": false
+}

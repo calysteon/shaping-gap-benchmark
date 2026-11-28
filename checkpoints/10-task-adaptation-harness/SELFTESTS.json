@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "numeric_control_update_boundary_resume_bit_exact": true,
+    "terminal_refused_before_adaptation_seal": true,
+    "constructor_update_boundary_resume_bit_exact": true,
+    "readonly_evaluation_does_not_adapt": true,
+    "constructor_experience_buffer_cap_enforced": true,
+    "corrupted_state_rejected": true,
+    "mismatched_task_rejected": true,
+    "selection_overfit_rejected_and_deployment_preserved": true
+  }
+}

@@ -1,3 +1,13 @@
+Checkpoint 10 - November 27, 2026
+================================
+
+Publish the task adaptation harness, installable wheel and complete evidence.
+Constructor acquisition feeds a higher program across process resume; the new
+input panel improves0/60 to32/60 to60/60. Three Doom Basic controllers improve
+108/300 to276/300; the fixed-binding control reaches269/300. Include development
+regression gates, bounded experience, persisted learner/optimizer/RNG state,
+continuation with disjoint test inputs, full controls, costs and episode replay.
+
 Checkpoint 09 - November 22, 2026
 ================================
 

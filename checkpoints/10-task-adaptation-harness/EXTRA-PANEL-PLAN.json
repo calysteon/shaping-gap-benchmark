@@ -1,0 +1,6 @@
+{
+  "role": "New read-only panel after deployment is frozen; primary panel was also used by development pilot",
+  "seed_start": 7920000,
+  "episodes": 60,
+  "no_learning_or_selection": true
+}

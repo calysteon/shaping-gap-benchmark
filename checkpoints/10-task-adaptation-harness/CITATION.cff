@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the harness software and the research paper for the acquisition method used."
+title: "Shaping Gap Benchmark X: Task Adaptation Harness"
+type: software
+version: 0.1.0
+date-released: 2026-11-27
+authors:
+  - family-names: Oh
+    given-names: Nathaniel
+repository-code: "https://github.com/calysteon/shaping-gap-benchmark"

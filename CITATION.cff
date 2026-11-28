@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "For Checkpoint 09 cite checkpoints/09-reusable-construction/CITATION.cff; for the published Dynamic Shaping paper use the preferred citation below. See CHECKPOINTS.json."
+message: "For Checkpoint 10 cite checkpoints/10-task-adaptation-harness/CITATION.cff; for the published Dynamic Shaping paper use the preferred citation below. See CHECKPOINTS.json."
 title: "Shaping Gap Benchmark"
 type: software
 authors:

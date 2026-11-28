@@ -1,94 +1,85 @@
 Shaping Gap Benchmark
 =====================
 
-Reusable construction over frozen computation
------------------------------------------------
+Task adaptation over frozen computation
+-----------------------------------------
 
-**Learn how to construct an operation, then reuse that knowledge in a different
-executable setting without changing the source weights.**
+**Attach a task and let the runtime acquire and retain improvements from
+experience, with the original source coefficients fixed.**
 
-Checkpoint 09 acquires and certifies operator-construction programs from frozen
-pretrained components. A retained expression transfers from four-dimensional
-source requirements and two-party validation into twelve three-party programs
-with two-dimensional ports and new source bindings.
+Checkpoint 10 is a deployable harness. Task adapters supply observations,
+actions and feedback; compatible learners acquire interfaces or constructions.
+The harness manages experience, regression checks, retained deployment,
+save/resume, continuation and resource accounting.
 
-`Read the paper <checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf>`_
-· `Run the code <checkpoints/09-reusable-construction/README.md>`_
-· `See the results <checkpoints/09-reusable-construction/results.json>`_
+`Use the harness <checkpoints/10-task-adaptation-harness/README.md>`_
+· `See the results <checkpoints/10-task-adaptation-harness/RESULTS.md>`_
+· `Install the wheel <checkpoints/10-task-adaptation-harness/dist/shaping_gap_harness-0.1.0-py3-none-any.whl>`_
 
-Nathaniel Oh · Checkpoint 09
+Nathaniel Oh · Checkpoint 10
 
-.. image:: checkpoints/09-reusable-construction/constructor-transfer.png
-   :alt: All five variants meet the same quantum contract; retaining the required construction rule avoids rediscovery
+.. image:: checkpoints/10-task-adaptation-harness/harness-progress.png
+   :alt: Constructor acquisition improves new-input success in two stages; three Doom controllers improve with experience, with the fixed-binding control shown
    :width: 100%
 
-What the experiment shows
---------------------------
+What it demonstrates
+----------------------
 
-The engine synthesizes two small expressions from source interactions and
-algebraic requirements, certifies their applicability and seals the library.
-The expressions first construct operators for a known two-party magic-square
-protocol. One then supplies source operators for a different known three-party
-Mermin-GHZ protocol: **36 retained-rule invocations, zero rediscoveries and
-480,000/480,000 simulated sampled wins** across twelve source programs.
-Exact probabilities and independent circuit replay accompany the samples.
+The constructor runtime acquires a response interface, saves its state, resumes
+in another process and acquires a higher program that uses the interface.
+Retained snapshots score **0/60 -> 32/60 -> 60/60** on a new input panel.
 
-Removing the required rule causes twelve rediscoveries; removing an unused rule
-causes none. An empty-start continual learner discovers once and catches up.
-All five variants reach the same task quality. The result identifies reusable
-construction knowledge and the rediscovery work it avoids; the controls and
-upfront acquisition cost remain part of the result.
+In pixels-only Doom Basic, three controller initializations improve from
+**108/300 to 276/300** successes on 100 shared test episodes per initialization.
+The fixed-binding interface control reaches **269/300**. All three joint-arm
+controllers meet the declared reliability and improvement criteria. Source
+coefficients remain unchanged; task interfaces and executable arrangements learn.
 
-The acquired expressions are known algebraic projectors, synthesized within a
-declared small language. Task specifications, protocol topology and generic
-spectral primitives are supplied. Source coefficients stay fixed. Compilation
-is classical and quantum execution is ideal software simulation. The measured
-generalization is across executable constructions, source bindings and local
-dimension. Broader language performance, sustained compounding and physical
-quantum/resource benefits are further research questions.
+Save/resume is tested exactly for both learner types. Rejected candidates preserve
+deployment, and all final game episodes replay. Calibration, rejected proposals,
+development checks and evaluation are charged. Full curves include plateaus and
+fresh-score regressions; continued improvement is measured rather than assumed.
 
-Reproduce the checkpoint
--------------------------
+Run it
+--------
 
 From the repository root::
 
     python3 -m venv .venv
-    .venv/bin/python -m pip install -r checkpoints/09-reusable-construction/requirements.txt
-    .venv/bin/python checkpoints/09-reusable-construction/code/verify.py
-    .venv/bin/python checkpoints/09-reusable-construction/code/reproduce.py --out /tmp/shaping-gap-09-fresh
+    .venv/bin/python -m pip install -e checkpoints/10-task-adaptation-harness
+    .venv/bin/shaping-harness run --task operators --out my-runtime --stop-after 1
+    .venv/bin/shaping-harness resume --run my-runtime
+    .venv/bin/shaping-harness evaluate --run my-runtime
 
-The complete numerical experiment needs NumPy and the included compact source
-banks. It uses no hosted model service, full-model download or quantum hardware.
-The `checkpoint guide <checkpoints/09-reusable-construction/README.md>`_ explains
-the learned objects, supplied building blocks, all controls and full evidence.
-The `cost ledger <checkpoints/09-reusable-construction/cost-ledger.json>`_ records
-acquisition, storage, rediscovery and measured execution, with preparation and
-memory gaps explicit.
+For further experience while preserving the preceding session::
 
-How the work connects
------------------------
+    .venv/bin/shaping-harness-continue --from my-runtime --out next-runtime --additional-updates 20
 
-Earlier checkpoints develop effect interfaces, compatible execution updates,
-component learning and missing-capability construction. Checkpoint 08 acquires
-reliable control from task feedback without a successful reference controller.
-Checkpoint 09 asks what can transfer beyond an acquired task program: a reusable,
-certified way to construct an operation over new source computation.
+The `guide <checkpoints/10-task-adaptation-harness/README.md>`_ covers custom task
+adapters, pluggable learners, optional Doom execution, state budgets and full
+reproduction. The `evidence archive <checkpoints/10-task-adaptation-harness/data/evidence.zip>`_
+contains all recorded runs. Included methods reuse established reinforcement
+learning and numerical construction tools; this checkpoint makes their task
+adaptation lifecycle executable and inspectable.
 
-The broader research direction is capability development through software
-construction over computation already available. Next questions include richer
-constructors, repeated compatible acquisition and cumulative lifecycle benefit
-against learners that also retain discoveries.
+Research direction
+--------------------
+
+The work develops capability through acquired organization of existing
+computation. Checkpoint 09 demonstrated reusable constructor transfer.
+Checkpoint 10 brings acquisition, retention and reuse into a task runtime that
+can continue from experience. Longer streams can now measure cumulative gain,
+maintenance, regression and acquisition cost with the same harness.
 
 **Published foundation:**
 `Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components <https://arxiv.org/abs/2611.20573>`_
-by Nathaniel Oh. Checkpoint 09 is a separate repository paper; historical papers,
-code and results remain at their original paths.
+by Nathaniel Oh. Earlier papers, code and evidence retain their original paths.
 
 Research checkpoints
 --------------------
 
-Each checkpoint is an advancement with its own paper, code, protocols, evidence
-and publication commit. Earlier papers and evidence retain their original paths.
+Each checkpoint preserves its code, protocols, evidence and associated paper
+or software artifact in a publication commit. Earlier papers and evidence retain their original paths.
 Follow the `commit history <https://github.com/calysteon/shaping-gap-benchmark/commits/main/>`_
 and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 
@@ -100,7 +91,13 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Advance
      - Paper and evidence
      - Publication record
-   * - **09 · Latest**
+   * - **10 · Latest**
+     - Deployable task adaptation: acquire changes from experience, retain
+       validated execution, save/resume and continue across sessions.
+     - `Harness and API <checkpoints/10-task-adaptation-harness/README.md>`_
+       · `Results and costs <checkpoints/10-task-adaptation-harness/RESULTS.md>`_
+     - November 27, 2026 · `Checkpoint commits <https://github.com/calysteon/shaping-gap-benchmark/commits/main/checkpoints/10-task-adaptation-harness>`_
+   * - **09 · Constructor transfer**
      - Certified construction programs transfer across source bindings, port
        dimensions and supplied quantum task topologies; attributable reuse.
      - `Paper IX <checkpoints/09-reusable-construction/paper/shaping-gap-benchmark-ix.pdf>`_
@@ -158,9 +155,9 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 Authors and citation
 --------------------
 
-Checkpoint 09: Nathaniel Oh. Earlier checkpoint papers retain their original
-author lists. Cite the paper associated with the checkpoint used; Checkpoint 09
-has its own `citation file <checkpoints/09-reusable-construction/CITATION.cff>`_.
+Checkpoint 10: Nathaniel Oh. Earlier checkpoint papers retain their original
+author lists. Cite the paper associated with the checkpoint used; Checkpoint 10
+has its own `citation file <checkpoints/10-task-adaptation-harness/CITATION.cff>`_.
 The published Dynamic Shaping paper is `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_.
 `CITATION.cff <CITATION.cff>`_ retains that paper's preferred citation.
 Model provenance and licensing are in

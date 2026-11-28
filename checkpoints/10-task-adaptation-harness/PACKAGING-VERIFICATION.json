@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "wheel": "shaping_gap_harness-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "6008a1d8b756fe8f1efc817679ccc4b5e9a7443f33f3b5561b5b3cb9bbd884a7",
+  "tested_from_unrelated_working_directory": true,
+  "source_workspace_not_on_import_path": true,
+  "packaged_constructor_acquisition_curve": [
+    0,
+    26,
+    60
+  ],
+  "packaged_terminal_and_replay_passed": true,
+  "included_numeric_source_banks": 7,
+  "private_notes_and_run_logs_excluded_from_wheel": true,
+  "continuation_entrypoint_present": true,
+  "source_created_states_resume_from_wheel": true,
+  "portable_resume_learners": [
+    "FrozenComponentLearner",
+    "InterferenceLearner"
+  ]
+}

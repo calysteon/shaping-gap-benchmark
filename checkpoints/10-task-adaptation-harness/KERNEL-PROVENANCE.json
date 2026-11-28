@@ -1,0 +1,11 @@
+{
+  "origin": "Public Checkpoint 08 task learner, public component bank and established PPO optimizer",
+  "public_source": "https://github.com/calysteon/shaping-gap-benchmark/tree/dfc2858e5f44bbb9531c431b854a6df782563cab/checkpoints/08-contract-driven-capability-construction/code",
+  "source_files_sha256": {
+    "substrate.py": "8989ebb7e61dd3697cae8f83234fc26c0459419297745a40d33bac2f8c68083c",
+    "effects.py": "45f4c4723c50bebd6ea34df90e6b6314412ad0d244f74301a32e74769deb9f35",
+    "construct.py": "789b3e1bf68d39ca5fb9b7819823f168d0571ccfd14864f512452fa162c3093d",
+    "assets/bank.npz": "7a1bf55c8c63001cbe41b650c49a0d4672f39ccb6a248468bc241647509ebadd"
+  },
+  "changes": "Extract task-independent definitions; add task/learner lifecycle, gates, bounded state, persistence and cost accounting. Do not claim that the established optimizer or fragment kernel is new."
+}

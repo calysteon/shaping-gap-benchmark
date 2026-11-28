@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "09-reusable-construction",
+  "latest": "10-task-adaptation-harness",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -230,6 +230,33 @@
         "Classical compiler and ideal quantum simulation; no physical quantum or speedup claim.",
         "Upfront acquisition and empty-start learner reported; sustained compounding and net lifecycle superiority remain future questions."
       ]
+    },
+    {
+      "number": 10,
+      "id": "10-task-adaptation-harness",
+      "date": "2026-11-27",
+      "title": "Shaping Gap Benchmark X: Task Adaptation Harness",
+      "authors": [
+        "Nathaniel Oh"
+      ],
+      "predecessor": "09-reusable-construction",
+      "artifact_type": "software harness with reproducible validation",
+      "guide": "checkpoints/10-task-adaptation-harness/README.md",
+      "results": "checkpoints/10-task-adaptation-harness/RESULTS.md",
+      "status": "published-in-repository",
+      "observed_advances": [
+        "Task adapters and pluggable acquisition learners share bounded experience, regression gates, persisted deployment and continuation.",
+        "Constructor task new panel: 0/60 to32/60 to60/60; interface acquisition feeds higher construction after process resume.",
+        "Doom Basic joint:108/300 to276/300; fixed-binding interface control269/300; all initializations improve and meet reliability.",
+        "600 final game episodes and180 operator final-job records replay; exact update-boundary resume for both learners."
+      ],
+      "research_scope": [
+        "Supplied task/learner families; no arbitrary-task or monotonic-fresh-performance guarantee.",
+        "PPO, projection mathematics, source fragments and numeric optimizers are explicit inherited building blocks.",
+        "Model-source coefficients remain frozen; interfaces and executable arrangements are acquired.",
+        "No measured energy/commercial savings or general language improvement."
+      ],
+      "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/10-task-adaptation-harness/checkpoint.json"
     }
   ]
 }

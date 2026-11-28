@@ -1,0 +1,73 @@
+{
+  "id": "TASK-ADAPTATION-HARNESS-001",
+  "date": "2026-11-27",
+  "status": "saved-before-first-adaptation-run",
+  "question": "Can a deployable task/learner harness continually acquire and retain executable changes from task experience, resume its learning state, and improve fresh task performance under an explicit resource and regression contract?",
+  "primary_demonstration": "ViZDoom Basic pixels-only task, using the published frozen-fragment/interface learner and response/partial-guided rebinding from Checkpoint 08 as a pluggable learner. Its established methods are identified explicitly.",
+  "architecture": [
+    "TaskAdapter: specification, seeded reset, observations, step(action), rewards and terminal success feedback",
+    "Learner: action selection, experience update, construction proposals, immutable source signature, bounded state and persistence",
+    "Harness: bounded experience collection, candidate evaluation, protection gate, retained deployment policy, event/cost log and resume",
+    "Separate terminal evaluator: opens frozen snapshots only after adaptation is sealed"
+  ],
+  "task_scope": "A task requires an adapter and a compatible acquisition learner; no arbitrary-task or monotonic fresh-performance guarantee. Included numeric/discrete-action adapters demonstrate the contract.",
+  "config": {
+    "controller_seeds": [
+      111,
+      112,
+      113
+    ],
+    "arms": [
+      "joint",
+      "interface"
+    ],
+    "updates": 160,
+    "target_batch_steps": 1024,
+    "checkpoint_every": 20,
+    "proposal_every": 40,
+    "learning_rate": 0.003,
+    "calibration_steps": 1024,
+    "active_component_cap": 4,
+    "calibration_seed_start": 7100000,
+    "work_seed_start": 7200000,
+    "selection_seeds": [
+      7300000,
+      7300019
+    ],
+    "protection_seeds": [
+      7400000,
+      7400019
+    ],
+    "terminal_seeds": [
+      7900000,
+      7900099
+    ],
+    "allowed_protection_success_count_drop": 1
+  },
+  "retention": "Candidate must strictly improve selection (success count, return tiebreak), satisfy the best-observed protection success floor minus one episode, preserve frozen source/fixed arrays and obey active-state limits. Rejected candidate deployment leaves incumbent unchanged; the exploratory work actor continues learning. Selection/protection episodes are development work, not untouched tests.",
+  "evaluation": "After every run's adaptation seal, evaluate initial and all retained snapshots on the same 100 terminal seeds in a separate command. No terminal metric enters updates, proposals, retention or stopping. Report each initialization, all arms, failed gates and regressions.",
+  "primary_outcomes": [
+    "Usable task adapter and learner APIs with CLI run/resume/evaluate/play commands",
+    "Fresh success versus task experience and total charged work",
+    "All three joint-arm final controllers reach 80/100 and improve by at least 30 successes over their initial policy; report misses",
+    "Source/fixed hashes unchanged; four active components retained",
+    "State persistence and deterministic update-boundary resume",
+    "Independent rollout replay and terminal-isolation checks"
+  ],
+  "accounting": "Include calibration, exploratory work, PPO/interface updates, construction profiling, rejected proposal episodes, selection/protection, save/resume state, terminal evaluation and independent replay. Retained/training array bytes are distinct from full process memory and archived logs. Inherited source extraction/model preparation remain separately disclosed.",
+  "constructor_harness_demonstration": {
+    "task": "operators",
+    "learner": "InterferenceLearner",
+    "updates": 4,
+    "experience_jobs_per_update": 12,
+    "calibration_jobs": 16,
+    "selection_jobs": 12,
+    "protection_jobs": 12,
+    "untouched_terminal_jobs": 60,
+    "acquisition_transactions_per_update": 1,
+    "retained_experience_cap": 32,
+    "expected_mechanism": "Acquire scalar interface from suitable observed problems, then consolidate a higher multimode program on a later experience block. All changes must pass the same development retention gate."
+  },
+  "implementation_scope": "Two pluggable learners: inherited frozen-fragment PPO/construction for episodic control, and the acquired response-interface/construction method for operator jobs. The generic harness manages their lifecycle; supplied learning procedures remain explicit.",
+  "source_protocol_sha256": "9a20f46859060f03f542b9a63ab33a0258cb0232d0d0400c5133127631490a1b"
+}

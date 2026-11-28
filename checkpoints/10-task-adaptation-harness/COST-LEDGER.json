@@ -1,0 +1,488 @@
+{
+  "doom_records": [
+    {
+      "arm": "joint",
+      "seed": 111,
+      "initial_successes": 45,
+      "final_successes": 87,
+      "delta": 42,
+      "primary_quality_met": true,
+      "retained_updates": 4,
+      "attempted_rebindings": 12,
+      "accepted_rebindings": 4,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 24,
+          "wall_seconds": 0.3650072501040995
+        },
+        "work": {
+          "steps": 169205,
+          "ticks": 676820,
+          "episodes": 4809,
+          "wall_seconds": 65.93933899560943
+        },
+        "selection": {
+          "steps": 5926,
+          "ticks": 23704,
+          "episodes": 180,
+          "wall_seconds": 1.6882848739624023
+        },
+        "protection": {
+          "steps": 4210,
+          "ticks": 16840,
+          "episodes": 120,
+          "wall_seconds": 1.2855258327908814
+        },
+        "proposal": {
+          "steps": 8760,
+          "ticks": 35040,
+          "episodes": 240,
+          "wall_seconds": 2.5426653753966093
+        },
+        "learning_wall_seconds": 2.494898253120482,
+        "profiling_wall_seconds": 0.05026854062452912,
+        "session_wall_seconds": 76.62012733332813
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4856356,
+        "native_partial_entries": 36935568
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 28921,
+        "ticks": 115684,
+        "wall_seconds": 8.116368876304477
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 4,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    },
+    {
+      "arm": "interface",
+      "seed": 111,
+      "initial_successes": 45,
+      "final_successes": 82,
+      "delta": 37,
+      "primary_quality_met": true,
+      "retained_updates": 4,
+      "attempted_rebindings": 0,
+      "accepted_rebindings": 0,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 24,
+          "wall_seconds": 0.3622621251270175
+        },
+        "work": {
+          "steps": 168875,
+          "ticks": 675500,
+          "episodes": 5384,
+          "wall_seconds": 66.01223107706755
+        },
+        "selection": {
+          "steps": 5246,
+          "ticks": 20984,
+          "episodes": 180,
+          "wall_seconds": 1.4959759595803916
+        },
+        "protection": {
+          "steps": 3264,
+          "ticks": 13056,
+          "episodes": 100,
+          "wall_seconds": 1.0196936670690775
+        },
+        "proposal": {
+          "steps": 0,
+          "ticks": 0,
+          "episodes": 0,
+          "wall_seconds": 0.0
+        },
+        "learning_wall_seconds": 2.4930865452624857,
+        "profiling_wall_seconds": 0.0,
+        "session_wall_seconds": 72.38892208272591
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4762564,
+        "native_partial_entries": 36477216
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 27312,
+        "ticks": 109248,
+        "wall_seconds": 7.636398748029023
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 4,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    },
+    {
+      "arm": "joint",
+      "seed": 112,
+      "initial_successes": 31,
+      "final_successes": 89,
+      "delta": 58,
+      "primary_quality_met": true,
+      "retained_updates": 3,
+      "attempted_rebindings": 12,
+      "accepted_rebindings": 0,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 20,
+          "wall_seconds": 0.37200666684657335
+        },
+        "work": {
+          "steps": 167339,
+          "ticks": 669356,
+          "episodes": 8853,
+          "wall_seconds": 65.45678400853649
+        },
+        "selection": {
+          "steps": 4040,
+          "ticks": 16160,
+          "episodes": 180,
+          "wall_seconds": 1.1598466238938272
+        },
+        "protection": {
+          "steps": 2272,
+          "ticks": 9088,
+          "episodes": 80,
+          "wall_seconds": 0.6543071656487882
+        },
+        "proposal": {
+          "steps": 7076,
+          "ticks": 28304,
+          "episodes": 240,
+          "wall_seconds": 2.1138601233251393
+        },
+        "learning_wall_seconds": 2.4280005428008735,
+        "profiling_wall_seconds": 0.048858500085771084,
+        "session_wall_seconds": 74.28194783395156
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4782076,
+        "native_partial_entries": 36532512
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 24319,
+        "ticks": 97276,
+        "wall_seconds": 7.153039541095495
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 3,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    },
+    {
+      "arm": "interface",
+      "seed": 112,
+      "initial_successes": 31,
+      "final_successes": 89,
+      "delta": 58,
+      "primary_quality_met": true,
+      "retained_updates": 3,
+      "attempted_rebindings": 0,
+      "accepted_rebindings": 0,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 20,
+          "wall_seconds": 0.34524525003507733
+        },
+        "work": {
+          "steps": 167339,
+          "ticks": 669356,
+          "episodes": 8853,
+          "wall_seconds": 65.6294484124519
+        },
+        "selection": {
+          "steps": 4040,
+          "ticks": 16160,
+          "episodes": 180,
+          "wall_seconds": 1.1749646225944161
+        },
+        "protection": {
+          "steps": 2272,
+          "ticks": 9088,
+          "episodes": 80,
+          "wall_seconds": 0.6402129577472806
+        },
+        "proposal": {
+          "steps": 0,
+          "ticks": 0,
+          "episodes": 0,
+          "wall_seconds": 0.0
+        },
+        "learning_wall_seconds": 2.438249713741243,
+        "profiling_wall_seconds": 0.0,
+        "session_wall_seconds": 71.2247445830144
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4710764,
+        "native_partial_entries": 36145440
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 24319,
+        "ticks": 97276,
+        "wall_seconds": 7.038063375279307
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 3,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    },
+    {
+      "arm": "joint",
+      "seed": 113,
+      "initial_successes": 32,
+      "final_successes": 100,
+      "delta": 68,
+      "primary_quality_met": true,
+      "retained_updates": 4,
+      "attempted_rebindings": 12,
+      "accepted_rebindings": 1,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 21,
+          "wall_seconds": 0.358943291939795
+        },
+        "work": {
+          "steps": 166044,
+          "ticks": 664176,
+          "episodes": 13690,
+          "wall_seconds": 68.41306324815378
+        },
+        "selection": {
+          "steps": 2599,
+          "ticks": 10396,
+          "episodes": 180,
+          "wall_seconds": 0.7911576218903065
+        },
+        "protection": {
+          "steps": 2014,
+          "ticks": 8056,
+          "episodes": 100,
+          "wall_seconds": 0.5825219168327749
+        },
+        "proposal": {
+          "steps": 4326,
+          "ticks": 17304,
+          "episodes": 240,
+          "wall_seconds": 1.2659192490391433
+        },
+        "learning_wall_seconds": 2.4358683270402253,
+        "profiling_wall_seconds": 0.04813104076310992,
+        "session_wall_seconds": 76.02227691700682
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4728020,
+        "native_partial_entries": 36252792
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 13243,
+        "ticks": 52972,
+        "wall_seconds": 3.876362710259855
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 4,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    },
+    {
+      "arm": "interface",
+      "seed": 113,
+      "initial_successes": 32,
+      "final_successes": 98,
+      "delta": 66,
+      "primary_quality_met": true,
+      "retained_updates": 5,
+      "attempted_rebindings": 0,
+      "accepted_rebindings": 0,
+      "costs": {
+        "calibration": {
+          "steps": 1024,
+          "ticks": 4096,
+          "episodes": 21,
+          "wall_seconds": 0.3447388750500977
+        },
+        "work": {
+          "steps": 165920,
+          "ticks": 663680,
+          "episodes": 13670,
+          "wall_seconds": 68.46897412883118
+        },
+        "selection": {
+          "steps": 2711,
+          "ticks": 10844,
+          "episodes": 180,
+          "wall_seconds": 0.8221217906102538
+        },
+        "protection": {
+          "steps": 2071,
+          "ticks": 8284,
+          "episodes": 120,
+          "wall_seconds": 0.6456025410443544
+        },
+        "proposal": {
+          "steps": 0,
+          "ticks": 0,
+          "episodes": 0,
+          "wall_seconds": 0.0
+        },
+        "learning_wall_seconds": 2.432962412945926,
+        "profiling_wall_seconds": 0.0,
+        "session_wall_seconds": 73.86677750013769
+      },
+      "state_bytes": {
+        "source_array_bytes": 5336,
+        "fixed_array_bytes": 50952,
+        "acquired_array_bytes": 952,
+        "optimizer_array_bytes": 1840,
+        "active_components": 4
+      },
+      "learner_counters": {
+        "native_responses": 4664912,
+        "native_partial_entries": 35838936
+      },
+      "terminal_work": {
+        "episodes": 900,
+        "steps": 14320,
+        "ticks": 57280,
+        "wall_seconds": 4.522984791081399
+      },
+      "verification": {
+        "passed": true,
+        "immutable_snapshots": 9,
+        "retention_gates_checked": 8,
+        "accepted_gates": 5,
+        "rejected_gates_preserve_deployment": true,
+        "terminal_replay_episodes": 100,
+        "maximum_replayed_action_error": 0.0,
+        "source_and_fixed_arrays_unchanged": true
+      }
+    }
+  ],
+  "doom_total_experiment_wall_seconds": 251.53455062489957,
+  "constructor_costs": {
+    "calibration": {
+      "steps": 16,
+      "ticks": 768,
+      "episodes": 16,
+      "wall_seconds": 0.04437908437103033
+    },
+    "work": {
+      "steps": 48,
+      "ticks": 2304,
+      "episodes": 48,
+      "wall_seconds": 0.08857541577890515
+    },
+    "selection": {
+      "steps": 60,
+      "ticks": 2880,
+      "episodes": 60,
+      "wall_seconds": 0.11341954302042723
+    },
+    "protection": {
+      "steps": 36,
+      "ticks": 1728,
+      "episodes": 36,
+      "wall_seconds": 0.07448470778763294
+    },
+    "proposal": {
+      "steps": 0,
+      "ticks": 0,
+      "episodes": 0,
+      "wall_seconds": 0.0
+    },
+    "learning_wall_seconds": 0.007200415711849928,
+    "profiling_wall_seconds": 1.2416858226060867e-05,
+    "session_wall_seconds": 0.259639416821301
+  },
+  "constructor_counters": {
+    "coefficient_fits": 61,
+    "interface_calls": 272,
+    "projector_calls": 1518,
+    "residual_evaluations": 428,
+    "small_resolvent_solves": 180
+  },
+  "constructor_calibration_extra_source_preparation": 48,
+  "constructor_source_gate_evaluations_through_submitted_calibration_work_and_gates": 7680,
+  "scope": "Per-phase counters plus correction above; source extraction/model loading, full process/game engine RSS and energy are not newly measured. Terminal/replay work separate; histories are archival."
+}
