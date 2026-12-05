@@ -268,7 +268,7 @@
       "artifact_type": "primitive schedule discovery, verification and deployment",
       "guide": "checkpoints/11-prime-folds/README.md",
       "results": "checkpoints/11-prime-folds/RESULTS.md",
-      "status": "draft-in-repository",
+      "status": "published-in-repository",
       "observed_advances": [
         "31,042 primitive cycles through period 18 and an Euler-product check.",
         "106 sealed schedules, three exact on a disjoint terminal panel.",
@@ -276,8 +276,9 @@
       ],
       "research_scope": [
         "Three 24-bit numerical routines and declared path-outage windows.",
-        "A frozen circuit supplied separately; model-wide compression and general coding tasks are unmeasured."
-      ]
+        "A compact frozen research circuit; model-wide compression and general coding tasks are unmeasured."
+      ],
+      "publication_revision": "The commit changing checkpoints/11-prime-folds/checkpoint.json to published-in-repository."
     }
   ]
 }

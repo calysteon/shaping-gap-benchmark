@@ -1,7 +1,9 @@
 {
   "source_checkpoint": "Amazon-FMR/Ergo MXFP4",
   "study": "Guarded folding-generator run",
-  "local_circuit_path": "runs/ergo-folding-generator-final.1WnCOY/deployments/seed-83-pool-1024-random.npz",
+  "circuit_export": "../assets/ergo-fold-study.npz",
+  "upstream_source": "https://huggingface.co/Amazon-FMR/Ergo",
+  "upstream_license": "../assets/AMAZON-ERGO-LICENSE.md",
   "sha256": "a75cd4d16d42655a490c9edb03c4e0ffa773411a93cc25a7f087d3a66336fd13",
   "archive_bytes": 28882,
   "numerical_array_bytes": 15528,
@@ -94,5 +96,5 @@
       ]
     ]
   ],
-  "circuit_export_included": false
+  "circuit_export_included": true
 }

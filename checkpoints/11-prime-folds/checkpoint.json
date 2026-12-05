@@ -6,7 +6,7 @@
   "authors": ["Nathaniel Oh"],
   "predecessor": "10-task-adaptation-harness",
   "artifact_type": "primitive schedule discovery, verification and deployment",
-  "status": "draft-in-repository",
+  "status": "published-in-repository",
   "guide": "README.md",
   "results": "RESULTS.md",
   "protocol": "data/PLAN.json",
@@ -17,6 +17,7 @@
   ],
   "research_scope": [
     "Three 24-bit numerical routines and declared path-outage windows.",
-    "A frozen circuit supplied separately; no whole-model compression or general coding result."
-  ]
+    "A compact frozen research circuit; model-wide compression and general coding tasks are unmeasured."
+  ],
+  "publication_revision": "The commit changing this checkpoint's status to published-in-repository."
 }

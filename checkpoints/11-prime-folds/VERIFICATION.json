@@ -1,6 +1,6 @@
 {
   "checkpoint": "11-prime-folds",
-  "status": "local-draft-verified",
+  "status": "release-artifact-verified",
   "environment": {
     "platform": "Apple Silicon Mac Studio",
     "python": "3.12.13",
@@ -26,6 +26,7 @@
     "promoted_stream_replayed": 100000,
     "promoted_exact_replies": 100000,
     "both_load_audits_match_all_recorded_fields_except_timing": true,
-    "original_model_loaded_by_deployment": false
+    "original_model_loaded_by_deployment": false,
+    "bundled_circuit_matches_sealed_input": true
   }
 }

@@ -107,7 +107,7 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Primitive schedule search, phase-aware verification and local deployment.
      - `Guide <checkpoints/11-prime-folds/README.md>`_
        · `Results <checkpoints/11-prime-folds/RESULTS.md>`_
-     - December 5, 2026 · Draft
+     - December 5, 2026 · `Checkpoint commits <https://github.com/calysteon/shaping-gap-benchmark/commits/main/checkpoints/11-prime-folds>`_
    * - **10 · Task adaptation**
      - Deployable task adaptation: acquire changes from experience, retain
        validated execution, save/resume and continue across sessions.
