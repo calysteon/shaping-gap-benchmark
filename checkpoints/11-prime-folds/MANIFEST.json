@@ -1,0 +1,23 @@
+{
+  "scope": "Checkpoint 11 draft code and evidence, excluding this manifest",
+  "files_sha256": {
+    "CITATION.cff": "2f4a639a2d22a5d18ac55ae7ab8a0c757e985a43fdbc0e4a3aef55eec0314bd3",
+    "README.md": "a078bf38d9bb4de18a7e3614dffa29c3590ed938ebef5fee5658adabace53baa",
+    "RESULTS.md": "2a14f44fb1ee7ff2ed83ce6ee8dd3c1625fe1006ed88365275c183bafe50a1c7",
+    "VERIFICATION.json": "4e1bfc76ba791fbfb925a31e0a244b6bd9f53bea50fab853726ccffa5ef505ec",
+    "checkpoint.json": "99608daa38304dbcb2864d2f3d4da9c334a2ac7c9b5581b1012981e372e7dec9",
+    "data/CIRCUIT.json": "66b5fbcf16f99282b85a557867a3f91e3456fd3a2fecb43905f7be4c1b367278",
+    "data/LOAD-PROMOTED.json": "bcb6fd8dbd854647907471a4d0010e30fda45785a5c053ca0d28de69650ceca2",
+    "data/LOAD.json": "82253ba4ed4a70fb2a84c01ecc63a26f2a5e345983fe9bee4d272056131cd664",
+    "data/PLAN.json": "e4e4c2b4bfd4a4d6347a945a3d452cad286dff5bba76a8dc91456371369df092",
+    "data/PROMOTION.json": "fcf3f245037984d174baa4ea330f05e837e449763e791112baa5f94ad43bc208",
+    "data/SEAL.json": "e2f591979d99db7643047589bb0fc165bce4edbad5fbb0561ce455d68e46f8f3",
+    "data/SEARCH.json": "377cad56a4f727a9eb872a86c5df4abc1a21d0088a1c98cc990cd1a540ddb06c",
+    "data/STRUCTURE.json": "6bdb34bf5071a66e3cca0e6b3d425f4b38ad95a3fbe1bc32b066251384530d7a",
+    "data/TERMINAL.json": "2ffaf97822d8e9b2ed6de014f70bd3edb104a31d4f47d082284f57905f8c775c",
+    "load_check.py": "b511647dc9f13e9bb5f7ef9f25de2910c6f686ef4730e018ac3513a04c92650b",
+    "prime_folds.py": "4545ee3a639df789852e27cc3a4c1786840ade1a46d7c325af438de01e690946",
+    "requirements.txt": "8f165e69671ffab496fe2d271ab14b0975e298a96a65753b55179377e1ba4999",
+    "structural_check.py": "0e47c538bc2b7c556c080ac575fd1e4c600670b1e60a5f4962bdaa478a18dbd1"
+  }
+}

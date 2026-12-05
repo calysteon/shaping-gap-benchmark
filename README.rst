@@ -1,6 +1,17 @@
 Shaping Gap Benchmark
 =====================
 
+Checkpoint 11 · Prime Folds
+---------------------------
+
+A prime fold is a primitive execution cycle bound to a frozen circuit, a
+starting phase and a verified task contract. The checkpoint searches cycles
+through period 18, seals the retained schedules before terminal replay and
+serves promoted folds over a local JSON Lines interface.
+
+`Prime Folds guide <checkpoints/11-prime-folds/README.md>`_
+· `Measured results <checkpoints/11-prime-folds/RESULTS.md>`_
+
 Task adaptation over frozen computation
 -----------------------------------------
 
@@ -78,8 +89,9 @@ by Nathaniel Oh. Earlier papers, code and evidence retain their original paths.
 Research checkpoints
 --------------------
 
-Each checkpoint preserves its code, protocols, evidence and associated paper
-or software artifact in a publication commit. Earlier papers and evidence retain their original paths.
+Each published checkpoint preserves its code, protocols, evidence and associated
+paper or software artifact in a publication commit. Earlier papers and evidence
+retain their original paths.
 Follow the `commit history <https://github.com/calysteon/shaping-gap-benchmark/commits/main/>`_
 and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 
@@ -91,7 +103,12 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Advance
      - Paper and evidence
      - Publication record
-   * - **10 · Latest**
+   * - **11 · Prime Folds**
+     - Primitive schedule search, phase-aware verification and local deployment.
+     - `Guide <checkpoints/11-prime-folds/README.md>`_
+       · `Results <checkpoints/11-prime-folds/RESULTS.md>`_
+     - December 5, 2026 · Draft
+   * - **10 · Task adaptation**
      - Deployable task adaptation: acquire changes from experience, retain
        validated execution, save/resume and continue across sessions.
      - `Harness and API <checkpoints/10-task-adaptation-harness/README.md>`_
@@ -155,7 +172,7 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 Authors and citation
 --------------------
 
-Checkpoint 10: Nathaniel Oh. Earlier checkpoint papers retain their original
+Checkpoints 10 and 11: Nathaniel Oh. Earlier checkpoint papers retain their original
 author lists. Cite the paper associated with the checkpoint used; Checkpoint 10
 has its own `citation file <checkpoints/10-task-adaptation-harness/CITATION.cff>`_.
 The published Dynamic Shaping paper is `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_.

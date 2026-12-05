@@ -1,0 +1,211 @@
+{
+  "by_condition": {
+    "add/left_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "add/normal": {
+      "cases": 11112,
+      "mismatches": 0
+    },
+    "add/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "running_xor/left_out": {
+      "cases": 11111,
+      "mismatches": 108
+    },
+    "running_xor/normal": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "running_xor/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/left_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/normal": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    }
+  },
+  "exact_replies": 99892,
+  "first_mismatches": [
+    {
+      "a": 2273604,
+      "b": 8175474,
+      "expected": 3537426,
+      "mode": "left_out",
+      "observed": 3536914,
+      "task": "running_xor"
+    },
+    {
+      "a": 15188345,
+      "b": 5923658,
+      "expected": 9739793,
+      "mode": "left_out",
+      "observed": 7036945,
+      "task": "running_xor"
+    },
+    {
+      "a": 9748324,
+      "b": 4435247,
+      "expected": 5049913,
+      "mode": "left_out",
+      "observed": 5054009,
+      "task": "running_xor"
+    },
+    {
+      "a": 3300638,
+      "b": 9678660,
+      "expected": 6336054,
+      "mode": "left_out",
+      "observed": 10441270,
+      "task": "running_xor"
+    },
+    {
+      "a": 2424,
+      "b": 9918300,
+      "expected": 7522844,
+      "mode": "left_out",
+      "observed": 7522332,
+      "task": "running_xor"
+    },
+    {
+      "a": 262949,
+      "b": 15724898,
+      "expected": 10923581,
+      "mode": "left_out",
+      "observed": 5856829,
+      "task": "running_xor"
+    },
+    {
+      "a": 13103558,
+      "b": 7889112,
+      "expected": 6983434,
+      "mode": "left_out",
+      "observed": 6987530,
+      "task": "running_xor"
+    },
+    {
+      "a": 5059963,
+      "b": 3695438,
+      "expected": 13840915,
+      "mode": "left_out",
+      "observed": 13840403,
+      "task": "running_xor"
+    },
+    {
+      "a": 2935149,
+      "b": 6358902,
+      "expected": 12892681,
+      "mode": "left_out",
+      "observed": 12892169,
+      "task": "running_xor"
+    },
+    {
+      "a": 5358959,
+      "b": 1051467,
+      "expected": 12630556,
+      "mode": "left_out",
+      "observed": 4151324,
+      "task": "running_xor"
+    },
+    {
+      "a": 12921180,
+      "b": 8141607,
+      "expected": 9899561,
+      "mode": "left_out",
+      "observed": 6878761,
+      "task": "running_xor"
+    },
+    {
+      "a": 399663,
+      "b": 5988143,
+      "expected": 3457536,
+      "mode": "left_out",
+      "observed": 3457024,
+      "task": "running_xor"
+    },
+    {
+      "a": 97555,
+      "b": 3111696,
+      "expected": 1704449,
+      "mode": "left_out",
+      "observed": 1703937,
+      "task": "running_xor"
+    },
+    {
+      "a": 14750051,
+      "b": 13992173,
+      "expected": 1281914,
+      "mode": "left_out",
+      "observed": 1286010,
+      "task": "running_xor"
+    },
+    {
+      "a": 7278737,
+      "b": 1081590,
+      "expected": 2789341,
+      "mode": "left_out",
+      "observed": 2793437,
+      "task": "running_xor"
+    },
+    {
+      "a": 11115888,
+      "b": 16183096,
+      "expected": 3485240,
+      "mode": "left_out",
+      "observed": 13292088,
+      "task": "running_xor"
+    },
+    {
+      "a": 9551175,
+      "b": 13926239,
+      "expected": 3980808,
+      "mode": "left_out",
+      "observed": 12795912,
+      "task": "running_xor"
+    },
+    {
+      "a": 5050566,
+      "b": 14811589,
+      "expected": 6622977,
+      "mode": "left_out",
+      "observed": 6627073,
+      "task": "running_xor"
+    },
+    {
+      "a": 6367588,
+      "b": 3926836,
+      "expected": 13221424,
+      "mode": "left_out",
+      "observed": 3556912,
+      "task": "running_xor"
+    },
+    {
+      "a": 450823,
+      "b": 8507245,
+      "expected": 8198694,
+      "mode": "left_out",
+      "observed": 8198182,
+      "task": "running_xor"
+    }
+  ],
+  "fold_ids": [
+    "a8398c93dc48d7de4c0f72d270e02d46f48f3e901bc24faf08fd3d197a9fa744"
+  ],
+  "mismatches": 108,
+  "requested": 100000,
+  "seconds_including_startup_and_certificate_replay": 5.002928207999503,
+  "seed": 11440461,
+  "verified_replies": 100000
+}

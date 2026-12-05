@@ -1,0 +1,177 @@
+{
+  "circuit_bytes": 15528,
+  "circuit_sha256": "a75cd4d16d42655a490c9edb03c4e0ffa773411a93cc25a7f087d3a66336fd13",
+  "euler_product_coefficients": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "finalist_phases": 1298,
+  "primitive_cycles": 31042,
+  "protection_sequence_replays": 560736,
+  "screen_sequence_replays": 1489920,
+  "screened_phases": 62080,
+  "search_by_period": [
+    {
+      "passing_cycles": 0,
+      "passing_phases": 0,
+      "period": 1,
+      "primitive_cycles": 2,
+      "shortlisted_cycles": 0,
+      "tested_finalist_phases": 0
+    },
+    {
+      "passing_cycles": 0,
+      "passing_phases": 0,
+      "period": 2,
+      "primitive_cycles": 1,
+      "shortlisted_cycles": 1,
+      "tested_finalist_phases": 2
+    },
+    {
+      "passing_cycles": 1,
+      "passing_phases": 3,
+      "period": 3,
+      "primitive_cycles": 2,
+      "shortlisted_cycles": 2,
+      "tested_finalist_phases": 6
+    },
+    {
+      "passing_cycles": 2,
+      "passing_phases": 4,
+      "period": 4,
+      "primitive_cycles": 3,
+      "shortlisted_cycles": 3,
+      "tested_finalist_phases": 12
+    },
+    {
+      "passing_cycles": 5,
+      "passing_phases": 8,
+      "period": 5,
+      "primitive_cycles": 6,
+      "shortlisted_cycles": 6,
+      "tested_finalist_phases": 30
+    },
+    {
+      "passing_cycles": 4,
+      "passing_phases": 11,
+      "period": 6,
+      "primitive_cycles": 9,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 48
+    },
+    {
+      "passing_cycles": 7,
+      "passing_phases": 24,
+      "period": 7,
+      "primitive_cycles": 18,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 56
+    },
+    {
+      "passing_cycles": 7,
+      "passing_phases": 25,
+      "period": 8,
+      "primitive_cycles": 30,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 64
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 27,
+      "period": 9,
+      "primitive_cycles": 56,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 72
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 39,
+      "period": 10,
+      "primitive_cycles": 99,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 80
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 49,
+      "period": 11,
+      "primitive_cycles": 186,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 88
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 50,
+      "period": 12,
+      "primitive_cycles": 335,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 96
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 62,
+      "period": 13,
+      "primitive_cycles": 630,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 104
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 71,
+      "period": 14,
+      "primitive_cycles": 1161,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 112
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 75,
+      "period": 15,
+      "primitive_cycles": 2182,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 120
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 83,
+      "period": 16,
+      "primitive_cycles": 4080,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 128
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 91,
+      "period": 17,
+      "primitive_cycles": 7710,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 136
+    },
+    {
+      "passing_cycles": 8,
+      "passing_phases": 92,
+      "period": 18,
+      "primitive_cycles": 14532,
+      "shortlisted_cycles": 8,
+      "tested_finalist_phases": 144
+    }
+  ],
+  "seconds": 13.069403333000082
+}

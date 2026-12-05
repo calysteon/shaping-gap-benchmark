@@ -1,3 +1,11 @@
+Checkpoint 11 - December 5, 2026
+===============================
+
+Add the Prime Folds checkpoint draft. Enumerate primitive schedules through
+period 18, verify declared starting phases, seal before terminal evaluation,
+and replay and serve local schedules. Record the first streaming load failure
+and a larger promotion gate for each task and fault condition.
+
 Checkpoint 10 - November 27, 2026
 ================================
 

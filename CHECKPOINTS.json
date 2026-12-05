@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "10-task-adaptation-harness",
+  "latest": "11-prime-folds",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -257,6 +257,27 @@
         "No measured energy/commercial savings or general language improvement."
       ],
       "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/10-task-adaptation-harness/checkpoint.json"
+    },
+    {
+      "number": 11,
+      "id": "11-prime-folds",
+      "date": "2026-12-05",
+      "title": "Shaping Gap Benchmark XI: Prime Folds",
+      "authors": ["Nathaniel Oh"],
+      "predecessor": "10-task-adaptation-harness",
+      "artifact_type": "primitive schedule discovery, verification and deployment",
+      "guide": "checkpoints/11-prime-folds/README.md",
+      "results": "checkpoints/11-prime-folds/RESULTS.md",
+      "status": "draft-in-repository",
+      "observed_advances": [
+        "31,042 primitive cycles through period 18 and an Euler-product check.",
+        "106 sealed schedules, three exact on a disjoint terminal panel.",
+        "Local streaming deployment, a larger promotion panel and replayable evidence of the first load regression."
+      ],
+      "research_scope": [
+        "Three 24-bit numerical routines and declared path-outage windows.",
+        "A frozen circuit supplied separately; model-wide compression and general coding tasks are unmeasured."
+      ]
     }
   ]
 }

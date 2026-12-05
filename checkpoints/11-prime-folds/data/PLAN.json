@@ -1,0 +1,25 @@
+{
+  "batch": 64,
+  "faults": {
+    "left_out": [
+      8,
+      12,
+      0
+    ],
+    "right_out": [
+      12,
+      16,
+      1
+    ]
+  },
+  "max_period": 18,
+  "protection_cases": 48,
+  "protection_seed": 11240239,
+  "schema": 1,
+  "screen_cases": 8,
+  "screen_seed": 11140121,
+  "shortlist": 8,
+  "terminal_cases": 256,
+  "terminal_seed": 11340353,
+  "width": 24
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this checkpoint for the Prime Folds protocol and experiment."
+title: "Shaping Gap Benchmark XI: Prime Folds"
+type: software
+authors:
+  - family-names: Oh
+    given-names: Nathaniel
+version: 11-draft
+repository-code: "https://github.com/calysteon/shaping-gap-benchmark"

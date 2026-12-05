@@ -1,0 +1,22 @@
+{
+  "number": 11,
+  "id": "11-prime-folds",
+  "date": "2026-12-05",
+  "title": "Shaping Gap Benchmark XI: Prime Folds",
+  "authors": ["Nathaniel Oh"],
+  "predecessor": "10-task-adaptation-harness",
+  "artifact_type": "primitive schedule discovery, verification and deployment",
+  "status": "draft-in-repository",
+  "guide": "README.md",
+  "results": "RESULTS.md",
+  "protocol": "data/PLAN.json",
+  "observed_advances": [
+    "31,042 primitive cycles through period 18 and an Euler-product check.",
+    "106 sealed schedules; three passed the disjoint terminal panel exactly.",
+    "The initial 100,000-request load check exposed 108 errors; a separately promoted policy passed all 100,000 on a fresh stream."
+  ],
+  "research_scope": [
+    "Three 24-bit numerical routines and declared path-outage windows.",
+    "A frozen circuit supplied separately; no whole-model compression or general coding result."
+  ]
+}

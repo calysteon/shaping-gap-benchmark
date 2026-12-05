@@ -1,0 +1,51 @@
+{
+  "by_condition": {
+    "add/left_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "add/normal": {
+      "cases": 11112,
+      "mismatches": 0
+    },
+    "add/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "running_xor/left_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "running_xor/normal": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "running_xor/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/left_out": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/normal": {
+      "cases": 11111,
+      "mismatches": 0
+    },
+    "subtract/right_out": {
+      "cases": 11111,
+      "mismatches": 0
+    }
+  },
+  "exact_replies": 100000,
+  "first_mismatches": [],
+  "fold_ids": [
+    "6464ebba5cff7ed44d377921a6560bd2c9a9f394554adff035e21ce6ceef534e",
+    "a8398c93dc48d7de4c0f72d270e02d46f48f3e901bc24faf08fd3d197a9fa744"
+  ],
+  "mismatches": 0,
+  "requested": 100000,
+  "seconds_including_startup_and_certificate_replay": 6.362791917003051,
+  "seed": 11560677,
+  "verified_replies": 100000
+}

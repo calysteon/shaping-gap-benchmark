@@ -1,0 +1,31 @@
+{
+  "checkpoint": "11-prime-folds",
+  "status": "local-draft-verified",
+  "environment": {
+    "platform": "Apple Silicon Mac Studio",
+    "python": "3.12.13",
+    "numpy": "2.5.5"
+  },
+  "enumeration": {
+    "primitive_cycle_count": 31042,
+    "max_period": 18,
+    "explicit_word_enumeration_matches_through_period": 10,
+    "euler_product_matches_through_period": 18,
+    "fresh_search_regenerates_all_106_retained_schedules_and_phases": true
+  },
+  "replay": {
+    "sealed_schedules_independently_replayed": 106,
+    "terminal_passing_schedules": 3,
+    "matches_MLX_reference_bit_decisions": 165888,
+    "modified_search_record_rejected": true,
+    "resealed_nonprimitive_schedule_rejected": true
+  },
+  "deployment": {
+    "original_stream_replayed": 100000,
+    "original_exact_replies": 99892,
+    "promoted_stream_replayed": 100000,
+    "promoted_exact_replies": 100000,
+    "both_load_audits_match_all_recorded_fields_except_timing": true,
+    "original_model_loaded_by_deployment": false
+  }
+}

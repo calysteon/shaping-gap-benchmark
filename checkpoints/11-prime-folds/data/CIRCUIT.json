@@ -1,0 +1,98 @@
+{
+  "source_checkpoint": "Amazon-FMR/Ergo MXFP4",
+  "study": "Guarded folding-generator run",
+  "local_circuit_path": "runs/ergo-folding-generator-final.1WnCOY/deployments/seed-83-pool-1024-random.npz",
+  "sha256": "a75cd4d16d42655a490c9edb03c4e0ffa773411a93cc25a7f087d3a66336fd13",
+  "archive_bytes": 28882,
+  "numerical_array_bytes": 15528,
+  "generator_results_sha256": "f31321b47177e7dde14ca9d0ea6cd23f122d342d8d324d84e67ea2b6fa293b17",
+  "shared_frozen_fragments": 4,
+  "distinct_frozen_fragments": 12,
+  "source_fragment_ids_by_path": [
+    [
+      [
+        1,
+        11,
+        0
+      ],
+      [
+        31,
+        142,
+        1117
+      ],
+      [
+        1,
+        11,
+        1633
+      ],
+      [
+        27,
+        22,
+        3191
+      ],
+      [
+        15,
+        77,
+        0
+      ],
+      [
+        23,
+        162,
+        1361
+      ],
+      [
+        15,
+        77,
+        1633
+      ],
+      [
+        47,
+        201,
+        2764
+      ]
+    ],
+    [
+      [
+        1,
+        11,
+        0
+      ],
+      [
+        47,
+        90,
+        2143
+      ],
+      [
+        1,
+        11,
+        1633
+      ],
+      [
+        27,
+        22,
+        2764
+      ],
+      [
+        15,
+        77,
+        0
+      ],
+      [
+        51,
+        206,
+        1381
+      ],
+      [
+        15,
+        77,
+        1633
+      ],
+      [
+        23,
+        162,
+        3557
+      ]
+    ]
+  ],
+  "circuit_export_included": false
+}
