@@ -1,0 +1,3268 @@
+{
+  "ninja_version": "1.13.2.git.kitware.jobserver-pipe-1",
+  "source_seal_sha256": "fcf28be417553ac454d2d57587ba2d6644990a0505ac2f0ecb96aedc87f8781b",
+  "library": {
+    "generate": 0,
+    "write": [
+      "and",
+      0,
+      [
+        "or",
+        1,
+        [
+          "not",
+          2
+        ]
+      ]
+    ],
+    "compile": [
+      "or",
+      0,
+      [
+        "and",
+        1,
+        2
+      ]
+    ],
+    "release": [
+      "or",
+      0,
+      [
+        "or",
+        1,
+        2
+      ]
+    ]
+  },
+  "observed_distinct_leaf_vectors_of_24_reachable": 24,
+  "distinct_training_input_rows_by_interface": {
+    "generate": 2,
+    "write": 6,
+    "compile": 8,
+    "release": 8
+  },
+  "trace_lookup_exact_original_balanced_challenge": 16,
+  "original_balanced_challenge_cases": 16,
+  "known_input_scope": {
+    "cases": 24,
+    "new_topologies": [
+      "chain",
+      "balanced",
+      "shared"
+    ],
+    "sealed_rules_exact": 24,
+    "trace_lookup_exact": 24,
+    "ninja_dry_run_jobs_exact": 21
+  },
+  "omitted_state_scope": {
+    "cases": 6,
+    "sealed_rules_exact": 0,
+    "ninja_dry_run_jobs_exact": 6
+  },
+  "cases": [
+    {
+      "case": {
+        "id": "chain-clean",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "ninja: no work to do.\n",
+      "observed_job_log": "ninja: no work to do.\n"
+    },
+    {
+      "case": {
+        "id": "chain-rewrite-recipe",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "chain-clean",
+        "extra_change": "rewrite-recipe"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": true,
+          "c.h": false,
+          "c.o": true,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/5] RAN a.o\n[2/5] RAN b.o\n[3/5] RAN c.o\n[4/5] RAN core\n[5/5] RAN receipt\n",
+      "observed_job_log": "[1/5] RAN a.o\n[2/5] RAN b.o\n[3/5] RAN c.o\n[4/5] RAN core\n[5/5] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-delete-object",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "chain-clean",
+        "extra_change": "delete-object"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-restat",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": false,
+      "dry_run_job_log": "[1/4] RAN b.h\n[2/4] RAN b.o\n[3/4] RAN core\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN b.h\n"
+    },
+    {
+      "case": {
+        "id": "chain-source-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": true
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/2] RAN c.o\n[2/2] RAN receipt\n",
+      "observed_job_log": "[1/2] RAN c.o\n[2/2] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-tracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "interface",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/4] RAN a.h\n[2/4] RAN a.o\n[3/4] RAN core\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN a.h\n[2/4] RAN a.o\n[3/4] RAN core\n[4/4] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-untracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN b.h\n",
+      "observed_job_log": "[1/1] RAN b.h\n"
+    },
+    {
+      "case": {
+        "id": "chain-generator-rewrites",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "revision",
+            "track_header": true,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN c.h\n[2/3] RAN c.o\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN c.h\n[2/3] RAN c.o\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-intermediate-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [
+          "core"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n",
+      "observed_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "chain-release-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "receipt": [
+            "core",
+            "c.o"
+          ]
+        },
+        "receipt_missing": true,
+        "missing_joins": [
+          "receipt"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN receipt\n",
+      "observed_job_log": "[1/1] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-clean",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "ninja: no work to do.\n",
+      "observed_job_log": "ninja: no work to do.\n"
+    },
+    {
+      "case": {
+        "id": "balanced-rewrite-recipe",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "balanced-clean",
+        "extra_change": "rewrite-recipe"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": true,
+          "c.h": false,
+          "c.o": true,
+          "d.h": false,
+          "d.o": true,
+          "core": true,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/7] RAN a.o\n[2/7] RAN b.o\n[3/7] RAN c.o\n[4/7] RAN d.o\n[5/7] RAN core\n[6/7] RAN ui\n[7/7] RAN receipt\n",
+      "observed_job_log": "[1/7] RAN a.o\n[2/7] RAN b.o\n[3/7] RAN c.o\n[4/7] RAN d.o\n[5/7] RAN core\n[6/7] RAN ui\n[7/7] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-delete-object",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "balanced-clean",
+        "extra_change": "delete-object"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-restat",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": false,
+      "dry_run_job_log": "[1/4] RAN b.h\n[2/4] RAN b.o\n[3/4] RAN core\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN b.h\n"
+    },
+    {
+      "case": {
+        "id": "balanced-source-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": true
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN c.o\n[2/3] RAN ui\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN c.o\n[2/3] RAN ui\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-tracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "interface",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": true,
+          "d.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": true
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": true,
+          "d.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": true
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": true,
+          "d.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": true
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/4] RAN d.h\n[2/4] RAN d.o\n[3/4] RAN ui\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN d.h\n[2/4] RAN d.o\n[3/4] RAN ui\n[4/4] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-untracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": true,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": true,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": true,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN a.h\n",
+      "observed_job_log": "[1/1] RAN a.h\n"
+    },
+    {
+      "case": {
+        "id": "balanced-generator-rewrites",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "revision",
+            "track_header": true,
+            "restat": false,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": true,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": true,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": true,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/4] RAN b.h\n[2/4] RAN b.o\n[3/4] RAN core\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN b.h\n[2/4] RAN b.o\n[3/4] RAN core\n[4/4] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-intermediate-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [
+          "core"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n",
+      "observed_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "balanced-release-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "d",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "c.o",
+            "d.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": true,
+        "missing_joins": [
+          "receipt"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "d.h": false,
+          "d.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false,
+          "d.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN receipt\n",
+      "observed_job_log": "[1/1] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-clean",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "ninja: no work to do.\n",
+      "observed_job_log": "ninja: no work to do.\n"
+    },
+    {
+      "case": {
+        "id": "shared-rewrite-recipe",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "shared-clean",
+        "extra_change": "rewrite-recipe"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": true,
+          "c.h": false,
+          "c.o": true,
+          "core": true,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/6] RAN a.o\n[2/6] RAN b.o\n[3/6] RAN c.o\n[4/6] RAN core\n[5/6] RAN ui\n[6/6] RAN receipt\n",
+      "observed_job_log": "[1/6] RAN a.o\n[2/6] RAN b.o\n[3/6] RAN c.o\n[4/6] RAN core\n[5/6] RAN ui\n[6/6] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-delete-object",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [],
+        "paired_with": "shared-clean",
+        "extra_change": "delete-object"
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": false,
+      "trace_lookup_exact": false,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN a.o\n[2/3] RAN core\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-restat",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": false,
+      "dry_run_job_log": "[1/5] RAN b.h\n[2/5] RAN b.o\n[3/5] RAN core\n[4/5] RAN ui\n[5/5] RAN receipt\n",
+      "observed_job_log": "[1/5] RAN b.h\n"
+    },
+    {
+      "case": {
+        "id": "shared-source-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": true
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/3] RAN c.o\n[2/3] RAN ui\n[3/3] RAN receipt\n",
+      "observed_job_log": "[1/3] RAN c.o\n[2/3] RAN ui\n[3/3] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-tracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "interface",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": true,
+          "a.o": true,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": true,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/4] RAN a.h\n[2/4] RAN a.o\n[3/4] RAN core\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN a.h\n[2/4] RAN a.o\n[3/4] RAN core\n[4/4] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-untracked-abi-edit",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": true,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": false
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": true,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN b.h\n",
+      "observed_job_log": "[1/1] RAN b.h\n"
+    },
+    {
+      "case": {
+        "id": "shared-generator-rewrites",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "revision",
+            "track_header": true,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": []
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": true,
+          "c.o": true,
+          "core": false,
+          "ui": true,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": true
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/4] RAN c.h\n[2/4] RAN c.o\n[3/4] RAN ui\n[4/4] RAN receipt\n",
+      "observed_job_log": "[1/4] RAN c.h\n[2/4] RAN c.o\n[3/4] RAN ui\n[4/4] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-intermediate-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": false,
+        "missing_joins": [
+          "core"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": true,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n",
+      "observed_job_log": "[1/2] RAN core\n[2/2] RAN receipt\n"
+    },
+    {
+      "case": {
+        "id": "shared-release-missing",
+        "branches": [
+          {
+            "name": "a",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "b",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "c",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "joins": {
+          "core": [
+            "a.o",
+            "b.o"
+          ],
+          "ui": [
+            "b.o",
+            "c.o"
+          ],
+          "receipt": [
+            "core",
+            "ui"
+          ]
+        },
+        "receipt_missing": true,
+        "missing_joins": [
+          "receipt"
+        ]
+      },
+      "sealed_rules": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "trace_lookup": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "actual": {
+        "jobs": {
+          "a.h": false,
+          "a.o": false,
+          "b.h": false,
+          "b.o": false,
+          "c.h": false,
+          "c.o": false,
+          "core": false,
+          "ui": false,
+          "receipt": true
+        },
+        "headers_written": {
+          "a.h": false,
+          "b.h": false,
+          "c.h": false
+        }
+      },
+      "sealed_rules_exact": true,
+      "trace_lookup_exact": true,
+      "ninja_dry_run_jobs_exact": true,
+      "dry_run_job_log": "[1/1] RAN receipt\n",
+      "observed_job_log": "[1/1] RAN receipt\n"
+    }
+  ]
+}

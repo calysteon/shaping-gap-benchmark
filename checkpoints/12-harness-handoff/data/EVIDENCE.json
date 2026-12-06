@@ -1,0 +1,479 @@
+{
+  "task": "Ninja incremental build triage",
+  "stages": [
+    {
+      "environment": {
+        "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+        "seed": 80624,
+        "phase_sizes": {
+          "acquire": 32,
+          "grow": 24,
+          "terminal": 32
+        }
+      },
+      "capture": {
+        "cases": 88,
+        "tokens": 20498,
+        "layers": 64,
+        "answer_token_ids": [
+          2095,
+          7729
+        ],
+        "seconds": 244.622203375,
+        "bytes_read": 547310042112,
+        "identity": {
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282"
+        }
+      },
+      "seal": {
+        "adapter_sha256": "b66b8593aafd2c4b467bf394b2842326e0402b1274868f7a38fa379a1a2bc9cd",
+        "capture_sha256": "bb6d56b2105b6f2633035c67acede416967257f4d58e4188075c35dd9c828db3",
+        "learner_sha256": "bff50b0c1c886a1e4545e188ed0ecc88f2585dfe954bb63346687f3910306aec",
+        "acquisition_cases": 32,
+        "growth_cases": 24,
+        "retained_reader": "four upstream job slots, one shared interface",
+        "growth": "new residual write at the release target, fit on out-of-fold or frozen upstream predictions",
+        "upstream_learning_labels": 128,
+        "link_learning_labels": 56,
+        "terminal_feedback_used": false
+      },
+      "result": {
+        "cases": 32,
+        "jobs": 160,
+        "scope": "sealed harness-free decisions on frozen checkpoint outputs; native Ninja adjudication as ceiling",
+        "scores": {
+          "native": {
+            "complete_plan": 2,
+            "job_decisions": 92,
+            "upstream_jobs": 75,
+            "release_target": 17,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "reader_only": {
+            "complete_plan": 2,
+            "job_decisions": 92,
+            "upstream_jobs": 75,
+            "release_target": 17,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "shaped": {
+            "complete_plan": 2,
+            "job_decisions": 94,
+            "upstream_jobs": 75,
+            "release_target": 19,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "native_parent_control": {
+            "complete_plan": 2,
+            "job_decisions": 93,
+            "upstream_jobs": 75,
+            "release_target": 18,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "ablate_acquired_parent_signals": {
+            "complete_plan": 2,
+            "job_decisions": 97,
+            "upstream_jobs": 75,
+            "release_target": 22,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "direct_head_control": {
+            "complete_plan": 2,
+            "job_decisions": 93,
+            "upstream_jobs": 75,
+            "release_target": 18,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "shuffled_feedback": {
+            "complete_plan": 3,
+            "job_decisions": 91,
+            "upstream_jobs": 74,
+            "release_target": 17,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "lexical_control": {
+            "complete_plan": 4,
+            "job_decisions": 105,
+            "upstream_jobs": 84,
+            "release_target": 21,
+            "native_ninja_queries_at_deployment": 0
+          },
+          "ninja_assisted": {
+            "complete_plan": 32,
+            "job_decisions": 160,
+            "upstream_jobs": 128,
+            "release_target": 32,
+            "native_ninja_queries_at_deployment": 32
+          }
+        },
+        "paired_shaped_comparisons": {
+          "native": {
+            "complete_plans_gained": 0,
+            "complete_plans_lost": 0,
+            "release_decisions_gained": 4,
+            "release_decisions_lost": 2
+          },
+          "reader_only": {
+            "complete_plans_gained": 0,
+            "complete_plans_lost": 0,
+            "release_decisions_gained": 4,
+            "release_decisions_lost": 2
+          },
+          "ablate_acquired_parent_signals": {
+            "complete_plans_gained": 0,
+            "complete_plans_lost": 0,
+            "release_decisions_gained": 1,
+            "release_decisions_lost": 4
+          },
+          "direct_head_control": {
+            "complete_plans_gained": 0,
+            "complete_plans_lost": 0,
+            "release_decisions_gained": 4,
+            "release_decisions_lost": 3
+          },
+          "lexical_control": {
+            "complete_plans_gained": 2,
+            "complete_plans_lost": 4,
+            "release_decisions_gained": 5,
+            "release_decisions_lost": 7
+          }
+        },
+        "link_decisions_changed_on_parent_ablation": 5
+      },
+      "artifact_directory": "final-feedback",
+      "capture_environment": {
+        "python": "3.9.6",
+        "numpy": "2.0.2",
+        "mlx": "0.29.3",
+        "tokenizers": "0.22.2"
+      }
+    },
+    {
+      "environment": {
+        "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+        "seed": 80624,
+        "phase_sizes": {
+          "acquire": 24,
+          "grow": 16,
+          "terminal": 32
+        }
+      },
+      "capture": {
+        "cases": 72,
+        "tokens": 14408,
+        "layers": 64,
+        "answer_token_ids": [
+          2095,
+          7729
+        ],
+        "seconds": 194.956599208,
+        "bytes_read": 531358448640,
+        "identity": {
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282"
+        }
+      },
+      "seal": {
+        "adapter_sha256": "a1202df10d72f2abdc368a8abdd92df277359ae53f6d45c620b72853c5ad885c",
+        "capture_sha256": "f6085f13dc559000002bc8fa6c0cb38a8ea83a3a766cb39011f3cf2d726a1a69",
+        "learner_sha256": "0a2080ce97708516b0cd9f742d87e248bfb3bb777e3c9aca74f91afca08e0f28",
+        "cases": {
+          "acquire": 24,
+          "grow": 16
+        },
+        "observation_fields": [
+          "Spec edited",
+          "ABI changed",
+          "Source edited",
+          "Header in depfile",
+          "Restat enabled"
+        ],
+        "argument_order": {
+          "generate": [
+            "spec edited"
+          ],
+          "write": [
+            "generator ran",
+            "ABI changed",
+            "restat"
+          ],
+          "compile": [
+            "source edited",
+            "header written",
+            "header in depfile"
+          ],
+          "release": [
+            "compile A ran",
+            "compile B ran",
+            "receipt missing"
+          ]
+        },
+        "library": {
+          "generate": 0,
+          "write": [
+            "and",
+            0,
+            [
+              "or",
+              1,
+              [
+                "not",
+                2
+              ]
+            ]
+          ],
+          "compile": [
+            "or",
+            0,
+            [
+              "and",
+              1,
+              2
+            ]
+          ],
+          "release": [
+            "or",
+            0,
+            [
+              "or",
+              1,
+              2
+            ]
+          ]
+        },
+        "retained_operations": [
+          "and",
+          "not",
+          "or"
+        ],
+        "terminal_feedback_used": false
+      },
+      "result": {
+        "cases": 32,
+        "jobs_per_case": 5,
+        "observations": 352,
+        "input_observation_errors": 49,
+        "scores": {
+          "native": {
+            "complete_plan": 0,
+            "job_decisions": 73,
+            "intermediate_events": 104,
+            "release_target": 1,
+            "ninja_queries": 0
+          },
+          "acquisition_only": {
+            "complete_plan": 0,
+            "job_decisions": 114,
+            "intermediate_events": 168,
+            "release_target": 1,
+            "ninja_queries": 0
+          },
+          "acquisition_and_growth": {
+            "complete_plan": 20,
+            "job_decisions": 144,
+            "intermediate_events": 168,
+            "release_target": 31,
+            "ninja_queries": 0
+          },
+          "replace_acquired_parents_with_native": {
+            "complete_plan": 4,
+            "job_decisions": 120,
+            "intermediate_events": 168,
+            "release_target": 7,
+            "ninja_queries": 0
+          },
+          "structured_inputs_without_ergo": {
+            "complete_plan": 32,
+            "job_decisions": 160,
+            "intermediate_events": 192,
+            "release_target": 32,
+            "ninja_queries": 0
+          },
+          "ninja_assisted": {
+            "complete_plan": 32,
+            "job_decisions": 160,
+            "intermediate_events": 192,
+            "release_target": 32,
+            "ninja_queries": 32
+          }
+        },
+        "release_decisions_changed_by_acquired_parents": 26
+      },
+      "artifact_directory": "intermediate",
+      "capture_environment": {
+        "python": "3.9.6",
+        "numpy": "2.0.2",
+        "mlx": "0.29.3",
+        "tokenizers": "0.22.2"
+      }
+    },
+    {
+      "environment": {
+        "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+        "seed": 80624,
+        "phase_sizes": {
+          "acquire": 0,
+          "grow": 0,
+          "terminal": 16
+        }
+      },
+      "capture": {
+        "cases": 16,
+        "tokens": 3184,
+        "layers": 64,
+        "answer_token_ids": [
+          2095,
+          7729
+        ],
+        "seconds": 107.91480241699999,
+        "bytes_read": 497351031808,
+        "identity": {
+          "model.safetensors.index.json": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba",
+          "config.json": "898f80bc1fd903ea427308eba3c1f0a67bc30f6e58cf31455ccbdf76ec9538f5",
+          "tokenizer.json": "c93b11a3d64e1cd925d2264178fce1741f31bf44d20ee1f2259ea2bdd01f8282"
+        }
+      },
+      "seal": {
+        "adapter_sha256": "63cd67528f0ebb6a3ac684ceacfa4af419ddbeca940ef84f5558c9a0b81005f3",
+        "capture_sha256": "24f9ed08640ddd51d216ec3bdea7310194de95c83cd44fa5ad72a994798c9830",
+        "learner_sha256": "b0fb79043be0b36392bc77faf05f95f72f28b6b92a75a8997791815a15b5ef33",
+        "cases": {
+          "acquire": 24,
+          "grow": 16
+        },
+        "observation_fields": [
+          "Spec edited",
+          "ABI changed",
+          "Source edited",
+          "Header in depfile",
+          "Restat enabled"
+        ],
+        "argument_order": {
+          "generate": [
+            "spec edited"
+          ],
+          "write": [
+            "generator ran",
+            "ABI changed",
+            "restat"
+          ],
+          "compile": [
+            "source edited",
+            "header written",
+            "header in depfile"
+          ],
+          "release": [
+            "compile A ran",
+            "compile B ran",
+            "receipt missing"
+          ]
+        },
+        "library": {
+          "generate": 0,
+          "write": [
+            "and",
+            0,
+            [
+              "or",
+              1,
+              [
+                "not",
+                2
+              ]
+            ]
+          ],
+          "compile": [
+            "or",
+            0,
+            [
+              "and",
+              1,
+              2
+            ]
+          ],
+          "release": [
+            "or",
+            0,
+            [
+              "or",
+              1,
+              2
+            ]
+          ]
+        },
+        "retained_operations": [
+          "and",
+          "not",
+          "or"
+        ],
+        "terminal_feedback_used": false,
+        "source_seal_sha256": "fcf28be417553ac454d2d57587ba2d6644990a0505ac2f0ecb96aedc87f8781b",
+        "reader": "shared ridge readout of typed flags",
+        "reader_penalty": 0.4,
+        "validation_input_errors": 1
+      },
+      "result": {
+        "cases": 16,
+        "jobs_per_case": 5,
+        "observations": 176,
+        "input_observation_errors": 0,
+        "scores": {
+          "native": {
+            "complete_plan": 0,
+            "job_decisions": 53,
+            "intermediate_events": 60,
+            "release_target": 8,
+            "ninja_queries": 0
+          },
+          "acquisition_only": {
+            "complete_plan": 8,
+            "job_decisions": 72,
+            "intermediate_events": 96,
+            "release_target": 8,
+            "ninja_queries": 0
+          },
+          "acquisition_and_growth": {
+            "complete_plan": 16,
+            "job_decisions": 80,
+            "intermediate_events": 96,
+            "release_target": 16,
+            "ninja_queries": 0
+          },
+          "replace_acquired_parents_with_native": {
+            "complete_plan": 9,
+            "job_decisions": 73,
+            "intermediate_events": 96,
+            "release_target": 9,
+            "ninja_queries": 0
+          },
+          "structured_inputs_without_ergo": {
+            "complete_plan": 16,
+            "job_decisions": 80,
+            "intermediate_events": 96,
+            "release_target": 16,
+            "ninja_queries": 0
+          },
+          "ninja_assisted": {
+            "complete_plan": 16,
+            "job_decisions": 80,
+            "intermediate_events": 96,
+            "release_target": 16,
+            "ninja_queries": 16
+          }
+        },
+        "release_decisions_changed_by_acquired_parents": 7,
+        "release_cases": 8
+      },
+      "artifact_directory": "balanced",
+      "capture_environment": {
+        "python": "3.9.6",
+        "numpy": "2.0.2",
+        "mlx": "0.29.3",
+        "tokenizers": "0.22.2"
+      }
+    }
+  ]
+}

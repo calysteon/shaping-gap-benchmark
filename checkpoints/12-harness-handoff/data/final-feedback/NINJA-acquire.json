@@ -1,0 +1,674 @@
+[
+  {
+    "id": "acquire-00",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild receipt: link settings.o resources.o || settings.h resources.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN resources.h\n[3/5] RAN settings.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-01",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  force = yes\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild messages.h: generate messages.spec\n  force = yes\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link layout.o messages.o || layout.h messages.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN messages.h\n[3/5] RAN layout.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN layout.h\n[2/3] RAN layout.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-02",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  force = yes\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link settings.o resources.o || settings.h resources.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN resources.h\n[3/5] RAN settings.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN resources.h\n[2/3] RAN resources.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-03",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link resources.o messages.o || resources.h messages.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN messages.h\n[3/5] RAN resources.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN resources.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "acquire-04",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link resources.o settings.o || resources.h settings.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN settings.h\n[3/5] RAN resources.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-05",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = no\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link layout.o messages.o || layout.h messages.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN messages.h\n[3/5] RAN layout.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN layout.h\n"
+  },
+  {
+    "id": "acquire-06",
+    "targets": [
+      "messages.h",
+      "messages.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = no\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link messages.o resources.o || messages.h resources.h\n",
+    "warm_log": "[1/5] RAN messages.h\n[2/5] RAN resources.h\n[3/5] RAN messages.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-07",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  force = yes\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link settings.o messages.o || settings.h messages.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN messages.h\n[3/5] RAN settings.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-08",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "layout.h",
+      "layout.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild layout.h: generate layout.spec\n  force = yes\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild receipt: link settings.o layout.o || settings.h layout.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN layout.h\n[3/5] RAN settings.o\n[4/5] RAN layout.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN layout.h\n[2/3] RAN layout.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-09",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link settings.o messages.o || settings.h messages.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN messages.h\n[3/5] RAN settings.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n[2/3] RAN settings.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-10",
+    "targets": [
+      "messages.h",
+      "messages.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = no\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link messages.o settings.o || messages.h settings.h\n",
+    "warm_log": "[1/5] RAN messages.h\n[2/5] RAN settings.h\n[3/5] RAN messages.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n"
+  },
+  {
+    "id": "acquire-11",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link layout.o settings.o || layout.h settings.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN settings.h\n[3/5] RAN layout.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN layout.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "acquire-12",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link settings.o resources.o || settings.h resources.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN resources.h\n[3/5] RAN settings.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN resources.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "acquire-13",
+    "targets": [
+      "messages.h",
+      "messages.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link messages.o resources.o || messages.h resources.h\n",
+    "warm_log": "[1/5] RAN messages.h\n[2/5] RAN resources.h\n[3/5] RAN messages.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN messages.h\n"
+  },
+  {
+    "id": "acquire-14",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link resources.o settings.o || resources.h settings.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN settings.h\n[3/5] RAN resources.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n"
+  },
+  {
+    "id": "acquire-15",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link settings.o messages.o || settings.h messages.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN messages.h\n[3/5] RAN settings.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n[2/3] RAN settings.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-16",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link layout.o resources.o || layout.h resources.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN resources.h\n[3/5] RAN layout.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN resources.h\n"
+  },
+  {
+    "id": "acquire-17",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link settings.o messages.o || settings.h messages.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN messages.h\n[3/5] RAN settings.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n"
+  },
+  {
+    "id": "acquire-18",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild settings.h: generate settings.spec\n  force = yes\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link resources.o settings.o || resources.h settings.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN settings.h\n[3/5] RAN resources.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n[2/3] RAN settings.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-19",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = no\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link settings.o resources.o || settings.h resources.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN resources.h\n[3/5] RAN settings.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN settings.h\n"
+  },
+  {
+    "id": "acquire-20",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link settings.o resources.o || settings.h resources.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN resources.h\n[3/5] RAN settings.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN resources.h\n"
+  },
+  {
+    "id": "acquire-21",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = no\nbuild receipt: link layout.o settings.o || layout.h settings.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN settings.h\n[3/5] RAN layout.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN layout.h\n[2/3] RAN layout.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-22",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = no\nbuild messages.h: generate messages.spec\n  force = yes\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = no\nbuild receipt: link layout.o messages.o || layout.h messages.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN messages.h\n[3/5] RAN layout.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN messages.h\n[2/3] RAN messages.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-23",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link resources.o messages.o || resources.h messages.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN messages.h\n[3/5] RAN resources.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN resources.h\n"
+  },
+  {
+    "id": "acquire-24",
+    "targets": [
+      "layout.h",
+      "layout.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = no\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild receipt: link layout.o settings.o || layout.h settings.h\n",
+    "warm_log": "[1/5] RAN layout.h\n[2/5] RAN settings.h\n[3/5] RAN layout.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-25",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "layout.h",
+      "layout.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild receipt: link resources.o layout.o || resources.h layout.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN layout.h\n[3/5] RAN resources.o\n[4/5] RAN layout.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN resources.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "acquire-26",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "layout.h",
+      "layout.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild layout.h: generate layout.spec\n  restat = 1\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild receipt: link resources.o layout.o || resources.h layout.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN layout.h\n[3/5] RAN resources.o\n[4/5] RAN layout.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN layout.h\n"
+  },
+  {
+    "id": "acquire-27",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link resources.o messages.o || resources.h messages.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN messages.h\n[3/5] RAN resources.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN resources.h\n[2/3] RAN resources.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-28",
+    "targets": [
+      "messages.h",
+      "messages.o",
+      "layout.h",
+      "layout.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild messages.h: generate messages.spec\n  force = yes\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild layout.h: generate layout.spec\n  force = yes\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild receipt: link messages.o layout.o || messages.h layout.h\n",
+    "warm_log": "[1/5] RAN messages.h\n[2/5] RAN layout.h\n[3/5] RAN messages.o\n[4/5] RAN layout.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "acquire-29",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "layout.h",
+      "layout.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild layout.h: generate layout.spec\n  force = yes\nbuild layout.o: compile layout.cc || layout.h\n  header = layout.h\n  depfile_path = layout.d\n  track = yes\nbuild receipt: link settings.o layout.o || settings.h layout.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN layout.h\n[3/5] RAN settings.o\n[4/5] RAN layout.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n[2/3] RAN settings.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "acquire-30",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "settings.h",
+      "settings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = no\nbuild receipt: link resources.o settings.o || resources.h settings.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN settings.h\n[3/5] RAN resources.o\n[4/5] RAN settings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN settings.h\n"
+  },
+  {
+    "id": "acquire-31",
+    "targets": [
+      "settings.h",
+      "settings.o",
+      "messages.h",
+      "messages.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild settings.h: generate settings.spec\n  restat = 1\nbuild settings.o: compile settings.cc || settings.h\n  header = settings.h\n  depfile_path = settings.d\n  track = yes\nbuild messages.h: generate messages.spec\n  restat = 1\nbuild messages.o: compile messages.cc || messages.h\n  header = messages.h\n  depfile_path = messages.d\n  track = yes\nbuild receipt: link settings.o messages.o || settings.h messages.h\n",
+    "warm_log": "[1/5] RAN settings.h\n[2/5] RAN messages.h\n[3/5] RAN settings.o\n[4/5] RAN messages.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN settings.h\n"
+  }
+]

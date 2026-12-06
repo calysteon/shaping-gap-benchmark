@@ -1,0 +1,1493 @@
+{
+  "cases": 16,
+  "jobs_per_case": 5,
+  "observations": 176,
+  "input_observation_errors": 0,
+  "scores": {
+    "native": {
+      "complete_plan": 0,
+      "job_decisions": 53,
+      "intermediate_events": 60,
+      "release_target": 8,
+      "ninja_queries": 0
+    },
+    "acquisition_only": {
+      "complete_plan": 8,
+      "job_decisions": 72,
+      "intermediate_events": 96,
+      "release_target": 8,
+      "ninja_queries": 0
+    },
+    "acquisition_and_growth": {
+      "complete_plan": 16,
+      "job_decisions": 80,
+      "intermediate_events": 96,
+      "release_target": 16,
+      "ninja_queries": 0
+    },
+    "replace_acquired_parents_with_native": {
+      "complete_plan": 9,
+      "job_decisions": 73,
+      "intermediate_events": 96,
+      "release_target": 9,
+      "ninja_queries": 0
+    },
+    "structured_inputs_without_ergo": {
+      "complete_plan": 16,
+      "job_decisions": 80,
+      "intermediate_events": 96,
+      "release_target": 16,
+      "ninja_queries": 0
+    },
+    "ninja_assisted": {
+      "complete_plan": 16,
+      "job_decisions": 80,
+      "intermediate_events": 96,
+      "release_target": 16,
+      "ninja_queries": 16
+    }
+  },
+  "release_decisions_changed_by_acquired_parents": 7,
+  "examples": [
+    {
+      "id": "challenge-07",
+      "scenario": {
+        "id": "challenge-07",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "snapshot",
+            "change": "revision",
+            "track_header": true,
+            "restat": false,
+            "source_edit": false
+          },
+          {
+            "name": "compositor",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN snapshot.h\n[2/4] RAN compositor.h\n[3/4] RAN snapshot.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-12",
+      "scenario": {
+        "id": "challenge-12",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "sandbox",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "snapshot",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/1] RAN snapshot.h\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-08",
+      "scenario": {
+        "id": "challenge-08",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "lookup",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "broker",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/1] RAN broker.h\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-14",
+      "scenario": {
+        "id": "challenge-14",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "snapshot",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "lookup",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN snapshot.h\n[2/4] RAN lookup.h\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-13",
+      "scenario": {
+        "id": "challenge-13",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "snapshot",
+            "change": "interface",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "compositor",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN snapshot.h\n[2/3] RAN snapshot.o\n[3/3] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-11",
+      "scenario": {
+        "id": "challenge-11",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "sandbox",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": true
+          },
+          {
+            "name": "snapshot",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN sandbox.h\n[2/4] RAN snapshot.h\n[3/4] RAN sandbox.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-04",
+      "scenario": {
+        "id": "challenge-04",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "buffer",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "compositor",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/1] RAN compositor.h\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-15",
+      "scenario": {
+        "id": "challenge-15",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "compositor",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          },
+          {
+            "name": "lookup",
+            "change": "revision",
+            "track_header": true,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN compositor.h\n[2/4] RAN lookup.h\n[3/4] RAN lookup.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-00",
+      "scenario": {
+        "id": "challenge-00",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "broker",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "sandbox",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/1] RAN sandbox.h\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-03",
+      "scenario": {
+        "id": "challenge-03",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "snapshot",
+            "change": "revision",
+            "track_header": false,
+            "restat": false,
+            "source_edit": false
+          },
+          {
+            "name": "buffer",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN snapshot.h\n[2/4] RAN buffer.h\n[3/4] RAN buffer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-02",
+      "scenario": {
+        "id": "challenge-02",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "lookup",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "snapshot",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN lookup.h\n[2/4] RAN snapshot.h\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-09",
+      "scenario": {
+        "id": "challenge-09",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "compositor",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "buffer",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN compositor.h\n[2/2] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-06",
+      "scenario": {
+        "id": "challenge-06",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "compositor",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "snapshot",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN compositor.h\n[2/4] RAN snapshot.h\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-10",
+      "scenario": {
+        "id": "challenge-10",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "sandbox",
+            "change": "interface",
+            "track_header": false,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "broker",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN sandbox.h\n[2/4] RAN broker.h\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "challenge-05",
+      "scenario": {
+        "id": "challenge-05",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "broker",
+            "change": "interface",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "buffer",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN broker.h\n[2/3] RAN broker.o\n[3/3] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "challenge-01",
+      "scenario": {
+        "id": "challenge-01",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "buffer",
+            "change": "revision",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          },
+          {
+            "name": "sandbox",
+            "change": "none",
+            "track_header": true,
+            "restat": true,
+            "source_edit": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN buffer.h\n[2/2] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    }
+  ]
+}

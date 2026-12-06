@@ -1,0 +1,802 @@
+[
+  {
+    "id": "typed-terminal-00",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild receipt: link renderer.o gpu.o || renderer.h gpu.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/5] RAN renderer.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN gpu.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-01",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link gpu.o manifest.o || gpu.h manifest.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN gpu.h\n[2/4] RAN manifest.h\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-02",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild receipt: link gpu.o renderer.o || gpu.h renderer.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN renderer.h\n[3/5] RAN gpu.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN gpu.o\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-03",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link manifest.o loader.o || manifest.h loader.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN manifest.h\n[2/4] RAN loader.h\n[3/4] RAN loader.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-04",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild receipt: link gpu.o renderer.o || gpu.h renderer.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN renderer.h\n[3/5] RAN gpu.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN gpu.h\n[2/2] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-05",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link renderer.o loader.o || renderer.h loader.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-06",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild receipt: link manifest.o loader.o || manifest.h loader.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN loader.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-07",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link renderer.o manifest.o || renderer.h manifest.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN manifest.h\n[3/5] RAN renderer.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN manifest.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-08",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild loader.h: generate loader.spec\n  restat = 1\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link renderer.o loader.o || renderer.h loader.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN renderer.h\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-09",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild receipt: link manifest.o renderer.o || manifest.h renderer.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN renderer.h\n[3/5] RAN manifest.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-10",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link renderer.o manifest.o || renderer.h manifest.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN manifest.h\n[3/5] RAN renderer.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN renderer.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-11",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link renderer.o loader.o || renderer.h loader.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-12",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild receipt: link manifest.o loader.o || manifest.h loader.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-13",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  restat = 1\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link gpu.o manifest.o || gpu.h manifest.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-14",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link renderer.o manifest.o || renderer.h manifest.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN manifest.h\n[3/5] RAN renderer.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN renderer.h\n[2/5] RAN manifest.h\n[3/5] RAN renderer.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-15",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild gpu.h: generate gpu.spec\n  restat = 1\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild receipt: link renderer.o gpu.o || renderer.h gpu.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/5] RAN renderer.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-16",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild receipt: link manifest.o gpu.o || manifest.h gpu.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN gpu.h\n[3/5] RAN manifest.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-17",
+    "targets": [
+      "loader.h",
+      "loader.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild loader.h: generate loader.spec\n  restat = 1\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild receipt: link loader.o gpu.o || loader.h gpu.h\n",
+    "warm_log": "[1/5] RAN loader.h\n[2/5] RAN gpu.h\n[3/5] RAN loader.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-18",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild receipt: link gpu.o renderer.o || gpu.h renderer.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN renderer.h\n[3/5] RAN gpu.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN gpu.h\n[2/4] RAN renderer.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-19",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link gpu.o manifest.o || gpu.h manifest.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN gpu.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-20",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild receipt: link manifest.o renderer.o || manifest.h renderer.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN renderer.h\n[3/5] RAN manifest.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-21",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild receipt: link renderer.o loader.o || renderer.h loader.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-22",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild gpu.h: generate gpu.spec\n  restat = 1\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild receipt: link renderer.o gpu.o || renderer.h gpu.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/5] RAN renderer.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN gpu.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-23",
+    "targets": [
+      "loader.h",
+      "loader.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild loader.h: generate loader.spec\n  restat = 1\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild receipt: link loader.o gpu.o || loader.h gpu.h\n",
+    "warm_log": "[1/5] RAN loader.h\n[2/5] RAN gpu.h\n[3/5] RAN loader.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-24",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  restat = 1\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild receipt: link renderer.o gpu.o || renderer.h gpu.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/5] RAN renderer.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN gpu.h\n[3/4] RAN gpu.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-25",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = yes\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild receipt: link gpu.o renderer.o || gpu.h renderer.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN renderer.h\n[3/5] RAN gpu.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN renderer.h\n[2/4] RAN gpu.o\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-26",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link manifest.o loader.o || manifest.h loader.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-27",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = no\nbuild loader.h: generate loader.spec\n  restat = 1\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild receipt: link renderer.o loader.o || renderer.h loader.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-28",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "loader.h",
+      "loader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild loader.h: generate loader.spec\n  restat = 1\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = no\nbuild receipt: link manifest.o loader.o || manifest.h loader.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-29",
+    "targets": [
+      "renderer.h",
+      "renderer.o",
+      "gpu.h",
+      "gpu.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild gpu.h: generate gpu.spec\n  restat = 1\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild receipt: link renderer.o gpu.o || renderer.h gpu.h\n",
+    "warm_log": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/5] RAN renderer.o\n[4/5] RAN gpu.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-terminal-30",
+    "targets": [
+      "gpu.h",
+      "gpu.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild gpu.h: generate gpu.spec\n  force = yes\nbuild gpu.o: compile gpu.cc || gpu.h\n  header = gpu.h\n  depfile_path = gpu.d\n  track = no\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link gpu.o manifest.o || gpu.h manifest.h\n",
+    "warm_log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-terminal-31",
+    "targets": [
+      "loader.h",
+      "loader.o",
+      "renderer.h",
+      "renderer.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild loader.h: generate loader.spec\n  force = yes\nbuild loader.o: compile loader.cc || loader.h\n  header = loader.h\n  depfile_path = loader.d\n  track = yes\nbuild renderer.h: generate renderer.spec\n  force = yes\nbuild renderer.o: compile renderer.cc || renderer.h\n  header = renderer.h\n  depfile_path = renderer.d\n  track = yes\nbuild receipt: link loader.o renderer.o || loader.h renderer.h\n",
+    "warm_log": "[1/5] RAN loader.h\n[2/5] RAN renderer.h\n[3/5] RAN loader.o\n[4/5] RAN renderer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN loader.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  }
+]

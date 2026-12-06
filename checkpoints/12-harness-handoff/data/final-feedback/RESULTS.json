@@ -1,0 +1,2793 @@
+{
+  "cases": 32,
+  "jobs": 160,
+  "scope": "sealed harness-free decisions on frozen checkpoint outputs; native Ninja adjudication as ceiling",
+  "scores": {
+    "native": {
+      "complete_plan": 2,
+      "job_decisions": 92,
+      "upstream_jobs": 75,
+      "release_target": 17,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "reader_only": {
+      "complete_plan": 2,
+      "job_decisions": 92,
+      "upstream_jobs": 75,
+      "release_target": 17,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "shaped": {
+      "complete_plan": 2,
+      "job_decisions": 94,
+      "upstream_jobs": 75,
+      "release_target": 19,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "native_parent_control": {
+      "complete_plan": 2,
+      "job_decisions": 93,
+      "upstream_jobs": 75,
+      "release_target": 18,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "ablate_acquired_parent_signals": {
+      "complete_plan": 2,
+      "job_decisions": 97,
+      "upstream_jobs": 75,
+      "release_target": 22,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "direct_head_control": {
+      "complete_plan": 2,
+      "job_decisions": 93,
+      "upstream_jobs": 75,
+      "release_target": 18,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "shuffled_feedback": {
+      "complete_plan": 3,
+      "job_decisions": 91,
+      "upstream_jobs": 74,
+      "release_target": 17,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "lexical_control": {
+      "complete_plan": 4,
+      "job_decisions": 105,
+      "upstream_jobs": 84,
+      "release_target": 21,
+      "native_ninja_queries_at_deployment": 0
+    },
+    "ninja_assisted": {
+      "complete_plan": 32,
+      "job_decisions": 160,
+      "upstream_jobs": 128,
+      "release_target": 32,
+      "native_ninja_queries_at_deployment": 32
+    }
+  },
+  "paired_shaped_comparisons": {
+    "native": {
+      "complete_plans_gained": 0,
+      "complete_plans_lost": 0,
+      "release_decisions_gained": 4,
+      "release_decisions_lost": 2
+    },
+    "reader_only": {
+      "complete_plans_gained": 0,
+      "complete_plans_lost": 0,
+      "release_decisions_gained": 4,
+      "release_decisions_lost": 2
+    },
+    "ablate_acquired_parent_signals": {
+      "complete_plans_gained": 0,
+      "complete_plans_lost": 0,
+      "release_decisions_gained": 1,
+      "release_decisions_lost": 4
+    },
+    "direct_head_control": {
+      "complete_plans_gained": 0,
+      "complete_plans_lost": 0,
+      "release_decisions_gained": 4,
+      "release_decisions_lost": 3
+    },
+    "lexical_control": {
+      "complete_plans_gained": 2,
+      "complete_plans_lost": 4,
+      "release_decisions_gained": 5,
+      "release_decisions_lost": 7
+    }
+  },
+  "link_decisions_changed_on_parent_ablation": 5,
+  "evaluated": [
+    {
+      "id": "terminal-00",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-01",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-02",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-03",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": true
+    },
+    {
+      "id": "terminal-04",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reader_only": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-05",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reader_only": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-06",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-07",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "reader_only": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "shaped": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-08",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-09",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-10",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reader_only": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shaped": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-11",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-12",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-13",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 4,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-14",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-15",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-16",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 0,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-17",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-18",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "reader_only": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-19",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "packets.h",
+        "packets.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-20",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "reader_only": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-21",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-22",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": true
+    },
+    {
+      "id": "terminal-23",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "reader_only": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-24",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": true
+    },
+    {
+      "id": "terminal-25",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "shaped": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 4,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-26",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "reader_only": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "shaped": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "native_parent_control": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-27",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "decoder.h",
+        "decoder.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 0,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-28",
+      "targets": [
+        "packets.h",
+        "packets.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "predictions": {
+        "native": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "native_harness_corrections": 1,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-29",
+      "targets": [
+        "decoder.h",
+        "decoder.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "reader_only": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "shaped": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "native_parent_control": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "shuffled_feedback": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "lexical_control": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 2,
+      "link_changes_on_parent_ablation": false
+    },
+    {
+      "id": "terminal-30",
+      "targets": [
+        "allocator.h",
+        "allocator.o",
+        "manifest.h",
+        "manifest.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "predictions": {
+        "native": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "reader_only": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ablate_acquired_parent_signals": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "native_harness_corrections": 3,
+      "link_changes_on_parent_ablation": true
+    },
+    {
+      "id": "terminal-31",
+      "targets": [
+        "manifest.h",
+        "manifest.o",
+        "allocator.h",
+        "allocator.o",
+        "receipt"
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "predictions": {
+        "native": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reader_only": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shaped": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_parent_control": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ablate_acquired_parent_signals": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "direct_head_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "shuffled_feedback": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "lexical_control": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "ninja_assisted": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "native_harness_corrections": 4,
+      "link_changes_on_parent_ablation": true
+    }
+  ]
+}

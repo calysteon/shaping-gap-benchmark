@@ -1,0 +1,2933 @@
+{
+  "cases": 32,
+  "jobs_per_case": 5,
+  "observations": 352,
+  "input_observation_errors": 49,
+  "scores": {
+    "native": {
+      "complete_plan": 0,
+      "job_decisions": 73,
+      "intermediate_events": 104,
+      "release_target": 1,
+      "ninja_queries": 0
+    },
+    "acquisition_only": {
+      "complete_plan": 0,
+      "job_decisions": 114,
+      "intermediate_events": 168,
+      "release_target": 1,
+      "ninja_queries": 0
+    },
+    "acquisition_and_growth": {
+      "complete_plan": 20,
+      "job_decisions": 144,
+      "intermediate_events": 168,
+      "release_target": 31,
+      "ninja_queries": 0
+    },
+    "replace_acquired_parents_with_native": {
+      "complete_plan": 4,
+      "job_decisions": 120,
+      "intermediate_events": 168,
+      "release_target": 7,
+      "ninja_queries": 0
+    },
+    "structured_inputs_without_ergo": {
+      "complete_plan": 32,
+      "job_decisions": 160,
+      "intermediate_events": 192,
+      "release_target": 32,
+      "ninja_queries": 0
+    },
+    "ninja_assisted": {
+      "complete_plan": 32,
+      "job_decisions": 160,
+      "intermediate_events": 192,
+      "release_target": 32,
+      "ninja_queries": 32
+    }
+  },
+  "release_decisions_changed_by_acquired_parents": 26,
+  "examples": [
+    {
+      "id": "typed-terminal-00",
+      "scenario": {
+        "id": "typed-terminal-00",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN gpu.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-01",
+      "scenario": {
+        "id": "typed-terminal-01",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "manifest",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN gpu.h\n[2/4] RAN manifest.h\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-02",
+      "scenario": {
+        "id": "typed-terminal-02",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN gpu.o\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-03",
+      "scenario": {
+        "id": "typed-terminal-03",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN manifest.h\n[2/4] RAN loader.h\n[3/4] RAN loader.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-04",
+      "scenario": {
+        "id": "typed-terminal-04",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/2] RAN gpu.h\n[2/2] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-05",
+      "scenario": {
+        "id": "typed-terminal-05",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-06",
+      "scenario": {
+        "id": "typed-terminal-06",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/2] RAN loader.o\n[2/2] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-07",
+      "scenario": {
+        "id": "typed-terminal-07",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "manifest",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN manifest.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-08",
+      "scenario": {
+        "id": "typed-terminal-08",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN renderer.h\n[2/2] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-09",
+      "scenario": {
+        "id": "typed-terminal-09",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-10",
+      "scenario": {
+        "id": "typed-terminal-10",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN renderer.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-11",
+      "scenario": {
+        "id": "typed-terminal-11",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "loader",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-12",
+      "scenario": {
+        "id": "typed-terminal-12",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN manifest.h\n[2/2] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-13",
+      "scenario": {
+        "id": "typed-terminal-13",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "manifest",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-14",
+      "scenario": {
+        "id": "typed-terminal-14",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "manifest",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN renderer.h\n[2/5] RAN manifest.h\n[3/5] RAN renderer.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-15",
+      "scenario": {
+        "id": "typed-terminal-15",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN renderer.h\n[2/5] RAN gpu.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-16",
+      "scenario": {
+        "id": "typed-terminal-16",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-17",
+      "scenario": {
+        "id": "typed-terminal-17",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-18",
+      "scenario": {
+        "id": "typed-terminal-18",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN gpu.h\n[2/4] RAN renderer.h\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-19",
+      "scenario": {
+        "id": "typed-terminal-19",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/2] RAN gpu.o\n[2/2] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-20",
+      "scenario": {
+        "id": "typed-terminal-20",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-21",
+      "scenario": {
+        "id": "typed-terminal-21",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "loader",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN renderer.h\n[2/5] RAN loader.h\n[3/5] RAN renderer.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-22",
+      "scenario": {
+        "id": "typed-terminal-22",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          },
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/1] RAN gpu.h\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-23",
+      "scenario": {
+        "id": "typed-terminal-23",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "loader",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "gpu",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-24",
+      "scenario": {
+        "id": "typed-terminal-24",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN gpu.h\n[3/4] RAN gpu.o\n[4/4] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-25",
+      "scenario": {
+        "id": "typed-terminal-25",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "interface",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/4] RAN renderer.h\n[2/4] RAN gpu.o\n[3/4] RAN renderer.o\n[4/4] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-26",
+      "scenario": {
+        "id": "typed-terminal-26",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          },
+          {
+            "name": "loader",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN manifest.h\n[2/5] RAN loader.h\n[3/5] RAN manifest.o\n[4/5] RAN loader.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-27",
+      "scenario": {
+        "id": "typed-terminal-27",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN renderer.h\n[2/3] RAN renderer.o\n[3/3] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-28",
+      "scenario": {
+        "id": "typed-terminal-28",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "manifest",
+            "change": "none",
+            "source_edit": false,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "loader",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": true
+      },
+      "trace": "[1/3] RAN loader.h\n[2/3] RAN loader.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-29",
+      "scenario": {
+        "id": "typed-terminal-29",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "renderer",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "gpu",
+            "change": "interface",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/3] RAN gpu.h\n[2/3] RAN gpu.o\n[3/3] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-30",
+      "scenario": {
+        "id": "typed-terminal-30",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "gpu",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": false
+          },
+          {
+            "name": "manifest",
+            "change": "revision",
+            "source_edit": true,
+            "track_header": false,
+            "restat": true
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/5] RAN gpu.h\n[2/5] RAN manifest.h\n[3/5] RAN gpu.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+      "labels": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "predictions": {
+        "native": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "structured_inputs_without_ergo": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "ninja_assisted": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "typed-terminal-31",
+      "scenario": {
+        "id": "typed-terminal-31",
+        "phase": "terminal",
+        "branches": [
+          {
+            "name": "loader",
+            "change": "none",
+            "source_edit": true,
+            "track_header": true,
+            "restat": false
+          },
+          {
+            "name": "renderer",
+            "change": "none",
+            "source_edit": false,
+            "track_header": true,
+            "restat": false
+          }
+        ],
+        "receipt_missing": false
+      },
+      "trace": "[1/2] RAN loader.o\n[2/2] RAN receipt\n",
+      "labels": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "predictions": {
+        "native": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "acquisition_only": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "acquisition_and_growth": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "replace_acquired_parents_with_native": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "structured_inputs_without_ergo": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "ninja_assisted": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    }
+  ]
+}

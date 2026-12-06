@@ -1,0 +1,2466 @@
+[
+  {
+    "id": "acquire-00",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": false,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-01",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "acquire-02",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-03",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-04",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-05",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-06",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "messages",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-07",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      3,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-08",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      0,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "acquire-09",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-10",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "messages",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      2,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-11",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      3,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-12",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-13",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "acquire-14",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-15",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "acquire-16",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-17",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-18",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      3,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-19",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-20",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-21",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "settings",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-22",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": false,
+        "restat": false,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      3,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-23",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": false,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-24",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "layout",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-25",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "acquire-26",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-27",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-28",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "acquire-29",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "layout",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "acquire-30",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "settings",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "acquire-31",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "settings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "messages",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "grow-00",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      2,
+      3,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-01",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "grow-02",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "track_header": false,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "grow-03",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      3,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-04",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "shader",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-05",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "track_header": false,
+        "restat": false,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "grow-06",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-07",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "grow-08",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      3,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-09",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-10",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "protocol",
+        "track_header": false,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "grow-11",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-12",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "grow-13",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-14",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-15",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "shader",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-16",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-17",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      },
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-18",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "protocol",
+        "track_header": false,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "grow-19",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "grow-20",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "grow-21",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "protocol",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-22",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "bindings",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "grow-23",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "protocol",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "registry",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-00",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-01",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-02",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-03",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": false,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-04",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-05",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": false,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-06",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-07",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-08",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-09",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-10",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "packets",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-11",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-12",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-13",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      },
+      {
+        "name": "allocator",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-14",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": false,
+        "restat": false,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "allocator",
+        "track_header": false,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-15",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": true
+      },
+      {
+        "name": "decoder",
+        "track_header": false,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-16",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-17",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      3,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-18",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      0,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-19",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      3,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-20",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-21",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-22",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-23",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-24",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      2,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-25",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": false,
+        "restat": true,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      2,
+      3,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "terminal-26",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-27",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-28",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "packets",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "revision",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "id": "terminal-29",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "decoder",
+        "track_header": true,
+        "restat": false,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": false,
+        "restat": true,
+        "change": "revision",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "terminal-30",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": true,
+        "change": "interface",
+        "source_edit": false
+      },
+      {
+        "name": "manifest",
+        "track_header": true,
+        "restat": true,
+        "change": "none",
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true,
+    "question_order": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "terminal-31",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "track_header": false,
+        "restat": false,
+        "change": "revision",
+        "source_edit": false
+      },
+      {
+        "name": "allocator",
+        "track_header": true,
+        "restat": false,
+        "change": "none",
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false,
+    "question_order": [
+      1,
+      2,
+      3,
+      0,
+      4
+    ]
+  }
+]

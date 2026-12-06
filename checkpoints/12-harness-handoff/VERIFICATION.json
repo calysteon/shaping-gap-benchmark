@@ -1,0 +1,35 @@
+{
+  "checkpoint": "12-harness-handoff",
+  "status": "release-artifact-verified",
+  "portable_archive": {
+    "historical_scenarios_checked": 80,
+    "rule_library_recovered_from_archived_traces": true,
+    "graph_predictions_replayed": 30,
+    "paired_interface_failures_reproduced": 6,
+    "model_weights_required": false,
+    "ninja_required_for_archive_check": false
+  },
+  "fresh_ninja_audit": {
+    "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+    "graph_layouts": 3,
+    "in_scope_plans_exact": 24,
+    "trace_lookup_plans_exact": 24,
+    "dry_run_job_plans_exact_in_scope": 21,
+    "omitted_state_plans": 6,
+    "archived_audit_json_reproduced_exactly": true
+  },
+  "native_balanced_replay": {
+    "platform": "Apple Silicon Mac Studio",
+    "python": "3.9.6",
+    "mlx": "0.29.3",
+    "numpy": "2.0.2",
+    "tokenizers": "0.22.2",
+    "fresh_ninja_fixtures_and_original_checkpoint_capture": true,
+    "source_for_reader_refit": "Original acquisition and growth capture, external to this release",
+    "all_captured_arrays_equal_to_original": true,
+    "all_reported_arms_and_case_results_equal_to_original": true,
+    "complete_plans": 16,
+    "cases": 16
+  },
+  "archive_exclusions": ["model weights", "intermediate activation arrays", "model output-head tensors", "trained numeric adapters", "Ergo Code runtime"]
+}

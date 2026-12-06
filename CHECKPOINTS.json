@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "11-prime-folds",
+  "latest": "12-harness-handoff",
   "checkpoints": [
     {
       "id": "01-effect-interfaces",
@@ -279,6 +279,32 @@
         "A compact frozen research circuit; model-wide compression and general coding tasks are unmeasured."
       ],
       "publication_revision": "The commit changing checkpoints/11-prime-folds/checkpoint.json to published-in-repository."
+    },
+    {
+      "number": 12,
+      "id": "12-harness-handoff",
+      "date": "2026-12-05",
+      "title": "Shaping Gap Benchmark XII: Harness-to-Adapter Transfer",
+      "authors": [
+        "Nathaniel Oh"
+      ],
+      "predecessor": "11-prime-folds",
+      "artifact_type": "reproducible case study in trace-acquired decision interfaces",
+      "status": "published-in-repository",
+      "guide": "checkpoints/12-harness-handoff/README.rst",
+      "results": "checkpoints/12-harness-handoff/ASSESSMENT.rst",
+      "protocol": "checkpoints/12-harness-handoff/data/PLAN.json",
+      "verification": "checkpoints/12-harness-handoff/VERIFICATION.json",
+      "observed_advances": [
+        "One acquired upstream interface contributes to a separate release decision. On 16 balanced cases the full Ergo adapter matches all 16 plans, falling to nine under replacement of the acquired compile outputs by unadapted Ergo.",
+        "The frozen rule library and an exact trace table match 24 new builds with three supplied graph layouts. Ninja dry run matches 21 of those builds.",
+        "Six paired changes expose missing recipe and artifact-presence information at the interface."
+      ],
+      "research_scope": [
+        "Controlled Ninja fixtures, supplied semantic input fields and build graph, frozen Ergo MXFP4 and a fitted adapter.",
+        "The acquired rules are outside the pretrained weights. A direct trace table ties supported cases, and the larger graph audit uses the rules with typed observations directly."
+      ],
+      "publication_revision": "The commit introducing this checkpoint.json; resolve with git log --diff-filter=A -1 --format=%H -- checkpoints/12-harness-handoff/checkpoint.json"
     }
   ]
 }

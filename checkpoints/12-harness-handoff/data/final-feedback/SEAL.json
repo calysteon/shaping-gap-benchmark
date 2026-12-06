@@ -1,0 +1,12 @@
+{
+  "adapter_sha256": "b66b8593aafd2c4b467bf394b2842326e0402b1274868f7a38fa379a1a2bc9cd",
+  "capture_sha256": "bb6d56b2105b6f2633035c67acede416967257f4d58e4188075c35dd9c828db3",
+  "learner_sha256": "bff50b0c1c886a1e4545e188ed0ecc88f2585dfe954bb63346687f3910306aec",
+  "acquisition_cases": 32,
+  "growth_cases": 24,
+  "retained_reader": "four upstream job slots, one shared interface",
+  "growth": "new residual write at the release target, fit on out-of-fold or frozen upstream predictions",
+  "upstream_learning_labels": 128,
+  "link_learning_labels": 56,
+  "terminal_feedback_used": false
+}

@@ -1,0 +1,674 @@
+[
+  {
+    "id": "terminal-00",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link decoder.o manifest.o || decoder.h manifest.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN manifest.h\n[3/5] RAN decoder.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN decoder.h\n[2/4] RAN decoder.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-01",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link allocator.o decoder.o || allocator.h decoder.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN decoder.h\n[3/5] RAN allocator.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN allocator.h\n[2/4] RAN decoder.h\n[3/4] RAN decoder.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-02",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild receipt: link decoder.o packets.o || decoder.h packets.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN packets.h\n[3/5] RAN decoder.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN decoder.h\n[2/5] RAN packets.h\n[3/5] RAN decoder.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "terminal-03",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  force = yes\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = no\nbuild allocator.h: generate allocator.spec\n  force = yes\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link packets.o allocator.o || packets.h allocator.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/5] RAN packets.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN packets.h\n[2/4] RAN allocator.h\n[3/4] RAN allocator.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-04",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link packets.o manifest.o || packets.h manifest.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN manifest.h\n[3/5] RAN packets.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN packets.h\n"
+  },
+  {
+    "id": "terminal-05",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = no\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link packets.o allocator.o || packets.h allocator.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/5] RAN packets.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN packets.h\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "terminal-06",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = no\nbuild receipt: link manifest.o allocator.o || manifest.h allocator.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN allocator.h\n[3/5] RAN manifest.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN allocator.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "terminal-07",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link manifest.o decoder.o || manifest.h decoder.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN decoder.h\n[3/5] RAN manifest.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN manifest.h\n[2/4] RAN decoder.h\n"
+  },
+  {
+    "id": "terminal-08",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild receipt: link manifest.o packets.o || manifest.h packets.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN packets.h\n[3/5] RAN manifest.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n[2/3] RAN manifest.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "terminal-09",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link allocator.o manifest.o || allocator.h manifest.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN manifest.h\n[3/5] RAN allocator.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN allocator.h\n[2/4] RAN allocator.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-10",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = no\nbuild receipt: link decoder.o packets.o || decoder.h packets.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN packets.h\n[3/5] RAN decoder.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN decoder.h\n[2/3] RAN packets.h\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "terminal-11",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link decoder.o allocator.o || decoder.h allocator.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN allocator.h\n[3/5] RAN decoder.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN decoder.h\n[2/5] RAN allocator.h\n[3/5] RAN decoder.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "terminal-12",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild receipt: link allocator.o packets.o || allocator.h packets.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN packets.h\n[3/5] RAN allocator.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-13",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = no\nbuild receipt: link decoder.o allocator.o || decoder.h allocator.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN allocator.h\n[3/5] RAN decoder.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN decoder.h\n[2/3] RAN decoder.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "terminal-14",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = no\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = no\nbuild receipt: link decoder.o allocator.o || decoder.h allocator.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN allocator.h\n[3/5] RAN decoder.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN decoder.h\n[2/5] RAN allocator.h\n[3/5] RAN decoder.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "terminal-15",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = no\nbuild receipt: link allocator.o decoder.o || allocator.h decoder.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN decoder.h\n[3/5] RAN allocator.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN allocator.h\n[2/5] RAN decoder.h\n[3/5] RAN allocator.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "terminal-16",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = no\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link packets.o decoder.o || packets.h decoder.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN decoder.h\n[3/5] RAN packets.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-17",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link packets.o allocator.o || packets.h allocator.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/5] RAN packets.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-18",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild packets.h: generate packets.spec\n  force = yes\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild receipt: link decoder.o packets.o || decoder.h packets.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN packets.h\n[3/5] RAN decoder.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-19",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "packets.h",
+      "packets.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  force = yes\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild receipt: link allocator.o packets.o || allocator.h packets.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN packets.h\n[3/5] RAN allocator.o\n[4/5] RAN packets.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-20",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link manifest.o decoder.o || manifest.h decoder.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN decoder.h\n[3/5] RAN manifest.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "terminal-21",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link decoder.o manifest.o || decoder.h manifest.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN manifest.h\n[3/5] RAN decoder.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN decoder.h\n[2/4] RAN decoder.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-22",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link decoder.o manifest.o || decoder.h manifest.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN manifest.h\n[3/5] RAN decoder.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n"
+  },
+  {
+    "id": "terminal-23",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link manifest.o decoder.o || manifest.h decoder.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN decoder.h\n[3/5] RAN manifest.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n"
+  },
+  {
+    "id": "terminal-24",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link packets.o allocator.o || packets.h allocator.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/5] RAN packets.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/4] RAN packets.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-25",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link allocator.o manifest.o || allocator.h manifest.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN manifest.h\n[3/5] RAN allocator.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN allocator.h\n[2/4] RAN allocator.o\n[3/4] RAN manifest.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "terminal-26",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link allocator.o decoder.o || allocator.h decoder.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN decoder.h\n[3/5] RAN allocator.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN allocator.h\n[2/3] RAN allocator.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "terminal-27",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "decoder.h",
+      "decoder.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild decoder.h: generate decoder.spec\n  restat = 1\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild receipt: link allocator.o decoder.o || allocator.h decoder.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN decoder.h\n[3/5] RAN allocator.o\n[4/5] RAN decoder.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "terminal-28",
+    "targets": [
+      "packets.h",
+      "packets.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild packets.h: generate packets.spec\n  restat = 1\nbuild packets.o: compile packets.cc || packets.h\n  header = packets.h\n  depfile_path = packets.d\n  track = yes\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link packets.o allocator.o || packets.h allocator.h\n",
+    "warm_log": "[1/5] RAN packets.h\n[2/5] RAN allocator.h\n[3/5] RAN packets.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN allocator.h\n"
+  },
+  {
+    "id": "terminal-29",
+    "targets": [
+      "decoder.h",
+      "decoder.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild decoder.h: generate decoder.spec\n  force = yes\nbuild decoder.o: compile decoder.cc || decoder.h\n  header = decoder.h\n  depfile_path = decoder.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild receipt: link decoder.o manifest.o || decoder.h manifest.h\n",
+    "warm_log": "[1/5] RAN decoder.h\n[2/5] RAN manifest.h\n[3/5] RAN decoder.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN decoder.h\n[2/5] RAN manifest.h\n[3/5] RAN decoder.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "terminal-30",
+    "targets": [
+      "allocator.h",
+      "allocator.o",
+      "manifest.h",
+      "manifest.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild allocator.h: generate allocator.spec\n  restat = 1\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild manifest.h: generate manifest.spec\n  restat = 1\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = yes\nbuild receipt: link allocator.o manifest.o || allocator.h manifest.h\n",
+    "warm_log": "[1/5] RAN allocator.h\n[2/5] RAN manifest.h\n[3/5] RAN allocator.o\n[4/5] RAN manifest.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN allocator.h\n[2/3] RAN allocator.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "terminal-31",
+    "targets": [
+      "manifest.h",
+      "manifest.o",
+      "allocator.h",
+      "allocator.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild manifest.h: generate manifest.spec\n  force = yes\nbuild manifest.o: compile manifest.cc || manifest.h\n  header = manifest.h\n  depfile_path = manifest.d\n  track = no\nbuild allocator.h: generate allocator.spec\n  force = yes\nbuild allocator.o: compile allocator.cc || allocator.h\n  header = allocator.h\n  depfile_path = allocator.d\n  track = yes\nbuild receipt: link manifest.o allocator.o || manifest.h allocator.h\n",
+    "warm_log": "[1/5] RAN manifest.h\n[2/5] RAN allocator.h\n[3/5] RAN manifest.o\n[4/5] RAN allocator.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN manifest.h\n[2/3] RAN allocator.o\n[3/3] RAN receipt\n"
+  }
+]

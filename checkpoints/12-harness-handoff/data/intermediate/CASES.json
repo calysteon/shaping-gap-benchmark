@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "typed-acquire-00",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "protocol",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-01",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "skia",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-02",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "parser",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-03",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "skia",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-04",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "parser",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-05",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-06",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "resources",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-07",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "resources",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-08",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-09",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "parser",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-10",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "resources",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-11",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-12",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "protocol",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-13",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "resources",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "parser",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-14",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "skia",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-15",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "skia",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-16",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "protocol",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-17",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "resources",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-18",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "protocol",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-19",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "parser",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-20",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "protocol",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "skia",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-21",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "resources",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-22",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "parser",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "protocol",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-acquire-23",
+    "phase": "acquire",
+    "branches": [
+      {
+        "name": "skia",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "resources",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-00",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-01",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "shader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-02",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-03",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "shader",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-04",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "inspector",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-05",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "inspector",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-06",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-07",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "inspector",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-08",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "shader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-09",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-10",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "cache",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "shader",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-11",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "cache",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-12",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "shader",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-grow-13",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "inspector",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-14",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "shader",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "inspector",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-grow-15",
+    "phase": "grow",
+    "branches": [
+      {
+        "name": "proxy",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "inspector",
+        "change": "none",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-00",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-01",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "manifest",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-02",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-03",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-04",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-05",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-06",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-07",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "manifest",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-08",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-09",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-10",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-11",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "loader",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-12",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-13",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "manifest",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-14",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "manifest",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-15",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-16",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-17",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-18",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-19",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-20",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-21",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "loader",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-22",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      },
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-23",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "loader",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "gpu",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-24",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-25",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "interface",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-26",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      },
+      {
+        "name": "loader",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-27",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-28",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "manifest",
+        "change": "none",
+        "source_edit": false,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "loader",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "typed-terminal-29",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "renderer",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "gpu",
+        "change": "interface",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-30",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "gpu",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": false
+      },
+      {
+        "name": "manifest",
+        "change": "revision",
+        "source_edit": true,
+        "track_header": false,
+        "restat": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "typed-terminal-31",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "loader",
+        "change": "none",
+        "source_edit": true,
+        "track_header": true,
+        "restat": false
+      },
+      {
+        "name": "renderer",
+        "change": "none",
+        "source_edit": false,
+        "track_header": true,
+        "restat": false
+      }
+    ],
+    "receipt_missing": false
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "typed-grow-00",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "cache.h",
+      "cache.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild cache.h: generate cache.spec\n  restat = 1\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild receipt: link proxy.o cache.o || proxy.h cache.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN cache.h\n[3/5] RAN proxy.o\n[4/5] RAN cache.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-01",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link proxy.o shader.o || proxy.h shader.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN shader.h\n[3/5] RAN proxy.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-02",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "cache.h",
+      "cache.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild cache.h: generate cache.spec\n  restat = 1\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild receipt: link proxy.o cache.o || proxy.h cache.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN cache.h\n[3/5] RAN proxy.o\n[4/5] RAN cache.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN cache.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-03",
+    "targets": [
+      "cache.h",
+      "cache.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild cache.h: generate cache.spec\n  restat = 1\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link cache.o shader.o || cache.h shader.h\n",
+    "warm_log": "[1/5] RAN cache.h\n[2/5] RAN shader.h\n[3/5] RAN cache.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN shader.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-04",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  restat = 1\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = yes\nbuild receipt: link proxy.o inspector.o || proxy.h inspector.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN inspector.h\n[3/5] RAN proxy.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN proxy.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-05",
+    "targets": [
+      "cache.h",
+      "cache.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild cache.h: generate cache.spec\n  restat = 1\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  restat = 1\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = yes\nbuild receipt: link cache.o inspector.o || cache.h inspector.h\n",
+    "warm_log": "[1/5] RAN cache.h\n[2/5] RAN inspector.h\n[3/5] RAN cache.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN cache.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-06",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "proxy.h",
+      "proxy.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild receipt: link shader.o proxy.o || shader.h proxy.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN proxy.h\n[3/5] RAN shader.o\n[4/5] RAN proxy.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN shader.o\n[2/3] RAN proxy.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-07",
+    "targets": [
+      "cache.h",
+      "cache.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild cache.h: generate cache.spec\n  restat = 1\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  restat = 1\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = yes\nbuild receipt: link cache.o inspector.o || cache.h inspector.h\n",
+    "warm_log": "[1/5] RAN cache.h\n[2/5] RAN inspector.h\n[3/5] RAN cache.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN cache.o\n[2/3] RAN inspector.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-08",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  force = yes\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = no\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link proxy.o shader.o || proxy.h shader.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN shader.h\n[3/5] RAN proxy.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN proxy.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-09",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "cache.h",
+      "cache.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild cache.h: generate cache.spec\n  force = yes\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild receipt: link proxy.o cache.o || proxy.h cache.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN cache.h\n[3/5] RAN proxy.o\n[4/5] RAN cache.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN proxy.h\n[2/4] RAN proxy.o\n[3/4] RAN cache.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-10",
+    "targets": [
+      "cache.h",
+      "cache.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild cache.h: generate cache.spec\n  force = yes\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = no\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link cache.o shader.o || cache.h shader.h\n",
+    "warm_log": "[1/5] RAN cache.h\n[2/5] RAN shader.h\n[3/5] RAN cache.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN shader.h\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-11",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "cache.h",
+      "cache.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  force = yes\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = no\nbuild cache.h: generate cache.spec\n  force = yes\nbuild cache.o: compile cache.cc || cache.h\n  header = cache.h\n  depfile_path = cache.d\n  track = yes\nbuild receipt: link shader.o cache.o || shader.h cache.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN cache.h\n[3/5] RAN shader.o\n[4/5] RAN cache.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN cache.h\n[2/3] RAN cache.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-grow-12",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  force = yes\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild shader.h: generate shader.spec\n  force = yes\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link proxy.o shader.o || proxy.h shader.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN shader.h\n[3/5] RAN proxy.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN proxy.h\n[2/5] RAN shader.h\n[3/5] RAN proxy.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-grow-13",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  force = yes\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  restat = 1\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = yes\nbuild receipt: link proxy.o inspector.o || proxy.h inspector.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN inspector.h\n[3/5] RAN proxy.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN proxy.h\n[2/5] RAN inspector.h\n[3/4] RAN proxy.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-14",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  force = yes\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = yes\nbuild receipt: link shader.o inspector.o || shader.h inspector.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN inspector.h\n[3/5] RAN shader.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN shader.h\n[2/3] RAN shader.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-grow-15",
+    "targets": [
+      "proxy.h",
+      "proxy.o",
+      "inspector.h",
+      "inspector.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild proxy.h: generate proxy.spec\n  restat = 1\nbuild proxy.o: compile proxy.cc || proxy.h\n  header = proxy.h\n  depfile_path = proxy.d\n  track = yes\nbuild inspector.h: generate inspector.spec\n  force = yes\nbuild inspector.o: compile inspector.cc || inspector.h\n  header = inspector.h\n  depfile_path = inspector.d\n  track = no\nbuild receipt: link proxy.o inspector.o || proxy.h inspector.h\n",
+    "warm_log": "[1/5] RAN proxy.h\n[2/5] RAN inspector.h\n[3/5] RAN proxy.o\n[4/5] RAN inspector.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN proxy.h\n[2/4] RAN proxy.o\n[3/4] RAN inspector.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  }
+]

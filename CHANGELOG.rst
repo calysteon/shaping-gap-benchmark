@@ -1,3 +1,11 @@
+Checkpoint 12 - December 5, 2026
+===============================
+
+Publish the Ergo/Ninja harness handoff case study, including the failed first
+pass, acquisition traces, a balanced Ergo challenge and a graph transfer audit.
+Record exact trace-lookup parity and paired counterexamples for omitted recipe
+and object state. Archive portable verification and optional native reproduction.
+
 Checkpoint 11 - December 5, 2026
 ===============================
 

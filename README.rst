@@ -1,6 +1,19 @@
 Shaping Gap Benchmark
 =====================
 
+Checkpoint 12 · Harness-to-Adapter Transfer
+-------------------------------------------
+
+A Ninja harness teaches intermediate build decisions to an adapter over
+frozen Ergo. The adapter reuses its acquired compile decisions for a separate
+release decision and matches all 16 balanced plans. A follow-up audit finds
+24 exact plans on new supplied graphs, a trace lookup that ties the result,
+and six failures when recipe or object state is absent from the interface.
+
+`Checkpoint guide <checkpoints/12-harness-handoff/README.rst>`_
+· `Assessment <checkpoints/12-harness-handoff/ASSESSMENT.rst>`_
+· `Audit records <checkpoints/12-harness-handoff/data/AUDIT.json>`_
+
 Checkpoint 11 · Prime Folds
 ---------------------------
 
@@ -103,6 +116,12 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
      - Advance
      - Paper and evidence
      - Publication record
+   * - **12 · Harness handoff**
+     - Acquired build decisions feed a new release decision. Graph transfer,
+       trace-lookup parity and missing-state counterexamples are documented.
+     - `Guide <checkpoints/12-harness-handoff/README.rst>`_
+       · `Assessment <checkpoints/12-harness-handoff/ASSESSMENT.rst>`_
+     - December 5, 2026 · `Checkpoint commits <https://github.com/calysteon/shaping-gap-benchmark/commits/main/checkpoints/12-harness-handoff>`_
    * - **11 · Prime Folds**
      - Primitive schedule search, phase-aware verification and local deployment.
      - `Guide <checkpoints/11-prime-folds/README.md>`_
@@ -172,9 +191,9 @@ and `machine-readable index <CHECKPOINTS.json>`_ to track the buildup.
 Authors and citation
 --------------------
 
-Checkpoints 10 and 11: Nathaniel Oh. Earlier checkpoint papers retain their original
-author lists. Cite the paper associated with the checkpoint used; Checkpoint 10
-has its own `citation file <checkpoints/10-task-adaptation-harness/CITATION.cff>`_.
+Checkpoints 10 through 12: Nathaniel Oh. Earlier checkpoint papers retain their
+original author lists. Cite the checkpoint used, including the repository
+revision for the `Checkpoint 12 case study <checkpoints/12-harness-handoff/CITATION.cff>`_.
 The published Dynamic Shaping paper is `arXiv:2611.20573 <https://arxiv.org/abs/2611.20573>`_.
 `CITATION.cff <CITATION.cff>`_ retains that paper's preferred citation.
 Model provenance and licensing are in

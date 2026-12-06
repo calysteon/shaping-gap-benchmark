@@ -1,0 +1,338 @@
+[
+  {
+    "id": "challenge-07",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "snapshot",
+        "change": "revision",
+        "track_header": true,
+        "restat": false,
+        "source_edit": false
+      },
+      {
+        "name": "compositor",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-12",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "sandbox",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "snapshot",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-08",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "lookup",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "broker",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-14",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "snapshot",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "lookup",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-13",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "snapshot",
+        "change": "interface",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "compositor",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-11",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "sandbox",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": true
+      },
+      {
+        "name": "snapshot",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-04",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "buffer",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "compositor",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-15",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "compositor",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      },
+      {
+        "name": "lookup",
+        "change": "revision",
+        "track_header": true,
+        "restat": false,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-00",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "broker",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "sandbox",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-03",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "snapshot",
+        "change": "revision",
+        "track_header": false,
+        "restat": false,
+        "source_edit": false
+      },
+      {
+        "name": "buffer",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": true
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-02",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "lookup",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "snapshot",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-09",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "compositor",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "buffer",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true
+  },
+  {
+    "id": "challenge-06",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "compositor",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "snapshot",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-10",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "sandbox",
+        "change": "interface",
+        "track_header": false,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "broker",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-05",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "broker",
+        "change": "interface",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "buffer",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": false
+  },
+  {
+    "id": "challenge-01",
+    "phase": "terminal",
+    "branches": [
+      {
+        "name": "buffer",
+        "change": "revision",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      },
+      {
+        "name": "sandbox",
+        "change": "none",
+        "track_header": true,
+        "restat": true,
+        "source_edit": false
+      }
+    ],
+    "receipt_missing": true
+  }
+]

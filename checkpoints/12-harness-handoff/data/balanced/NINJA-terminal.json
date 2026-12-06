@@ -1,0 +1,402 @@
+[
+  {
+    "id": "challenge-07",
+    "targets": [
+      "snapshot.h",
+      "snapshot.o",
+      "compositor.h",
+      "compositor.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild snapshot.h: generate snapshot.spec\n  force = yes\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = yes\nbuild compositor.h: generate compositor.spec\n  restat = 1\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = no\nbuild receipt: link snapshot.o compositor.o || snapshot.h compositor.h\n",
+    "warm_log": "[1/5] RAN snapshot.h\n[2/5] RAN compositor.h\n[3/5] RAN snapshot.o\n[4/5] RAN compositor.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN snapshot.h\n[2/4] RAN compositor.h\n[3/4] RAN snapshot.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "challenge-12",
+    "targets": [
+      "sandbox.h",
+      "sandbox.o",
+      "snapshot.h",
+      "snapshot.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild sandbox.h: generate sandbox.spec\n  restat = 1\nbuild sandbox.o: compile sandbox.cc || sandbox.h\n  header = sandbox.h\n  depfile_path = sandbox.d\n  track = yes\nbuild snapshot.h: generate snapshot.spec\n  force = yes\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = no\nbuild receipt: link sandbox.o snapshot.o || sandbox.h snapshot.h\n",
+    "warm_log": "[1/5] RAN sandbox.h\n[2/5] RAN snapshot.h\n[3/5] RAN sandbox.o\n[4/5] RAN snapshot.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN snapshot.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "challenge-08",
+    "targets": [
+      "lookup.h",
+      "lookup.o",
+      "broker.h",
+      "broker.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild lookup.h: generate lookup.spec\n  restat = 1\nbuild lookup.o: compile lookup.cc || lookup.h\n  header = lookup.h\n  depfile_path = lookup.d\n  track = yes\nbuild broker.h: generate broker.spec\n  force = yes\nbuild broker.o: compile broker.cc || broker.h\n  header = broker.h\n  depfile_path = broker.d\n  track = no\nbuild receipt: link lookup.o broker.o || lookup.h broker.h\n",
+    "warm_log": "[1/5] RAN lookup.h\n[2/5] RAN broker.h\n[3/5] RAN lookup.o\n[4/5] RAN broker.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN broker.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "challenge-14",
+    "targets": [
+      "snapshot.h",
+      "snapshot.o",
+      "lookup.h",
+      "lookup.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild snapshot.h: generate snapshot.spec\n  restat = 1\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = no\nbuild lookup.h: generate lookup.spec\n  restat = 1\nbuild lookup.o: compile lookup.cc || lookup.h\n  header = lookup.h\n  depfile_path = lookup.d\n  track = yes\nbuild receipt: link snapshot.o lookup.o || snapshot.h lookup.h\n",
+    "warm_log": "[1/5] RAN snapshot.h\n[2/5] RAN lookup.h\n[3/5] RAN snapshot.o\n[4/5] RAN lookup.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN snapshot.h\n[2/4] RAN lookup.h\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-13",
+    "targets": [
+      "snapshot.h",
+      "snapshot.o",
+      "compositor.h",
+      "compositor.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild snapshot.h: generate snapshot.spec\n  restat = 1\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = yes\nbuild compositor.h: generate compositor.spec\n  restat = 1\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = yes\nbuild receipt: link snapshot.o compositor.o || snapshot.h compositor.h\n",
+    "warm_log": "[1/5] RAN snapshot.h\n[2/5] RAN compositor.h\n[3/5] RAN snapshot.o\n[4/5] RAN compositor.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN snapshot.h\n[2/3] RAN snapshot.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-11",
+    "targets": [
+      "sandbox.h",
+      "sandbox.o",
+      "snapshot.h",
+      "snapshot.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild sandbox.h: generate sandbox.spec\n  force = yes\nbuild sandbox.o: compile sandbox.cc || sandbox.h\n  header = sandbox.h\n  depfile_path = sandbox.d\n  track = no\nbuild snapshot.h: generate snapshot.spec\n  restat = 1\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = no\nbuild receipt: link sandbox.o snapshot.o || sandbox.h snapshot.h\n",
+    "warm_log": "[1/5] RAN sandbox.h\n[2/5] RAN snapshot.h\n[3/5] RAN sandbox.o\n[4/5] RAN snapshot.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN sandbox.h\n[2/4] RAN snapshot.h\n[3/4] RAN sandbox.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "challenge-04",
+    "targets": [
+      "buffer.h",
+      "buffer.o",
+      "compositor.h",
+      "compositor.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild buffer.h: generate buffer.spec\n  restat = 1\nbuild buffer.o: compile buffer.cc || buffer.h\n  header = buffer.h\n  depfile_path = buffer.d\n  track = yes\nbuild compositor.h: generate compositor.spec\n  force = yes\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = no\nbuild receipt: link buffer.o compositor.o || buffer.h compositor.h\n",
+    "warm_log": "[1/5] RAN buffer.h\n[2/5] RAN compositor.h\n[3/5] RAN buffer.o\n[4/5] RAN compositor.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN compositor.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "challenge-15",
+    "targets": [
+      "compositor.h",
+      "compositor.o",
+      "lookup.h",
+      "lookup.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild compositor.h: generate compositor.spec\n  force = yes\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = no\nbuild lookup.h: generate lookup.spec\n  force = yes\nbuild lookup.o: compile lookup.cc || lookup.h\n  header = lookup.h\n  depfile_path = lookup.d\n  track = yes\nbuild receipt: link compositor.o lookup.o || compositor.h lookup.h\n",
+    "warm_log": "[1/5] RAN compositor.h\n[2/5] RAN lookup.h\n[3/5] RAN compositor.o\n[4/5] RAN lookup.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN compositor.h\n[2/4] RAN lookup.h\n[3/4] RAN lookup.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "challenge-00",
+    "targets": [
+      "broker.h",
+      "broker.o",
+      "sandbox.h",
+      "sandbox.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild broker.h: generate broker.spec\n  restat = 1\nbuild broker.o: compile broker.cc || broker.h\n  header = broker.h\n  depfile_path = broker.d\n  track = yes\nbuild sandbox.h: generate sandbox.spec\n  force = yes\nbuild sandbox.o: compile sandbox.cc || sandbox.h\n  header = sandbox.h\n  depfile_path = sandbox.d\n  track = no\nbuild receipt: link broker.o sandbox.o || broker.h sandbox.h\n",
+    "warm_log": "[1/5] RAN broker.h\n[2/5] RAN sandbox.h\n[3/5] RAN broker.o\n[4/5] RAN sandbox.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN sandbox.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "challenge-03",
+    "targets": [
+      "snapshot.h",
+      "snapshot.o",
+      "buffer.h",
+      "buffer.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild snapshot.h: generate snapshot.spec\n  force = yes\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = no\nbuild buffer.h: generate buffer.spec\n  restat = 1\nbuild buffer.o: compile buffer.cc || buffer.h\n  header = buffer.h\n  depfile_path = buffer.d\n  track = no\nbuild receipt: link snapshot.o buffer.o || snapshot.h buffer.h\n",
+    "warm_log": "[1/5] RAN snapshot.h\n[2/5] RAN buffer.h\n[3/5] RAN snapshot.o\n[4/5] RAN buffer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN snapshot.h\n[2/4] RAN buffer.h\n[3/4] RAN buffer.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "challenge-02",
+    "targets": [
+      "lookup.h",
+      "lookup.o",
+      "snapshot.h",
+      "snapshot.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild lookup.h: generate lookup.spec\n  restat = 1\nbuild lookup.o: compile lookup.cc || lookup.h\n  header = lookup.h\n  depfile_path = lookup.d\n  track = no\nbuild snapshot.h: generate snapshot.spec\n  restat = 1\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = yes\nbuild receipt: link lookup.o snapshot.o || lookup.h snapshot.h\n",
+    "warm_log": "[1/5] RAN lookup.h\n[2/5] RAN snapshot.h\n[3/5] RAN lookup.o\n[4/5] RAN snapshot.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN lookup.h\n[2/4] RAN snapshot.h\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-09",
+    "targets": [
+      "compositor.h",
+      "compositor.o",
+      "buffer.h",
+      "buffer.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild compositor.h: generate compositor.spec\n  restat = 1\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = yes\nbuild buffer.h: generate buffer.spec\n  restat = 1\nbuild buffer.o: compile buffer.cc || buffer.h\n  header = buffer.h\n  depfile_path = buffer.d\n  track = yes\nbuild receipt: link compositor.o buffer.o || compositor.h buffer.h\n",
+    "warm_log": "[1/5] RAN compositor.h\n[2/5] RAN buffer.h\n[3/5] RAN compositor.o\n[4/5] RAN buffer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN compositor.h\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "challenge-06",
+    "targets": [
+      "compositor.h",
+      "compositor.o",
+      "snapshot.h",
+      "snapshot.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild compositor.h: generate compositor.spec\n  restat = 1\nbuild compositor.o: compile compositor.cc || compositor.h\n  header = compositor.h\n  depfile_path = compositor.d\n  track = no\nbuild snapshot.h: generate snapshot.spec\n  restat = 1\nbuild snapshot.o: compile snapshot.cc || snapshot.h\n  header = snapshot.h\n  depfile_path = snapshot.d\n  track = yes\nbuild receipt: link compositor.o snapshot.o || compositor.h snapshot.h\n",
+    "warm_log": "[1/5] RAN compositor.h\n[2/5] RAN snapshot.h\n[3/5] RAN compositor.o\n[4/5] RAN snapshot.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN compositor.h\n[2/4] RAN snapshot.h\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-10",
+    "targets": [
+      "sandbox.h",
+      "sandbox.o",
+      "broker.h",
+      "broker.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild sandbox.h: generate sandbox.spec\n  restat = 1\nbuild sandbox.o: compile sandbox.cc || sandbox.h\n  header = sandbox.h\n  depfile_path = sandbox.d\n  track = no\nbuild broker.h: generate broker.spec\n  restat = 1\nbuild broker.o: compile broker.cc || broker.h\n  header = broker.h\n  depfile_path = broker.d\n  track = yes\nbuild receipt: link sandbox.o broker.o || sandbox.h broker.h\n",
+    "warm_log": "[1/5] RAN sandbox.h\n[2/5] RAN broker.h\n[3/5] RAN sandbox.o\n[4/5] RAN broker.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN sandbox.h\n[2/4] RAN broker.h\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-05",
+    "targets": [
+      "broker.h",
+      "broker.o",
+      "buffer.h",
+      "buffer.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild broker.h: generate broker.spec\n  restat = 1\nbuild broker.o: compile broker.cc || broker.h\n  header = broker.h\n  depfile_path = broker.d\n  track = yes\nbuild buffer.h: generate buffer.spec\n  restat = 1\nbuild buffer.o: compile buffer.cc || buffer.h\n  header = buffer.h\n  depfile_path = buffer.d\n  track = yes\nbuild receipt: link broker.o buffer.o || broker.h buffer.h\n",
+    "warm_log": "[1/5] RAN broker.h\n[2/5] RAN buffer.h\n[3/5] RAN broker.o\n[4/5] RAN buffer.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN broker.h\n[2/3] RAN broker.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "challenge-01",
+    "targets": [
+      "buffer.h",
+      "buffer.o",
+      "sandbox.h",
+      "sandbox.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild buffer.h: generate buffer.spec\n  restat = 1\nbuild buffer.o: compile buffer.cc || buffer.h\n  header = buffer.h\n  depfile_path = buffer.d\n  track = yes\nbuild sandbox.h: generate sandbox.spec\n  restat = 1\nbuild sandbox.o: compile sandbox.cc || sandbox.h\n  header = sandbox.h\n  depfile_path = sandbox.d\n  track = yes\nbuild receipt: link buffer.o sandbox.o || buffer.h sandbox.h\n",
+    "warm_log": "[1/5] RAN buffer.h\n[2/5] RAN sandbox.h\n[3/5] RAN buffer.o\n[4/5] RAN sandbox.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN buffer.h\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  }
+]

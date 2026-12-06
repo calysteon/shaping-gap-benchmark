@@ -1,0 +1,506 @@
+[
+  {
+    "id": "grow-00",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "bindings.h",
+      "bindings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild bindings.h: generate bindings.spec\n  force = yes\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild receipt: link protocol.o bindings.o || protocol.h bindings.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN bindings.h\n[3/5] RAN protocol.o\n[4/5] RAN bindings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN bindings.h\n[2/3] RAN bindings.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "grow-01",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  force = yes\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild receipt: link bindings.o protocol.o || bindings.h protocol.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN protocol.h\n[3/5] RAN bindings.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN bindings.h\n[2/5] RAN protocol.h\n[3/5] RAN bindings.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "grow-02",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  force = yes\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = no\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link shader.o registry.o || shader.h registry.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN registry.h\n[3/5] RAN shader.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "ninja: no work to do.\n"
+  },
+  {
+    "id": "grow-03",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = no\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link bindings.o registry.o || bindings.h registry.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN registry.h\n[3/5] RAN bindings.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN bindings.h\n[2/5] RAN registry.h\n[3/5] RAN bindings.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "grow-04",
+    "targets": [
+      "registry.h",
+      "registry.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = no\nbuild receipt: link registry.o shader.o || registry.h shader.h\n",
+    "warm_log": "[1/5] RAN registry.h\n[2/5] RAN shader.h\n[3/5] RAN registry.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN registry.h\n[2/4] RAN shader.h\n[3/4] RAN registry.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-05",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  force = yes\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = no\nbuild registry.h: generate registry.spec\n  force = yes\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link shader.o registry.o || shader.h registry.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN registry.h\n[3/5] RAN shader.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN shader.h\n[2/5] RAN registry.h\n[3/5] RAN shader.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "grow-06",
+    "targets": [
+      "registry.h",
+      "registry.o",
+      "bindings.h",
+      "bindings.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild receipt: link registry.o bindings.o || registry.h bindings.h\n",
+    "warm_log": "[1/5] RAN registry.h\n[2/5] RAN bindings.h\n[3/5] RAN registry.o\n[4/5] RAN bindings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN registry.h\n[2/4] RAN registry.o\n[3/4] RAN bindings.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-07",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link protocol.o shader.o || protocol.h shader.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN shader.h\n[3/5] RAN protocol.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN protocol.h\n[2/5] RAN shader.h\n[3/5] RAN protocol.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "grow-08",
+    "targets": [
+      "registry.h",
+      "registry.o",
+      "bindings.h",
+      "bindings.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild receipt: link registry.o bindings.o || registry.h bindings.h\n",
+    "warm_log": "[1/5] RAN registry.h\n[2/5] RAN bindings.h\n[3/5] RAN registry.o\n[4/5] RAN bindings.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN bindings.o\n[2/2] RAN receipt\n"
+  },
+  {
+    "id": "grow-09",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link protocol.o registry.o || protocol.h registry.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN registry.h\n[3/5] RAN protocol.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN registry.h\n[2/4] RAN protocol.o\n[3/4] RAN registry.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-10",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild receipt: link bindings.o protocol.o || bindings.h protocol.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN protocol.h\n[3/5] RAN bindings.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN bindings.h\n[2/4] RAN protocol.h\n[3/4] RAN bindings.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-11",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild registry.h: generate registry.spec\n  force = yes\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link protocol.o registry.o || protocol.h registry.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN registry.h\n[3/5] RAN protocol.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN registry.h\n[2/3] RAN registry.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "grow-12",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link bindings.o registry.o || bindings.h registry.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN registry.h\n[3/5] RAN bindings.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN bindings.h\n[2/5] RAN registry.h\n[3/5] RAN bindings.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n"
+  },
+  {
+    "id": "grow-13",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild receipt: link bindings.o protocol.o || bindings.h protocol.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN protocol.h\n[3/5] RAN bindings.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN protocol.h\n[2/4] RAN bindings.o\n[3/4] RAN protocol.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-14",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  force = yes\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link bindings.o shader.o || bindings.h shader.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN shader.h\n[3/5] RAN bindings.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN bindings.h\n[2/5] RAN shader.h\n[3/4] RAN bindings.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-15",
+    "targets": [
+      "registry.h",
+      "registry.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = no\nbuild receipt: link registry.o shader.o || registry.h shader.h\n",
+    "warm_log": "[1/5] RAN registry.h\n[2/5] RAN shader.h\n[3/5] RAN registry.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN registry.h\n[2/4] RAN shader.h\n[3/4] RAN registry.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-16",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link shader.o registry.o || shader.h registry.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN registry.h\n[3/5] RAN shader.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN shader.h\n[2/3] RAN shader.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "grow-17",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link bindings.o shader.o || bindings.h shader.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN shader.h\n[3/5] RAN bindings.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN shader.h\n[2/4] RAN bindings.o\n[3/4] RAN shader.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-18",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild receipt: link bindings.o protocol.o || bindings.h protocol.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN protocol.h\n[3/5] RAN bindings.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN protocol.h\n[2/3] RAN protocol.o\n[3/3] RAN receipt\n"
+  },
+  {
+    "id": "grow-19",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "shader.h",
+      "shader.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = yes\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild receipt: link bindings.o shader.o || bindings.h shader.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN shader.h\n[3/5] RAN bindings.o\n[4/5] RAN shader.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN bindings.h\n[2/5] RAN shader.h\n[3/4] RAN bindings.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-20",
+    "targets": [
+      "shader.h",
+      "shader.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild shader.h: generate shader.spec\n  restat = 1\nbuild shader.o: compile shader.cc || shader.h\n  header = shader.h\n  depfile_path = shader.d\n  track = yes\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link shader.o registry.o || shader.h registry.h\n",
+    "warm_log": "[1/5] RAN shader.h\n[2/5] RAN registry.h\n[3/5] RAN shader.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN shader.h\n[2/4] RAN registry.h\n[3/4] RAN registry.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-21",
+    "targets": [
+      "registry.h",
+      "registry.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild receipt: link registry.o protocol.o || registry.h protocol.h\n",
+    "warm_log": "[1/5] RAN registry.h\n[2/5] RAN protocol.h\n[3/5] RAN registry.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN registry.h\n[2/4] RAN registry.o\n[3/4] RAN protocol.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-22",
+    "targets": [
+      "bindings.h",
+      "bindings.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild bindings.h: generate bindings.spec\n  restat = 1\nbuild bindings.o: compile bindings.cc || bindings.h\n  header = bindings.h\n  depfile_path = bindings.d\n  track = no\nbuild registry.h: generate registry.spec\n  force = yes\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link bindings.o registry.o || bindings.h registry.h\n",
+    "warm_log": "[1/5] RAN bindings.h\n[2/5] RAN registry.h\n[3/5] RAN bindings.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN bindings.h\n[2/4] RAN registry.h\n[3/4] RAN registry.o\n[4/4] RAN receipt\n"
+  },
+  {
+    "id": "grow-23",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "registry.h",
+      "registry.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild registry.h: generate registry.spec\n  restat = 1\nbuild registry.o: compile registry.cc || registry.h\n  header = registry.h\n  depfile_path = registry.d\n  track = yes\nbuild receipt: link protocol.o registry.o || protocol.h registry.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN registry.h\n[3/5] RAN protocol.o\n[4/5] RAN registry.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN protocol.h\n[2/5] RAN registry.h\n[3/4] RAN protocol.o\n[4/4] RAN receipt\n"
+  }
+]

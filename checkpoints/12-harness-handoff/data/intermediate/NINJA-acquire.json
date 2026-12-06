@@ -1,0 +1,602 @@
+[
+  {
+    "id": "typed-acquire-00",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild receipt: link resources.o protocol.o || resources.h protocol.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN protocol.h\n[3/5] RAN resources.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN protocol.h\n[2/3] RAN protocol.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-01",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  restat = 1\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = no\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild receipt: link parser.o skia.o || parser.h skia.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN skia.h\n[3/5] RAN parser.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN skia.h\n[2/3] RAN skia.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-02",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "parser.h",
+      "parser.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild parser.h: generate parser.spec\n  restat = 1\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild receipt: link skia.o parser.o || skia.h parser.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN parser.h\n[3/5] RAN skia.o\n[4/5] RAN parser.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN parser.h\n[2/3] RAN parser.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-03",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild receipt: link resources.o skia.o || resources.h skia.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN skia.h\n[3/5] RAN resources.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN skia.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-04",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "parser.h",
+      "parser.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = no\nbuild receipt: link protocol.o parser.o || protocol.h parser.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN parser.h\n[3/5] RAN protocol.o\n[4/5] RAN parser.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN protocol.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-05",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild receipt: link resources.o skia.o || resources.h skia.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN skia.h\n[3/5] RAN resources.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN skia.h\n[2/4] RAN resources.o\n[3/4] RAN skia.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-06",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link parser.o resources.o || parser.h resources.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN resources.h\n[3/5] RAN parser.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN resources.h\n[2/4] RAN parser.o\n[3/4] RAN resources.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-07",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = yes\nbuild receipt: link skia.o resources.o || skia.h resources.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN resources.h\n[3/5] RAN skia.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN skia.o\n[2/2] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-08",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild receipt: link protocol.o skia.o || protocol.h skia.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN skia.h\n[3/5] RAN protocol.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN protocol.h\n[2/4] RAN skia.h\n[3/4] RAN skia.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-09",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "parser.h",
+      "parser.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = no\nbuild receipt: link skia.o parser.o || skia.h parser.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN parser.h\n[3/5] RAN skia.o\n[4/5] RAN parser.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/2] RAN skia.h\n[2/2] RAN parser.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-10",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild resources.h: generate resources.spec\n  force = yes\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild receipt: link skia.o resources.o || skia.h resources.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN resources.h\n[3/5] RAN skia.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN skia.h\n[2/5] RAN resources.h\n[3/5] RAN skia.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-11",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild receipt: link protocol.o skia.o || protocol.h skia.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN skia.h\n[3/5] RAN protocol.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN protocol.h\n[2/2] RAN skia.h\n",
+    "header_writes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-12",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild receipt: link skia.o protocol.o || skia.h protocol.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN protocol.h\n[3/5] RAN skia.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN skia.h\n[2/5] RAN protocol.h\n[3/5] RAN skia.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-13",
+    "targets": [
+      "resources.h",
+      "resources.o",
+      "parser.h",
+      "parser.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild receipt: link resources.o parser.o || resources.h parser.h\n",
+    "warm_log": "[1/5] RAN resources.h\n[2/5] RAN parser.h\n[3/5] RAN resources.o\n[4/5] RAN parser.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN resources.h\n[2/4] RAN resources.o\n[3/4] RAN parser.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-14",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild receipt: link parser.o skia.o || parser.h skia.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN skia.h\n[3/5] RAN parser.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN parser.h\n[2/5] RAN skia.h\n[3/4] RAN parser.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-15",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild receipt: link protocol.o skia.o || protocol.h skia.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN skia.h\n[3/5] RAN protocol.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN protocol.h\n[2/3] RAN protocol.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-16",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = no\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild receipt: link parser.o protocol.o || parser.h protocol.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN protocol.h\n[3/5] RAN parser.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/3] RAN parser.h\n[2/3] RAN protocol.o\n[3/3] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-17",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = no\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild receipt: link skia.o resources.o || skia.h resources.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN resources.h\n[3/5] RAN skia.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/1] RAN skia.h\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-18",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild receipt: link skia.o protocol.o || skia.h protocol.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN protocol.h\n[3/5] RAN skia.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN skia.h\n[2/5] RAN protocol.h\n[3/5] RAN skia.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-19",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "parser.h",
+      "parser.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild parser.h: generate parser.spec\n  restat = 1\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild receipt: link protocol.o parser.o || protocol.h parser.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN parser.h\n[3/5] RAN protocol.o\n[4/5] RAN parser.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN protocol.h\n[2/4] RAN protocol.o\n[3/4] RAN parser.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "typed-acquire-20",
+    "targets": [
+      "protocol.h",
+      "protocol.o",
+      "skia.h",
+      "skia.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild protocol.h: generate protocol.spec\n  force = yes\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = no\nbuild skia.h: generate skia.spec\n  force = yes\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild receipt: link protocol.o skia.o || protocol.h skia.h\n",
+    "warm_log": "[1/5] RAN protocol.h\n[2/5] RAN skia.h\n[3/5] RAN protocol.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN protocol.h\n[2/5] RAN skia.h\n[3/5] RAN protocol.o\n[4/5] RAN skia.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-21",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  restat = 1\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = no\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild receipt: link parser.o resources.o || parser.h resources.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN resources.h\n[3/5] RAN parser.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN parser.h\n[2/4] RAN resources.h\n[3/4] RAN parser.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-22",
+    "targets": [
+      "parser.h",
+      "parser.o",
+      "protocol.h",
+      "protocol.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild parser.h: generate parser.spec\n  force = yes\nbuild parser.o: compile parser.cc || parser.h\n  header = parser.h\n  depfile_path = parser.d\n  track = yes\nbuild protocol.h: generate protocol.spec\n  restat = 1\nbuild protocol.o: compile protocol.cc || protocol.h\n  header = protocol.h\n  depfile_path = protocol.d\n  track = yes\nbuild receipt: link parser.o protocol.o || parser.h protocol.h\n",
+    "warm_log": "[1/5] RAN parser.h\n[2/5] RAN protocol.h\n[3/5] RAN parser.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/5] RAN parser.h\n[2/5] RAN protocol.h\n[3/5] RAN parser.o\n[4/5] RAN protocol.o\n[5/5] RAN receipt\n",
+    "header_writes": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "typed-acquire-23",
+    "targets": [
+      "skia.h",
+      "skia.o",
+      "resources.h",
+      "resources.o",
+      "receipt"
+    ],
+    "labels": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "manifest": "rule generate\n  command = python worker.py generate $out $in $force\n  description = RAN $out\nrule compile\n  command = python worker.py compile $out $in $header $track\n  description = RAN $out\n  depfile = $depfile_path\n  deps = gcc\nrule link\n  command = python worker.py link $out $in\n  description = RAN $out\nbuild skia.h: generate skia.spec\n  restat = 1\nbuild skia.o: compile skia.cc || skia.h\n  header = skia.h\n  depfile_path = skia.d\n  track = yes\nbuild resources.h: generate resources.spec\n  restat = 1\nbuild resources.o: compile resources.cc || resources.h\n  header = resources.h\n  depfile_path = resources.d\n  track = no\nbuild receipt: link skia.o resources.o || skia.h resources.h\n",
+    "warm_log": "[1/5] RAN skia.h\n[2/5] RAN resources.h\n[3/5] RAN skia.o\n[4/5] RAN resources.o\n[5/5] RAN receipt\n",
+    "clean_log": "ninja: no work to do.\n",
+    "log": "[1/4] RAN skia.h\n[2/4] RAN resources.h\n[3/4] RAN skia.o\n[4/4] RAN receipt\n",
+    "header_writes": [
+      1,
+      0
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "task": "Forecast the jobs executed by an incremental Ninja build and record header timestamp changes.",
+  "oracle": "Real Ninja against a warm build in a disposable workspace. Deterministic fixture commands stand in for generators, compilers and linkers.",
+  "observations": ["spec edited", "ABI changed", "source edited", "depfile tracks header", "restat enabled", "release output missing"],
+  "supplied": ["typed observation format", "topological dependency graph", "candidate Boolean gate vocabulary", "native Ergo vocabulary rows"],
+  "stages": [
+    {"record": "final-feedback", "acquisition": 32, "growth": 24, "terminal": 32, "training_signal": "job execution"},
+    {"record": "intermediate", "acquisition": 24, "growth": 16, "terminal": 32, "training_signal": "job execution and header timestamp changes"},
+    {"record": "balanced", "terminal": 16, "release_yes": 8, "release_no": 8, "intervention": "reader refit on original acquisition observations, tuned against original growth observations, with the sealed rule library fixed"},
+    {"record": "graph-audit", "typed_in_scope": 24, "paired_missing_inputs": 6, "layouts": ["chain", "balanced", "shared"], "intervention": "evaluates the sealed rules directly with provided observations; includes exact per-interface trace lookup and Ninja dry-run controls"}
+  ],
+  "outcome": "An exact plan gets every job decision right. Audited graph plans also record header timestamp events.",
+  "reveal_order": "Preparation archives oracle labels. The learners consume acquisition and growth labels. Evaluation writes terminal predictions before reading terminal labels. The follow-up graph audit writes all candidate predictions before creating or running the new fixtures.",
+  "archive_scope": "Includes published code, synthetic fixture inputs, normalized manifests, actual command traces, recorded predictions and source seals. Local paths in archived manifests are normalized. The Ergo runtime and weights, intermediate activations, output-head tensors, and trained numeric adapter arrays are external to the archive."
+}

@@ -1,0 +1,79 @@
+{
+  "adapter_sha256": "63cd67528f0ebb6a3ac684ceacfa4af419ddbeca940ef84f5558c9a0b81005f3",
+  "capture_sha256": "24f9ed08640ddd51d216ec3bdea7310194de95c83cd44fa5ad72a994798c9830",
+  "learner_sha256": "b0fb79043be0b36392bc77faf05f95f72f28b6b92a75a8997791815a15b5ef33",
+  "cases": {
+    "acquire": 24,
+    "grow": 16
+  },
+  "observation_fields": [
+    "Spec edited",
+    "ABI changed",
+    "Source edited",
+    "Header in depfile",
+    "Restat enabled"
+  ],
+  "argument_order": {
+    "generate": [
+      "spec edited"
+    ],
+    "write": [
+      "generator ran",
+      "ABI changed",
+      "restat"
+    ],
+    "compile": [
+      "source edited",
+      "header written",
+      "header in depfile"
+    ],
+    "release": [
+      "compile A ran",
+      "compile B ran",
+      "receipt missing"
+    ]
+  },
+  "library": {
+    "generate": 0,
+    "write": [
+      "and",
+      0,
+      [
+        "or",
+        1,
+        [
+          "not",
+          2
+        ]
+      ]
+    ],
+    "compile": [
+      "or",
+      0,
+      [
+        "and",
+        1,
+        2
+      ]
+    ],
+    "release": [
+      "or",
+      0,
+      [
+        "or",
+        1,
+        2
+      ]
+    ]
+  },
+  "retained_operations": [
+    "and",
+    "not",
+    "or"
+  ],
+  "terminal_feedback_used": false,
+  "source_seal_sha256": "fcf28be417553ac454d2d57587ba2d6644990a0505ac2f0ecb96aedc87f8781b",
+  "reader": "shared ridge readout of typed flags",
+  "reader_penalty": 0.4,
+  "validation_input_errors": 1
+}
